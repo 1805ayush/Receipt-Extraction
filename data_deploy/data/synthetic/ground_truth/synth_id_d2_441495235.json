@@ -1,0 +1,28 @@
+{
+  "store_name": "Toko Sembako Makmur",
+  "store_address": "Jl. Malioboro No.7",
+  "store_phone": "01441281581",
+  "date": "2024-10-18",
+  "time": "19:27",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Gado-Gado",
+      "quantity": "1",
+      "unit_price": "37629",
+      "total_price": "37629"
+    },
+    {
+      "name": "Nasi Campur",
+      "quantity": "2",
+      "unit_price": "64934",
+      "total_price": "129868"
+    }
+  ],
+  "subtotal": "167497",
+  "tax": "16750",
+  "service_charge": "8375",
+  "discount": null,
+  "total": "192622",
+  "payment_method": "mobile"
+}

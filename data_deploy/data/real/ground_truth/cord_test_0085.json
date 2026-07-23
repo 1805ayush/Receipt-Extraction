@@ -1,0 +1,82 @@
+{
+  "store_name": "CORD receipt",
+  "store_address": null,
+  "store_phone": null,
+  "date": null,
+  "time": null,
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Nasi Putih",
+      "quantity": "3",
+      "unit_price": null,
+      "total_price": "30000"
+    },
+    {
+      "name": "Nasi Tambah",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "7000"
+    },
+    {
+      "name": "Ayam Pop",
+      "quantity": "2",
+      "unit_price": null,
+      "total_price": "40000"
+    },
+    {
+      "name": "Samabal SP",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "11000"
+    },
+    {
+      "name": "Sambal Gabus Asin Cb",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "18000"
+    },
+    {
+      "name": "Kerupuk Kuah",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "15000"
+    },
+    {
+      "name": "Ikan Bawal Besa",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "28500"
+    },
+    {
+      "name": "Telur Dadar",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "10000"
+    },
+    {
+      "name": "Teh Es",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "7000"
+    },
+    {
+      "name": "Teh Manis",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "9000"
+    },
+    {
+      "name": "Es Batu",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "4000"
+    }
+  ],
+  "subtotal": "179500",
+  "tax": "17950",
+  "service_charge": null,
+  "discount": null,
+  "total": "197450",
+  "payment_method": "unknown"
+}

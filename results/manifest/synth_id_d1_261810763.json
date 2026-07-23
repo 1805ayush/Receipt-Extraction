@@ -1,0 +1,52 @@
+{
+  "doc_id": "synth_id_d1_261810763",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Toko Sembako Makmur",
+    "store_address": "Jl. Gajah Mada No.20",
+    "store_phone": "07165150295",
+    "date": "2024-05-23",
+    "time": "12:54:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Kopi Susu",
+        "quantity": "1",
+        "unit_price": "19982",
+        "total_price": "19982"
+      }
+    ],
+    "subtotal": "19982",
+    "tax": "1998",
+    "service_charge": "999",
+    "discount": null,
+    "total": "22979",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Toko Sembako Makmur",
+      "total": "22979",
+      "store_address": "Jl. Gajah Mada No.20",
+      "store_phone": "07165150295",
+      "date": "2024-05-23",
+      "time": "12:54",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Kopi Susu",
+          "quantity": "1",
+          "unit_price": "19982",
+          "total_price": "19982"
+        }
+      ],
+      "subtotal": "19982",
+      "tax": "1998",
+      "service_charge": "999",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Toko Sembako Makmur\",\n  \"total\": \"22979\",\n  \"store_address\": \"Jl. Gajah Mada No.20\",\n  \"store_phone\": \"07165150295\",\n  \"date\": \"2024-05-23\",\n  \"time\": \"12:54\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Kopi Susu\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"19982\",\n      \"total_price\": \"19982\"\n    }\n  ],\n  \"subtotal\": \"19982\",\n  \"tax\": \"1998\",\n  \"service_charge\": \"999\",\n  \"payment_method\": \"cash\"\n}"
+}

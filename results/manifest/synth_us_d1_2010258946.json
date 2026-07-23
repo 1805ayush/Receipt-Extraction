@@ -1,0 +1,123 @@
+{
+  "doc_id": "synth_us_d1_2010258946",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "QuickStop #4417",
+    "store_address": "701 Lakeview Blvd",
+    "store_phone": "(226) 689-7799",
+    "date": "2025-01-13",
+    "time": "20:47:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Bananas /lb",
+        "quantity": "1",
+        "unit_price": "0.58",
+        "total_price": "0.58"
+      },
+      {
+        "name": "Trail Mix",
+        "quantity": "2",
+        "unit_price": "6.95",
+        "total_price": "13.90"
+      },
+      {
+        "name": "Sparkling Water 6pk",
+        "quantity": "1",
+        "unit_price": "5.29",
+        "total_price": "5.29"
+      },
+      {
+        "name": "Whole Milk 1gal",
+        "quantity": "1",
+        "unit_price": "4.02",
+        "total_price": "4.02"
+      },
+      {
+        "name": "Sparkling Water 6pk",
+        "quantity": "1",
+        "unit_price": "5.51",
+        "total_price": "5.51"
+      },
+      {
+        "name": "Sourdough Loaf",
+        "quantity": "1",
+        "unit_price": "6.21",
+        "total_price": "6.21"
+      },
+      {
+        "name": "Bananas /lb",
+        "quantity": "3",
+        "unit_price": "0.53",
+        "total_price": "1.59"
+      }
+    ],
+    "subtotal": "37.10",
+    "tax": "3.06",
+    "service_charge": null,
+    "discount": null,
+    "total": "40.16",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "QuickStop #4417",
+      "total": "40.16",
+      "store_address": "701 Lakeview Blvd",
+      "store_phone": "(226) 689-7799",
+      "date": "2025-01-13",
+      "time": "20:47",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Bananas /lb",
+          "quantity": 1,
+          "unit_price": "0.58",
+          "total_price": "0.58"
+        },
+        {
+          "name": "Trail Mix",
+          "quantity": 2,
+          "unit_price": "6.95",
+          "total_price": "13.90"
+        },
+        {
+          "name": "Sparkling Water 6pk",
+          "quantity": 1,
+          "unit_price": "5.29",
+          "total_price": "5.29"
+        },
+        {
+          "name": "Whole Milk 1gal",
+          "quantity": 1,
+          "unit_price": "4.02",
+          "total_price": "4.02"
+        },
+        {
+          "name": "Sparkling Water 6pk",
+          "quantity": 1,
+          "unit_price": "5.51",
+          "total_price": "5.51"
+        },
+        {
+          "name": "Sourdough Loaf",
+          "quantity": 1,
+          "unit_price": "6.21",
+          "total_price": "6.21"
+        },
+        {
+          "name": "Bananas /lb",
+          "quantity": 3,
+          "unit_price": "0.53",
+          "total_price": "1.59"
+        }
+      ],
+      "subtotal": "37.10",
+      "tax": "3.06",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"QuickStop #4417\",\n  \"total\": \"40.16\",\n  \"store_address\": \"701 Lakeview Blvd\",\n  \"store_phone\": \"(226) 689-7799\",\n  \"date\": \"2025-01-13\",\n  \"time\": \"20:47\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Bananas /lb\",\n      \"quantity\": 1,\n      \"unit_price\": \"0.58\",\n      \"total_price\": \"0.58\"\n    },\n    {\n      \"name\": \"Trail Mix\",\n      \"quantity\": 2,\n      \"unit_price\": \"6.95\",\n      \"total_price\": \"13.90\"\n    },\n    {\n      \"name\": \"Sparkling Water 6pk\",\n      \"quantity\": 1,\n      \"unit_price\": \"5.29\",\n      \"total_price\": \"5.29\"\n    },\n    {\n      \"name\": \"Whole Milk 1gal\",\n      \"quantity\": 1,\n      \"unit_price\": \"4.02\",\n      \"total_price\": \"4.02\"\n    },\n    {\n      \"name\": \"Sparkling Water 6pk\",\n      \"quantity\": 1,\n      \"unit_price\": \"5.51\",\n      \"total_price\": \"5.51\"\n    },\n    {\n      \"name\": \"Sourdough Loaf\",\n      \"quantity\": 1,\n      \"unit_price\": \"6.21\",\n      \"total_price\": \"6.21\"\n    },\n    {\n      \"name\": \"Bananas /lb\",\n      \"quantity\": 3,\n      \"unit_price\": \"0.53\",\n      \"total_price\": \"1.59\"\n    }\n  ],\n  \"subtotal\": \"37.10\",\n  \"tax\": \"3.06\",\n  \"payment_method\": \"card\"\n}"
+}

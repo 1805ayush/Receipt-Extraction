@@ -1,0 +1,124 @@
+{
+  "doc_id": "synth_id_d1_1947382419",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "MIE ACEH TITI",
+    "store_address": "Jl. Gajah Mada No.20",
+    "store_phone": "01479002634",
+    "date": "2024-03-30",
+    "time": "14:48:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Nasi Putih",
+        "quantity": "2",
+        "unit_price": "8513",
+        "total_price": "17026"
+      },
+      {
+        "name": "Nasi Campur",
+        "quantity": "1",
+        "unit_price": "65868",
+        "total_price": "65868"
+      },
+      {
+        "name": "Kopi Susu",
+        "quantity": "2",
+        "unit_price": "28679",
+        "total_price": "57358"
+      },
+      {
+        "name": "Nasi Putih",
+        "quantity": "2",
+        "unit_price": "9297",
+        "total_price": "18594"
+      },
+      {
+        "name": "Ayam Bakar",
+        "quantity": "1",
+        "unit_price": "40593",
+        "total_price": "40593"
+      },
+      {
+        "name": "Mie Goreng",
+        "quantity": "1",
+        "unit_price": "30442",
+        "total_price": "30442"
+      },
+      {
+        "name": "Jus Alpukat",
+        "quantity": "1",
+        "unit_price": "17727",
+        "total_price": "17727"
+      }
+    ],
+    "subtotal": "247608",
+    "tax": "24761",
+    "service_charge": "12380",
+    "discount": null,
+    "total": "284749",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "MIE ACEH TITI",
+      "store_address": "Jl. Gajah Mada No.20",
+      "store_phone": "01479002634",
+      "date": "2024-03-30",
+      "time": "14:48",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Nasi Putih",
+          "quantity": 2,
+          "unit_price": "8513",
+          "total_price": "17026"
+        },
+        {
+          "name": "Nasi Campur",
+          "quantity": 1,
+          "unit_price": "65868",
+          "total_price": "65868"
+        },
+        {
+          "name": "Kopi Susu",
+          "quantity": 2,
+          "unit_price": "28679",
+          "total_price": "57358"
+        },
+        {
+          "name": "Nasi Putih",
+          "quantity": 2,
+          "unit_price": "9297",
+          "total_price": "18594"
+        },
+        {
+          "name": "Ayam Bakar",
+          "quantity": 1,
+          "unit_price": "40593",
+          "total_price": "40593"
+        },
+        {
+          "name": "Mie Goreng",
+          "quantity": 1,
+          "unit_price": "30442",
+          "total_price": "30442"
+        },
+        {
+          "name": "Jus Alpukat",
+          "quantity": 1,
+          "unit_price": "17727",
+          "total_price": "17727"
+        }
+      ],
+      "subtotal": "247608",
+      "tax": "24761",
+      "service_charge": "12380",
+      "total": "284749",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"MIE ACEH TITI\",\n  \"store_address\": \"Jl. Gajah Mada No.20\",\n  \"store_phone\": \"01479002634\",\n  \"date\": \"2024-03-30\",\n  \"time\": \"14:48\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Nasi Putih\",\n      \"quantity\": 2,\n      \"unit_price\": \"8513\",\n      \"total_price\": \"17026\"\n    },\n    {\n      \"name\": \"Nasi Campur\",\n      \"quantity\": 1,\n      \"unit_price\": \"65868\",\n      \"total_price\": \"65868\"\n    },\n    {\n      \"name\": \"Kopi Susu\",\n      \"quantity\": 2,\n      \"unit_price\": \"28679\",\n      \"total_price\": \"57358\"\n    },\n    {\n      \"name\": \"Nasi Putih\",\n      \"quantity\": 2,\n      \"unit_price\": \"9297\",\n      \"total_price\": \"18594\"\n    },\n    {\n      \"name\": \"Ayam Bakar\",\n      \"quantity\": 1,\n      \"unit_price\": \"40593\",\n      \"total_price\": \"40593\"\n    },\n    {\n      \"name\": \"Mie Goreng\",\n      \"quantity\": 1,\n      \"unit_price\": \"30442\",\n      \"total_price\": \"30442\"\n    },\n    {\n      \"name\": \"Jus Alpukat\",\n      \"quantity\": 1,\n      \"unit_price\": \"17727\",\n      \"total_price\": \"17727\"\n    }\n  ],\n  \"subtotal\": \"247608\",\n  \"tax\": \"24761\",\n  \"service_charge\": \"12380\",\n  \"total\": \"284749\",\n  \"payment_method\": \"cash\"\n}"
+}

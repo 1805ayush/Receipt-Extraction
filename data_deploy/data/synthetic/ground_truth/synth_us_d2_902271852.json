@@ -1,0 +1,52 @@
+{
+  "store_name": "QuickStop #4417",
+  "store_address": "12 Market Square",
+  "store_phone": "(875) 545-8803",
+  "date": "2025-05-17",
+  "time": "08:48",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Dish Soap",
+      "quantity": "1",
+      "unit_price": "3.59",
+      "total_price": "3.59"
+    },
+    {
+      "name": "Whole Milk 1gal",
+      "quantity": "1",
+      "unit_price": "3.58",
+      "total_price": "3.58"
+    },
+    {
+      "name": "Bananas /lb",
+      "quantity": "1",
+      "unit_price": "0.72",
+      "total_price": "0.72"
+    },
+    {
+      "name": "Whole Milk 1gal",
+      "quantity": "3",
+      "unit_price": "4.66",
+      "total_price": "13.98"
+    },
+    {
+      "name": "Turkey Sandwich",
+      "quantity": "2",
+      "unit_price": "6.58",
+      "total_price": "13.16"
+    },
+    {
+      "name": "Cheddar 8oz",
+      "quantity": "3",
+      "unit_price": "4.62",
+      "total_price": "13.86"
+    }
+  ],
+  "subtotal": "48.89",
+  "tax": "4.03",
+  "service_charge": null,
+  "discount": null,
+  "total": "52.92",
+  "payment_method": "card"
+}

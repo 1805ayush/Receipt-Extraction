@@ -1,0 +1,28 @@
+{
+  "store_name": "CORD receipt",
+  "store_address": null,
+  "store_phone": null,
+  "date": null,
+  "time": null,
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "SALMON PESTO",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "85500"
+    },
+    {
+      "name": "SALMON PESTO",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "85500"
+    }
+  ],
+  "subtotal": "85500",
+  "tax": "18126",
+  "service_charge": null,
+  "discount": null,
+  "total": "113886",
+  "payment_method": "unknown"
+}

@@ -1,0 +1,28 @@
+{
+  "store_name": "CORD receipt",
+  "store_address": null,
+  "store_phone": null,
+  "date": null,
+  "time": null,
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "BASO KUAH",
+      "quantity": "1",
+      "unit_price": "43636",
+      "total_price": "43636"
+    },
+    {
+      "name": "A.MINERAL GELAS",
+      "quantity": "1",
+      "unit_price": "3000",
+      "total_price": "3000"
+    }
+  ],
+  "subtotal": null,
+  "tax": "4664",
+  "service_charge": null,
+  "discount": null,
+  "total": "51300",
+  "payment_method": "unknown"
+}

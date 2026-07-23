@@ -1,0 +1,40 @@
+{
+  "store_name": "Harbor Fuel & Go",
+  "store_address": "12 Market Square",
+  "store_phone": "(807) 757-7558",
+  "date": "2024-04-15",
+  "time": "08:32",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Dish Soap",
+      "quantity": "3",
+      "unit_price": "3.01",
+      "total_price": "9.03"
+    },
+    {
+      "name": "Trail Mix",
+      "quantity": "2",
+      "unit_price": "6.59",
+      "total_price": "13.18"
+    },
+    {
+      "name": "Cold Brew 16oz",
+      "quantity": "2",
+      "unit_price": "3.89",
+      "total_price": "7.78"
+    },
+    {
+      "name": "Paper Towels",
+      "quantity": "3",
+      "unit_price": "8.81",
+      "total_price": "26.43"
+    }
+  ],
+  "subtotal": "56.42",
+  "tax": "4.65",
+  "service_charge": null,
+  "discount": null,
+  "total": "61.07",
+  "payment_method": "mobile"
+}

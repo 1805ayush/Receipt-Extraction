@@ -1,0 +1,111 @@
+{
+  "doc_id": "synth_us_d1_1629748727",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "SUNRISE CAFE",
+    "store_address": "701 Lakeview Blvd",
+    "store_phone": "(538) 905-1572",
+    "date": "2025-04-07",
+    "time": "12:27:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Trail Mix",
+        "quantity": "1",
+        "unit_price": "6.88",
+        "total_price": "6.88"
+      },
+      {
+        "name": "Sparkling Water 6pk",
+        "quantity": "1",
+        "unit_price": "6.70",
+        "total_price": "6.70"
+      },
+      {
+        "name": "Cold Brew 16oz",
+        "quantity": "2",
+        "unit_price": "4.78",
+        "total_price": "9.56"
+      },
+      {
+        "name": "Cold Brew 16oz",
+        "quantity": "2",
+        "unit_price": "3.94",
+        "total_price": "7.88"
+      },
+      {
+        "name": "Sparkling Water 6pk",
+        "quantity": "1",
+        "unit_price": "6.04",
+        "total_price": "6.04"
+      },
+      {
+        "name": "Bananas /lb",
+        "quantity": "3",
+        "unit_price": "0.64",
+        "total_price": "1.92"
+      }
+    ],
+    "subtotal": "38.98",
+    "tax": "3.22",
+    "service_charge": null,
+    "discount": null,
+    "total": "42.20",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "SUNRISE CAFE",
+      "total": "42.20",
+      "store_address": "701 Lakeview Blvd",
+      "store_phone": "(538) 905-1572",
+      "date": "2025-04-07",
+      "time": "12:27",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Trail Mix",
+          "quantity": "1",
+          "unit_price": "6.88",
+          "total_price": "6.88"
+        },
+        {
+          "name": "Sparkling Water 6pk",
+          "quantity": "1",
+          "unit_price": "6.70",
+          "total_price": "6.70"
+        },
+        {
+          "name": "Cold Brew 16oz",
+          "quantity": "2",
+          "unit_price": "4.78",
+          "total_price": "9.56"
+        },
+        {
+          "name": "Cold Brew 16oz",
+          "quantity": "2",
+          "unit_price": "3.94",
+          "total_price": "7.88"
+        },
+        {
+          "name": "Sparkling Water 6pk",
+          "quantity": "1",
+          "unit_price": "6.04",
+          "total_price": "6.04"
+        },
+        {
+          "name": "Bananas /lb",
+          "quantity": "3",
+          "unit_price": "0.64",
+          "total_price": "1.92"
+        }
+      ],
+      "subtotal": "38.98",
+      "tax": "3.22",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"SUNRISE CAFE\",\n  \"total\": \"42.20\",\n  \"store_address\": \"701 Lakeview Blvd\",\n  \"store_phone\": \"(538) 905-1572\",\n  \"date\": \"2025-04-07\",\n  \"time\": \"12:27\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Trail Mix\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"6.88\",\n      \"total_price\": \"6.88\"\n    },\n    {\n      \"name\": \"Sparkling Water 6pk\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"6.70\",\n      \"total_price\": \"6.70\"\n    },\n    {\n      \"name\": \"Cold Brew 16oz\",\n      \"quantity\": \"2\",\n      \"unit_price\": \"4.78\",\n      \"total_price\": \"9.56\"\n    },\n    {\n      \"name\": \"Cold Brew 16oz\",\n      \"quantity\": \"2\",\n      \"unit_price\": \"3.94\",\n      \"total_price\": \"7.88\"\n    },\n    {\n      \"name\": \"Sparkling Water 6pk\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"6.04\",\n      \"total_price\": \"6.04\"\n    },\n    {\n      \"name\": \"Bananas /lb\",\n      \"quantity\": \"3\",\n      \"unit_price\": \"0.64\",\n      \"total_price\": \"1.92\"\n    }\n  ],\n  \"subtotal\": \"38.98\",\n  \"tax\": \"3.22\",\n  \"payment_method\": \"cash\"\n}"
+}

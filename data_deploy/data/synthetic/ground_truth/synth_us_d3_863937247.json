@@ -1,0 +1,64 @@
+{
+  "store_name": "QuickStop #4417",
+  "store_address": "3305 Twin Oaks Rd",
+  "store_phone": "(464) 654-2328",
+  "date": "2025-07-26",
+  "time": "22:31",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Whole Milk 1gal",
+      "quantity": "1",
+      "unit_price": "4.15",
+      "total_price": "4.15"
+    },
+    {
+      "name": "Sparkling Water 6pk",
+      "quantity": "2",
+      "unit_price": "5.72",
+      "total_price": "11.44"
+    },
+    {
+      "name": "Sparkling Water 6pk",
+      "quantity": "2",
+      "unit_price": "6.08",
+      "total_price": "12.16"
+    },
+    {
+      "name": "Turkey Sandwich",
+      "quantity": "1",
+      "unit_price": "9.00",
+      "total_price": "9.00"
+    },
+    {
+      "name": "Cheddar 8oz",
+      "quantity": "3",
+      "unit_price": "4.37",
+      "total_price": "13.11"
+    },
+    {
+      "name": "Paper Towels",
+      "quantity": "1",
+      "unit_price": "8.11",
+      "total_price": "8.11"
+    },
+    {
+      "name": "Cheddar 8oz",
+      "quantity": "3",
+      "unit_price": "4.03",
+      "total_price": "12.09"
+    },
+    {
+      "name": "Turkey Sandwich",
+      "quantity": "1",
+      "unit_price": "6.75",
+      "total_price": "6.75"
+    }
+  ],
+  "subtotal": "76.81",
+  "tax": "6.34",
+  "service_charge": null,
+  "discount": null,
+  "total": "83.15",
+  "payment_method": "cash"
+}

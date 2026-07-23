@@ -1,0 +1,22 @@
+{
+  "store_name": "Corner Market",
+  "store_address": "12 Market Square",
+  "store_phone": "(320) 557-2668",
+  "date": "2025-06-18",
+  "time": "09:15",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "AA Batteries 4pk",
+      "quantity": "2",
+      "unit_price": "6.85",
+      "total_price": "13.70"
+    }
+  ],
+  "subtotal": "13.70",
+  "tax": "1.13",
+  "service_charge": null,
+  "discount": null,
+  "total": "14.83",
+  "payment_method": "card"
+}

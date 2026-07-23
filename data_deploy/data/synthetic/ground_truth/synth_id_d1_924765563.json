@@ -1,0 +1,40 @@
+{
+  "store_name": "AYAM GEPREK JOSS",
+  "store_address": "Jl. Gajah Mada No.20",
+  "store_phone": "00298357025",
+  "date": "2024-06-06",
+  "time": "14:24",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Es Teh Manis",
+      "quantity": "1",
+      "unit_price": "13194",
+      "total_price": "13194"
+    },
+    {
+      "name": "Ayam Bakar",
+      "quantity": "1",
+      "unit_price": "52703",
+      "total_price": "52703"
+    },
+    {
+      "name": "Ayam Bakar",
+      "quantity": "1",
+      "unit_price": "46613",
+      "total_price": "46613"
+    },
+    {
+      "name": "Kopi Susu",
+      "quantity": "2",
+      "unit_price": "30629",
+      "total_price": "61258"
+    }
+  ],
+  "subtotal": "173768",
+  "tax": "17377",
+  "service_charge": "8688",
+  "discount": "8688",
+  "total": "191145",
+  "payment_method": "card"
+}

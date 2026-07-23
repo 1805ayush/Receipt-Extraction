@@ -1,0 +1,88 @@
+{
+  "doc_id": "synth_id_d3_663801533",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Sate Khas Senayan",
+    "store_address": "Jl. Malioboro No.7",
+    "store_phone": "09963103018",
+    "date": "2024-02-07",
+    "time": "21:42:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Ayam Bakar",
+        "quantity": "2",
+        "unit_price": "30972",
+        "total_price": "61944"
+      },
+      {
+        "name": "Gado-Gado",
+        "quantity": "1",
+        "unit_price": "24766",
+        "total_price": "24766"
+      },
+      {
+        "name": "Nasi Putih",
+        "quantity": "1",
+        "unit_price": "9702",
+        "total_price": "9702"
+      },
+      {
+        "name": "Ayam Bakar",
+        "quantity": "2",
+        "unit_price": "33590",
+        "total_price": "67180"
+      }
+    ],
+    "subtotal": "163592",
+    "tax": "16359",
+    "service_charge": "8180",
+    "discount": null,
+    "total": "188131",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Sate Khas Senayan",
+      "store_address": "Jl. Malioboro No.7",
+      "store_phone": "09963103018",
+      "date": "2024-02-07",
+      "time": "21:42",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Ayam Bakar",
+          "quantity": 2,
+          "unit_price": "30972",
+          "total_price": "61944"
+        },
+        {
+          "name": "Gado-Gado",
+          "quantity": 1,
+          "unit_price": "24766",
+          "total_price": "24766"
+        },
+        {
+          "name": "Nasi Putih",
+          "quantity": 1,
+          "unit_price": "9702",
+          "total_price": "9702"
+        },
+        {
+          "name": "Ayam Bakar",
+          "quantity": 2,
+          "unit_price": "33590",
+          "total_price": "67180"
+        }
+      ],
+      "subtotal": "163592",
+      "tax": "16359",
+      "service_charge": "8180",
+      "total": "188131",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Sate Khas Senayan\",\n  \"store_address\": \"Jl. Malioboro No.7\",\n  \"store_phone\": \"09963103018\",\n  \"date\": \"2024-02-07\",\n  \"time\": \"21:42\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Ayam Bakar\",\n      \"quantity\": 2,\n      \"unit_price\": \"30972\",\n      \"total_price\": \"61944\"\n    },\n    {\n      \"name\": \"Gado-Gado\",\n      \"quantity\": 1,\n      \"unit_price\": \"24766\",\n      \"total_price\": \"24766\"\n    },\n    {\n      \"name\": \"Nasi Putih\",\n      \"quantity\": 1,\n      \"unit_price\": \"9702\",\n      \"total_price\": \"9702\"\n    },\n    {\n      \"name\": \"Ayam Bakar\",\n      \"quantity\": 2,\n      \"unit_price\": \"33590\",\n      \"total_price\": \"67180\"\n    }\n  ],\n  \"subtotal\": \"163592\",\n  \"tax\": \"16359\",\n  \"service_charge\": \"8180\",\n  \"total\": \"188131\",\n  \"payment_method\": \"card\"\n}"
+}

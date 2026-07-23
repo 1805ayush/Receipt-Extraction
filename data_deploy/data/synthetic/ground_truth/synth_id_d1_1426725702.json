@@ -1,0 +1,28 @@
+{
+  "store_name": "AYAM GEPREK JOSS",
+  "store_address": "Jl. Malioboro No.7",
+  "store_phone": "06845730034",
+  "date": "2024-05-29",
+  "time": "14:30",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Ayam Bakar",
+      "quantity": "1",
+      "unit_price": "28581",
+      "total_price": "28581"
+    },
+    {
+      "name": "Gado-Gado",
+      "quantity": "2",
+      "unit_price": "27508",
+      "total_price": "55016"
+    }
+  ],
+  "subtotal": "83597",
+  "tax": "8360",
+  "service_charge": "4180",
+  "discount": null,
+  "total": "96137",
+  "payment_method": "card"
+}

@@ -1,0 +1,46 @@
+{
+  "store_name": "Kopi Kenangan",
+  "store_address": "Jl. Legian No.112",
+  "store_phone": "09328214729",
+  "date": "2024-01-07",
+  "time": "19:28",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Es Teh Manis",
+      "quantity": "3",
+      "unit_price": "17838",
+      "total_price": "53514"
+    },
+    {
+      "name": "Kerupuk",
+      "quantity": "2",
+      "unit_price": "5907",
+      "total_price": "11814"
+    },
+    {
+      "name": "Gado-Gado",
+      "quantity": "1",
+      "unit_price": "23230",
+      "total_price": "23230"
+    },
+    {
+      "name": "Jus Alpukat",
+      "quantity": "1",
+      "unit_price": "15564",
+      "total_price": "15564"
+    },
+    {
+      "name": "Nasi Campur",
+      "quantity": "3",
+      "unit_price": "41058",
+      "total_price": "123174"
+    }
+  ],
+  "subtotal": "227296",
+  "tax": "22730",
+  "service_charge": "11365",
+  "discount": null,
+  "total": "261391",
+  "payment_method": "card"
+}

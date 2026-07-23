@@ -1,0 +1,135 @@
+{
+  "doc_id": "synth_us_d2_667643690",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Greenleaf Pharmacy",
+    "store_address": "701 Lakeview Blvd",
+    "store_phone": "(562) 666-8972",
+    "date": "2025-02-20",
+    "time": "16:16:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Sourdough Loaf",
+        "quantity": "1",
+        "unit_price": "5.56",
+        "total_price": "5.56"
+      },
+      {
+        "name": "Trail Mix",
+        "quantity": "1",
+        "unit_price": "6.20",
+        "total_price": "6.20"
+      },
+      {
+        "name": "Paper Towels",
+        "quantity": "1",
+        "unit_price": "8.00",
+        "total_price": "8.00"
+      },
+      {
+        "name": "Sparkling Water 6pk",
+        "quantity": "2",
+        "unit_price": "5.78",
+        "total_price": "11.56"
+      },
+      {
+        "name": "Ground Coffee 12oz",
+        "quantity": "2",
+        "unit_price": "11.24",
+        "total_price": "22.48"
+      },
+      {
+        "name": "Cheddar 8oz",
+        "quantity": "2",
+        "unit_price": "3.90",
+        "total_price": "7.80"
+      },
+      {
+        "name": "Trail Mix",
+        "quantity": "1",
+        "unit_price": "7.21",
+        "total_price": "7.21"
+      },
+      {
+        "name": "Turkey Sandwich",
+        "quantity": "1",
+        "unit_price": "8.94",
+        "total_price": "8.94"
+      }
+    ],
+    "subtotal": "77.75",
+    "tax": "6.41",
+    "service_charge": null,
+    "discount": null,
+    "total": "84.16",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Greenleaf Pharmacy",
+      "total": "84.16",
+      "store_address": "701 Lakeview Blvd",
+      "store_phone": "(562) 666-8972",
+      "date": "2025-02-20",
+      "time": "16:16",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Sourdough Loaf",
+          "quantity": 1,
+          "unit_price": "5.56",
+          "total_price": "5.56"
+        },
+        {
+          "name": "Trail Mix",
+          "quantity": 1,
+          "unit_price": "6.20",
+          "total_price": "6.20"
+        },
+        {
+          "name": "Paper Towels",
+          "quantity": 1,
+          "unit_price": "8.00",
+          "total_price": "8.00"
+        },
+        {
+          "name": "Sparkling Water 6pk",
+          "quantity": 2,
+          "unit_price": "5.78",
+          "total_price": "11.56"
+        },
+        {
+          "name": "Ground Coffee 12oz",
+          "quantity": 2,
+          "unit_price": "11.24",
+          "total_price": "22.48"
+        },
+        {
+          "name": "Cheddar 8oz",
+          "quantity": 2,
+          "unit_price": "3.90",
+          "total_price": "7.80"
+        },
+        {
+          "name": "Trail Mix",
+          "quantity": 1,
+          "unit_price": "7.21",
+          "total_price": "7.21"
+        },
+        {
+          "name": "Turkey Sandwich",
+          "quantity": 1,
+          "unit_price": "8.94",
+          "total_price": "8.94"
+        }
+      ],
+      "subtotal": "77.75",
+      "tax": "6.41",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Greenleaf Pharmacy\",\n  \"total\": \"84.16\",\n  \"store_address\": \"701 Lakeview Blvd\",\n  \"store_phone\": \"(562) 666-8972\",\n  \"date\": \"2025-02-20\",\n  \"time\": \"16:16\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Sourdough Loaf\",\n      \"quantity\": 1,\n      \"unit_price\": \"5.56\",\n      \"total_price\": \"5.56\"\n    },\n    {\n      \"name\": \"Trail Mix\",\n      \"quantity\": 1,\n      \"unit_price\": \"6.20\",\n      \"total_price\": \"6.20\"\n    },\n    {\n      \"name\": \"Paper Towels\",\n      \"quantity\": 1,\n      \"unit_price\": \"8.00\",\n      \"total_price\": \"8.00\"\n    },\n    {\n      \"name\": \"Sparkling Water 6pk\",\n      \"quantity\": 2,\n      \"unit_price\": \"5.78\",\n      \"total_price\": \"11.56\"\n    },\n    {\n      \"name\": \"Ground Coffee 12oz\",\n      \"quantity\": 2,\n      \"unit_price\": \"11.24\",\n      \"total_price\": \"22.48\"\n    },\n    {\n      \"name\": \"Cheddar 8oz\",\n      \"quantity\": 2,\n      \"unit_price\": \"3.90\",\n      \"total_price\": \"7.80\"\n    },\n    {\n      \"name\": \"Trail Mix\",\n      \"quantity\": 1,\n      \"unit_price\": \"7.21\",\n      \"total_price\": \"7.21\"\n    },\n    {\n      \"name\": \"Turkey Sandwich\",\n      \"quantity\": 1,\n      \"unit_price\": \"8.94\",\n      \"total_price\": \"8.94\"\n    }\n  ],\n  \"subtotal\": \"77.75\",\n  \"tax\": \"6.41\",\n  \"payment_method\": \"card\"\n}"
+}

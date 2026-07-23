@@ -1,0 +1,40 @@
+{
+  "store_name": "WARUNG BALI SARI",
+  "store_address": "Jl. Sudirman Kav.5",
+  "store_phone": "01949512227",
+  "date": "2024-03-29",
+  "time": "12:25",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Jus Alpukat",
+      "quantity": "3",
+      "unit_price": "23483",
+      "total_price": "70449"
+    },
+    {
+      "name": "Gado-Gado",
+      "quantity": "2",
+      "unit_price": "29133",
+      "total_price": "58266"
+    },
+    {
+      "name": "Nasi Campur",
+      "quantity": "1",
+      "unit_price": "57373",
+      "total_price": "57373"
+    },
+    {
+      "name": "Mie Goreng",
+      "quantity": "1",
+      "unit_price": "30239",
+      "total_price": "30239"
+    }
+  ],
+  "subtotal": "216327",
+  "tax": "21633",
+  "service_charge": "10816",
+  "discount": null,
+  "total": "248776",
+  "payment_method": "cash"
+}

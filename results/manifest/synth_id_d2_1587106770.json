@@ -1,0 +1,64 @@
+{
+  "doc_id": "synth_id_d2_1587106770",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Kopi Kenangan",
+    "store_address": "Jl. Malioboro No.7",
+    "store_phone": "01019585897",
+    "date": "2024-07-26",
+    "time": "09:37:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Mie Goreng",
+        "quantity": "3",
+        "unit_price": "37351",
+        "total_price": "112053"
+      },
+      {
+        "name": "Jus Alpukat",
+        "quantity": "1",
+        "unit_price": "27368",
+        "total_price": "27368"
+      }
+    ],
+    "subtotal": "139421",
+    "tax": "13942",
+    "service_charge": "6971",
+    "discount": null,
+    "total": "160334",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Kopi Kenangan",
+      "total": "160334",
+      "store_address": "Jl. Malioboro No.7",
+      "store_phone": "01019585897",
+      "date": "2024-07-26",
+      "time": "09:37",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Mie Goreng",
+          "quantity": 3,
+          "unit_price": "37351",
+          "total_price": "112053"
+        },
+        {
+          "name": "Jus Alpukat",
+          "quantity": 1,
+          "unit_price": "27368",
+          "total_price": "27368"
+        }
+      ],
+      "subtotal": "139421",
+      "tax": "13942",
+      "service_charge": "6971",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Kopi Kenangan\",\n  \"total\": \"160334\",\n  \"store_address\": \"Jl. Malioboro No.7\",\n  \"store_phone\": \"01019585897\",\n  \"date\": \"2024-07-26\",\n  \"time\": \"09:37\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Mie Goreng\",\n      \"quantity\": 3,\n      \"unit_price\": \"37351\",\n      \"total_price\": \"112053\"\n    },\n    {\n      \"name\": \"Jus Alpukat\",\n      \"quantity\": 1,\n      \"unit_price\": \"27368\",\n      \"total_price\": \"27368\"\n    }\n  ],\n  \"subtotal\": \"139421\",\n  \"tax\": \"13942\",\n  \"service_charge\": \"6971\",\n  \"payment_method\": \"cash\"\n}"
+}

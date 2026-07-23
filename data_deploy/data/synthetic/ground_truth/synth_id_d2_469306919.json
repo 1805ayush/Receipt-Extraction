@@ -1,0 +1,52 @@
+{
+  "store_name": "Kopi Kenangan",
+  "store_address": "Jl. Sudirman Kav.5",
+  "store_phone": "05970269882",
+  "date": "2025-06-28",
+  "time": "18:39",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Jus Alpukat",
+      "quantity": "2",
+      "unit_price": "23671",
+      "total_price": "47342"
+    },
+    {
+      "name": "Sate Ayam 10",
+      "quantity": "1",
+      "unit_price": "48426",
+      "total_price": "48426"
+    },
+    {
+      "name": "Mie Goreng",
+      "quantity": "2",
+      "unit_price": "24997",
+      "total_price": "49994"
+    },
+    {
+      "name": "Es Teh Manis",
+      "quantity": "1",
+      "unit_price": "10812",
+      "total_price": "10812"
+    },
+    {
+      "name": "Kerupuk",
+      "quantity": "2",
+      "unit_price": "4670",
+      "total_price": "9340"
+    },
+    {
+      "name": "Es Teh Manis",
+      "quantity": "1",
+      "unit_price": "9080",
+      "total_price": "9080"
+    }
+  ],
+  "subtotal": "174994",
+  "tax": "17499",
+  "service_charge": "8750",
+  "discount": "17499",
+  "total": "183744",
+  "payment_method": "card"
+}

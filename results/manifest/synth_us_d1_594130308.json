@@ -1,0 +1,51 @@
+{
+  "doc_id": "synth_us_d1_594130308",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "BLUE OAK GROCERY",
+    "store_address": "3305 Twin Oaks Rd",
+    "store_phone": "(494) 447-4670",
+    "date": "2024-12-11",
+    "time": "10:01:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Cold Brew 16oz",
+        "quantity": "3",
+        "unit_price": "4.93",
+        "total_price": "14.79"
+      }
+    ],
+    "subtotal": "14.79",
+    "tax": "1.22",
+    "service_charge": null,
+    "discount": null,
+    "total": "16.01",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "BLUE OAK GROCERY",
+      "total": "16.01",
+      "store_address": "3305 Twin Oaks Rd",
+      "store_phone": "(494) 447-4670",
+      "date": "2024-12-11",
+      "time": "10:01",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Cold Brew 16oz",
+          "quantity": 3,
+          "unit_price": "4.93",
+          "total_price": "14.79"
+        }
+      ],
+      "subtotal": "14.79",
+      "tax": "1.22",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"BLUE OAK GROCERY\",\n  \"total\": \"16.01\",\n  \"store_address\": \"3305 Twin Oaks Rd\",\n  \"store_phone\": \"(494) 447-4670\",\n  \"date\": \"2024-12-11\",\n  \"time\": \"10:01\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Cold Brew 16oz\",\n      \"quantity\": 3,\n      \"unit_price\": \"4.93\",\n      \"total_price\": \"14.79\"\n    }\n  ],\n  \"subtotal\": \"14.79\",\n  \"tax\": \"1.22\",\n  \"payment_method\": \"card\"\n}"
+}

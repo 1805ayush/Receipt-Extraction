@@ -1,0 +1,123 @@
+{
+  "doc_id": "synth_us_d1_232663462",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Harbor Fuel & Go",
+    "store_address": "3305 Twin Oaks Rd",
+    "store_phone": "(370) 372-4830",
+    "date": "2024-01-20",
+    "time": "10:02:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Sparkling Water 6pk",
+        "quantity": "1",
+        "unit_price": "5.58",
+        "total_price": "5.58"
+      },
+      {
+        "name": "Whole Milk 1gal",
+        "quantity": "1",
+        "unit_price": "4.09",
+        "total_price": "4.09"
+      },
+      {
+        "name": "Paper Towels",
+        "quantity": "3",
+        "unit_price": "8.62",
+        "total_price": "25.86"
+      },
+      {
+        "name": "Dish Soap",
+        "quantity": "2",
+        "unit_price": "3.90",
+        "total_price": "7.80"
+      },
+      {
+        "name": "Trail Mix",
+        "quantity": "2",
+        "unit_price": "5.84",
+        "total_price": "11.68"
+      },
+      {
+        "name": "Cheddar 8oz",
+        "quantity": "1",
+        "unit_price": "3.36",
+        "total_price": "3.36"
+      },
+      {
+        "name": "Trail Mix",
+        "quantity": "1",
+        "unit_price": "6.81",
+        "total_price": "6.81"
+      }
+    ],
+    "subtotal": "65.18",
+    "tax": "5.38",
+    "service_charge": null,
+    "discount": null,
+    "total": "70.56",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Harbor Fuel & Go",
+      "total": "70.56",
+      "store_address": "3305 Twin Oaks Rd",
+      "store_phone": "(370) 372-4830",
+      "date": "2024-01-20",
+      "time": "10:02",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Sparkling Water 6pk",
+          "quantity": 1,
+          "unit_price": "5.58",
+          "total_price": "5.58"
+        },
+        {
+          "name": "Whole Milk 1gal",
+          "quantity": 1,
+          "unit_price": "4.09",
+          "total_price": "4.09"
+        },
+        {
+          "name": "Paper Towels",
+          "quantity": 3,
+          "unit_price": "8.62",
+          "total_price": "25.86"
+        },
+        {
+          "name": "Dish Soap",
+          "quantity": 2,
+          "unit_price": "3.90",
+          "total_price": "7.80"
+        },
+        {
+          "name": "Trail Mix",
+          "quantity": 2,
+          "unit_price": "5.84",
+          "total_price": "11.68"
+        },
+        {
+          "name": "Cheddar 8oz",
+          "quantity": 1,
+          "unit_price": "3.36",
+          "total_price": "3.36"
+        },
+        {
+          "name": "Trail Mix",
+          "quantity": 1,
+          "unit_price": "6.81",
+          "total_price": "6.81"
+        }
+      ],
+      "subtotal": "65.18",
+      "tax": "5.38",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Harbor Fuel & Go\",\n  \"total\": \"70.56\",\n  \"store_address\": \"3305 Twin Oaks Rd\",\n  \"store_phone\": \"(370) 372-4830\",\n  \"date\": \"2024-01-20\",\n  \"time\": \"10:02\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Sparkling Water 6pk\",\n      \"quantity\": 1,\n      \"unit_price\": \"5.58\",\n      \"total_price\": \"5.58\"\n    },\n    {\n      \"name\": \"Whole Milk 1gal\",\n      \"quantity\": 1,\n      \"unit_price\": \"4.09\",\n      \"total_price\": \"4.09\"\n    },\n    {\n      \"name\": \"Paper Towels\",\n      \"quantity\": 3,\n      \"unit_price\": \"8.62\",\n      \"total_price\": \"25.86\"\n    },\n    {\n      \"name\": \"Dish Soap\",\n      \"quantity\": 2,\n      \"unit_price\": \"3.90\",\n      \"total_price\": \"7.80\"\n    },\n    {\n      \"name\": \"Trail Mix\",\n      \"quantity\": 2,\n      \"unit_price\": \"5.84\",\n      \"total_price\": \"11.68\"\n    },\n    {\n      \"name\": \"Cheddar 8oz\",\n      \"quantity\": 1,\n      \"unit_price\": \"3.36\",\n      \"total_price\": \"3.36\"\n    },\n    {\n      \"name\": \"Trail Mix\",\n      \"quantity\": 1,\n      \"unit_price\": \"6.81\",\n      \"total_price\": \"6.81\"\n    }\n  ],\n  \"subtotal\": \"65.18\",\n  \"tax\": \"5.38\",\n  \"payment_method\": \"card\"\n}"
+}

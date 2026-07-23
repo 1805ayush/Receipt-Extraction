@@ -1,0 +1,124 @@
+{
+  "doc_id": "synth_id_d1_136505587",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "WARUNG BALI SARI",
+    "store_address": "Jl. Legian No.112",
+    "store_phone": "09560155726",
+    "date": "2024-06-30",
+    "time": "09:25:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Es Teh Manis",
+        "quantity": "1",
+        "unit_price": "10672",
+        "total_price": "10672"
+      },
+      {
+        "name": "Ayam Bakar",
+        "quantity": "1",
+        "unit_price": "30690",
+        "total_price": "30690"
+      },
+      {
+        "name": "Kerupuk",
+        "quantity": "1",
+        "unit_price": "7614",
+        "total_price": "7614"
+      },
+      {
+        "name": "Kerupuk",
+        "quantity": "2",
+        "unit_price": "4847",
+        "total_price": "9694"
+      },
+      {
+        "name": "Mie Goreng",
+        "quantity": "1",
+        "unit_price": "30972",
+        "total_price": "30972"
+      },
+      {
+        "name": "Jus Alpukat",
+        "quantity": "1",
+        "unit_price": "25027",
+        "total_price": "25027"
+      },
+      {
+        "name": "Sate Ayam 10",
+        "quantity": "1",
+        "unit_price": "35868",
+        "total_price": "35868"
+      }
+    ],
+    "subtotal": "150537",
+    "tax": "15054",
+    "service_charge": "7527",
+    "discount": null,
+    "total": "173118",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "WARUNG BALI SARI",
+      "total": "173118",
+      "store_address": "Jl. Legian No.112",
+      "store_phone": "09560155726",
+      "date": "2024-06-30",
+      "time": "09:25",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Es Teh Manis",
+          "quantity": "1",
+          "unit_price": "10672",
+          "total_price": "10672"
+        },
+        {
+          "name": "Ayam Bakar",
+          "quantity": "1",
+          "unit_price": "30690",
+          "total_price": "30690"
+        },
+        {
+          "name": "Kerupuk",
+          "quantity": "1",
+          "unit_price": "7614",
+          "total_price": "7614"
+        },
+        {
+          "name": "Kerupuk",
+          "quantity": "2",
+          "unit_price": "4847",
+          "total_price": "9694"
+        },
+        {
+          "name": "Mie Goreng",
+          "quantity": "1",
+          "unit_price": "30972",
+          "total_price": "30972"
+        },
+        {
+          "name": "Jus Alpukat",
+          "quantity": "1",
+          "unit_price": "25027",
+          "total_price": "25027"
+        },
+        {
+          "name": "Sate Ayam 10",
+          "quantity": "1",
+          "unit_price": "35868",
+          "total_price": "35868"
+        }
+      ],
+      "subtotal": "150537",
+      "tax": "15054",
+      "service_charge": "7527",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"WARUNG BALI SARI\",\n  \"total\": \"173118\",\n  \"store_address\": \"Jl. Legian No.112\",\n  \"store_phone\": \"09560155726\",\n  \"date\": \"2024-06-30\",\n  \"time\": \"09:25\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Es Teh Manis\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"10672\",\n      \"total_price\": \"10672\"\n    },\n    {\n      \"name\": \"Ayam Bakar\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"30690\",\n      \"total_price\": \"30690\"\n    },\n    {\n      \"name\": \"Kerupuk\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"7614\",\n      \"total_price\": \"7614\"\n    },\n    {\n      \"name\": \"Kerupuk\",\n      \"quantity\": \"2\",\n      \"unit_price\": \"4847\",\n      \"total_price\": \"9694\"\n    },\n    {\n      \"name\": \"Mie Goreng\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"30972\",\n      \"total_price\": \"30972\"\n    },\n    {\n      \"name\": \"Jus Alpukat\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"25027\",\n      \"total_price\": \"25027\"\n    },\n    {\n      \"name\": \"Sate Ayam 10\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"35868\",\n      \"total_price\": \"35868\"\n    }\n  ],\n  \"subtotal\": \"150537\",\n  \"tax\": \"15054\",\n  \"service_charge\": \"7527\",\n  \"payment_method\": \"cash\"\n}"
+}

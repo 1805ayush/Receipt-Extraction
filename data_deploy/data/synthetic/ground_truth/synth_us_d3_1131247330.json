@@ -1,0 +1,46 @@
+{
+  "store_name": "Corner Market",
+  "store_address": "701 Lakeview Blvd",
+  "store_phone": "(913) 782-2009",
+  "date": "2025-04-23",
+  "time": "14:21",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Cheddar 8oz",
+      "quantity": "2",
+      "unit_price": "4.29",
+      "total_price": "8.58"
+    },
+    {
+      "name": "Dish Soap",
+      "quantity": "1",
+      "unit_price": "4.27",
+      "total_price": "4.27"
+    },
+    {
+      "name": "Turkey Sandwich",
+      "quantity": "1",
+      "unit_price": "6.66",
+      "total_price": "6.66"
+    },
+    {
+      "name": "Sparkling Water 6pk",
+      "quantity": "1",
+      "unit_price": "6.60",
+      "total_price": "6.60"
+    },
+    {
+      "name": "Bananas /lb",
+      "quantity": "2",
+      "unit_price": "0.57",
+      "total_price": "1.14"
+    }
+  ],
+  "subtotal": "27.25",
+  "tax": "2.25",
+  "service_charge": null,
+  "discount": null,
+  "total": "29.50",
+  "payment_method": "mobile"
+}

@@ -1,0 +1,22 @@
+{
+  "store_name": "QuickStop #4417",
+  "store_address": "3305 Twin Oaks Rd",
+  "store_phone": "(693) 369-7451",
+  "date": "2024-06-12",
+  "time": "07:29",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Trail Mix",
+      "quantity": "1",
+      "unit_price": "5.72",
+      "total_price": "5.72"
+    }
+  ],
+  "subtotal": "5.72",
+  "tax": "0.47",
+  "service_charge": null,
+  "discount": null,
+  "total": "6.19",
+  "payment_method": "mobile"
+}

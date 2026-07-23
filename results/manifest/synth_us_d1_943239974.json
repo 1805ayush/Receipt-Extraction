@@ -1,0 +1,123 @@
+{
+  "doc_id": "synth_us_d1_943239974",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "RIVERSIDE DELI",
+    "store_address": "701 Lakeview Blvd",
+    "store_phone": "(932) 268-2775",
+    "date": "2024-11-13",
+    "time": "11:19:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Paper Towels",
+        "quantity": "1",
+        "unit_price": "6.63",
+        "total_price": "6.63"
+      },
+      {
+        "name": "Ground Coffee 12oz",
+        "quantity": "2",
+        "unit_price": "9.14",
+        "total_price": "18.28"
+      },
+      {
+        "name": "Whole Milk 1gal",
+        "quantity": "1",
+        "unit_price": "4.39",
+        "total_price": "4.39"
+      },
+      {
+        "name": "Bananas /lb",
+        "quantity": "1",
+        "unit_price": "0.56",
+        "total_price": "0.56"
+      },
+      {
+        "name": "Cheddar 8oz",
+        "quantity": "1",
+        "unit_price": "4.34",
+        "total_price": "4.34"
+      },
+      {
+        "name": "Bananas /lb",
+        "quantity": "1",
+        "unit_price": "0.75",
+        "total_price": "0.75"
+      },
+      {
+        "name": "Dish Soap",
+        "quantity": "1",
+        "unit_price": "3.74",
+        "total_price": "3.74"
+      }
+    ],
+    "subtotal": "38.69",
+    "tax": "3.19",
+    "service_charge": null,
+    "discount": null,
+    "total": "41.88",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "RIVERSIDE DELI",
+      "total": "41.88",
+      "store_address": "701 Lakeview Blvd",
+      "store_phone": "(932) 268-2775",
+      "date": "2024-11-13",
+      "time": "11:19",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Paper Towels",
+          "quantity": 1,
+          "unit_price": "6.63",
+          "total_price": "6.63"
+        },
+        {
+          "name": "Ground Coffee 12oz",
+          "quantity": 2,
+          "unit_price": "9.14",
+          "total_price": "18.28"
+        },
+        {
+          "name": "Whole Milk 1gal",
+          "quantity": 1,
+          "unit_price": "4.39",
+          "total_price": "4.39"
+        },
+        {
+          "name": "Bananas /lb",
+          "quantity": 1,
+          "unit_price": "0.56",
+          "total_price": "0.56"
+        },
+        {
+          "name": "Cheddar 8oz",
+          "quantity": 1,
+          "unit_price": "4.34",
+          "total_price": "4.34"
+        },
+        {
+          "name": "Bananas /lb",
+          "quantity": 1,
+          "unit_price": "0.75",
+          "total_price": "0.75"
+        },
+        {
+          "name": "Dish Soap",
+          "quantity": 1,
+          "unit_price": "3.74",
+          "total_price": "3.74"
+        }
+      ],
+      "subtotal": "38.69",
+      "tax": "3.19",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"RIVERSIDE DELI\",\n  \"total\": \"41.88\",\n  \"store_address\": \"701 Lakeview Blvd\",\n  \"store_phone\": \"(932) 268-2775\",\n  \"date\": \"2024-11-13\",\n  \"time\": \"11:19\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Paper Towels\",\n      \"quantity\": 1,\n      \"unit_price\": \"6.63\",\n      \"total_price\": \"6.63\"\n    },\n    {\n      \"name\": \"Ground Coffee 12oz\",\n      \"quantity\": 2,\n      \"unit_price\": \"9.14\",\n      \"total_price\": \"18.28\"\n    },\n    {\n      \"name\": \"Whole Milk 1gal\",\n      \"quantity\": 1,\n      \"unit_price\": \"4.39\",\n      \"total_price\": \"4.39\"\n    },\n    {\n      \"name\": \"Bananas /lb\",\n      \"quantity\": 1,\n      \"unit_price\": \"0.56\",\n      \"total_price\": \"0.56\"\n    },\n    {\n      \"name\": \"Cheddar 8oz\",\n      \"quantity\": 1,\n      \"unit_price\": \"4.34\",\n      \"total_price\": \"4.34\"\n    },\n    {\n      \"name\": \"Bananas /lb\",\n      \"quantity\": 1,\n      \"unit_price\": \"0.75\",\n      \"total_price\": \"0.75\"\n    },\n    {\n      \"name\": \"Dish Soap\",\n      \"quantity\": 1,\n      \"unit_price\": \"3.74\",\n      \"total_price\": \"3.74\"\n    }\n  ],\n  \"subtotal\": \"38.69\",\n  \"tax\": \"3.19\",\n  \"payment_method\": \"cash\"\n}"
+}

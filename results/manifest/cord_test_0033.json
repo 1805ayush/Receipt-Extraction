@@ -1,0 +1,98 @@
+{
+  "doc_id": "cord_test_0033",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "UNION",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "USD",
+    "items": [
+      {
+        "name": "GRILLED BABY POTATO (R",
+        "quantity": "1",
+        "unit_price": "50500",
+        "total_price": "50500"
+      },
+      {
+        "name": "HOT TUNA",
+        "quantity": "1",
+        "unit_price": "67000",
+        "total_price": "67000"
+      },
+      {
+        "name": "HOT TUNA",
+        "quantity": "1",
+        "unit_price": "67000",
+        "total_price": "67000"
+      }
+    ],
+    "subtotal": "117500",
+    "tax": "19557",
+    "service_charge": "11070",
+    "discount": "67000",
+    "total": "148127",
+    "payment_method": "unknown"
+  },
+  "raw_samples": [
+    {
+      "total": "148127",
+      "items": [
+        {
+          "name": "GRILLED BABY POTATO (R",
+          "quantity": 1,
+          "unit_price": "50500",
+          "total_price": "50500"
+        },
+        {
+          "name": "HOT TUNA",
+          "quantity": 1,
+          "unit_price": "67000",
+          "total_price": "67000"
+        },
+        {
+          "name": "HOT TUNA",
+          "quantity": 1,
+          "unit_price": "67000",
+          "total_price": "67000"
+        }
+      ],
+      "subtotal": "117500",
+      "tax": "19557",
+      "service_charge": "11070",
+      "discount": "67000"
+    },
+    {
+      "store_name": "UNION",
+      "total": "148127",
+      "items": [
+        {
+          "name": "GRILLED BABY POTATO (R",
+          "quantity": 1,
+          "unit_price": "50500",
+          "total_price": "50500"
+        },
+        {
+          "name": "HOT TUNA",
+          "quantity": 1,
+          "unit_price": "67000",
+          "total_price": "67000"
+        },
+        {
+          "name": "HOT TUNA",
+          "quantity": 1,
+          "unit_price": "67000",
+          "total_price": "67000"
+        }
+      ],
+      "subtotal": "117500",
+      "tax": "19557",
+      "service_charge": "11070",
+      "discount": "67000"
+    }
+  ],
+  "attempts": 1,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"UNION\",\n  \"total\": \"148127\",\n  \"items\": [\n    {\n      \"name\": \"GRILLED BABY POTATO (R\",\n      \"quantity\": 1,\n      \"unit_price\": \"50500\",\n      \"total_price\": \"50500\"\n    },\n    {\n      \"name\": \"HOT TUNA\",\n      \"quantity\": 1,\n      \"unit_price\": \"67000\",\n      \"total_price\": \"67000\"\n    },\n    {\n      \"name\": \"HOT TUNA\",\n      \"quantity\": 1,\n      \"unit_price\": \"67000\",\n      \"total_price\": \"67000\"\n    }\n  ],\n  \"subtotal\": \"117500\",\n  \"tax\": \"19557\",\n  \"service_charge\": \"11070\",\n  \"discount\": \"67000\"\n}"
+}

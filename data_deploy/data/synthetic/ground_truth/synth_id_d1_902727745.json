@@ -1,0 +1,28 @@
+{
+  "store_name": "Sate Khas Senayan",
+  "store_address": "Jl. Malioboro No.7",
+  "store_phone": "09003723209",
+  "date": "2024-04-20",
+  "time": "14:55",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Nasi Putih",
+      "quantity": "1",
+      "unit_price": "9892",
+      "total_price": "9892"
+    },
+    {
+      "name": "Kopi Susu",
+      "quantity": "1",
+      "unit_price": "31160",
+      "total_price": "31160"
+    }
+  ],
+  "subtotal": "41052",
+  "tax": "4105",
+  "service_charge": "2053",
+  "discount": null,
+  "total": "47210",
+  "payment_method": "card"
+}

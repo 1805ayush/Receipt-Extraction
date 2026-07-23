@@ -1,0 +1,123 @@
+{
+  "doc_id": "synth_us_d1_1817363615",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "QuickStop #4417",
+    "store_address": "88 Harbor St",
+    "store_phone": "(919) 782-3529",
+    "date": "2024-05-08",
+    "time": "11:04:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Dish Soap",
+        "quantity": "1",
+        "unit_price": "2.59",
+        "total_price": "2.59"
+      },
+      {
+        "name": "Bananas /lb",
+        "quantity": "3",
+        "unit_price": "0.78",
+        "total_price": "2.34"
+      },
+      {
+        "name": "Whole Milk 1gal",
+        "quantity": "1",
+        "unit_price": "4.09",
+        "total_price": "4.09"
+      },
+      {
+        "name": "Turkey Sandwich",
+        "quantity": "2",
+        "unit_price": "9.05",
+        "total_price": "18.10"
+      },
+      {
+        "name": "Cheddar 8oz",
+        "quantity": "1",
+        "unit_price": "3.23",
+        "total_price": "3.23"
+      },
+      {
+        "name": "Turkey Sandwich",
+        "quantity": "2",
+        "unit_price": "7.91",
+        "total_price": "15.82"
+      },
+      {
+        "name": "Sourdough Loaf",
+        "quantity": "1",
+        "unit_price": "6.09",
+        "total_price": "6.09"
+      }
+    ],
+    "subtotal": "52.26",
+    "tax": "4.31",
+    "service_charge": null,
+    "discount": null,
+    "total": "56.57",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "QuickStop #4417",
+      "total": "56.57",
+      "store_address": "88 Harbor St",
+      "store_phone": "(919) 782-3529",
+      "date": "2024-05-08",
+      "time": "11:04",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Dish Soap",
+          "quantity": 1,
+          "unit_price": "2.59",
+          "total_price": "2.59"
+        },
+        {
+          "name": "Bananas /lb",
+          "quantity": 3,
+          "unit_price": "0.78",
+          "total_price": "2.34"
+        },
+        {
+          "name": "Whole Milk 1gal",
+          "quantity": 1,
+          "unit_price": "4.09",
+          "total_price": "4.09"
+        },
+        {
+          "name": "Turkey Sandwich",
+          "quantity": 2,
+          "unit_price": "9.05",
+          "total_price": "18.10"
+        },
+        {
+          "name": "Cheddar 8oz",
+          "quantity": 1,
+          "unit_price": "3.23",
+          "total_price": "3.23"
+        },
+        {
+          "name": "Turkey Sandwich",
+          "quantity": 2,
+          "unit_price": "7.91",
+          "total_price": "15.82"
+        },
+        {
+          "name": "Sourdough Loaf",
+          "quantity": 1,
+          "unit_price": "6.09",
+          "total_price": "6.09"
+        }
+      ],
+      "subtotal": "52.26",
+      "tax": "4.31",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"QuickStop #4417\",\n  \"total\": \"56.57\",\n  \"store_address\": \"88 Harbor St\",\n  \"store_phone\": \"(919) 782-3529\",\n  \"date\": \"2024-05-08\",\n  \"time\": \"11:04\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Dish Soap\",\n      \"quantity\": 1,\n      \"unit_price\": \"2.59\",\n      \"total_price\": \"2.59\"\n    },\n    {\n      \"name\": \"Bananas /lb\",\n      \"quantity\": 3,\n      \"unit_price\": \"0.78\",\n      \"total_price\": \"2.34\"\n    },\n    {\n      \"name\": \"Whole Milk 1gal\",\n      \"quantity\": 1,\n      \"unit_price\": \"4.09\",\n      \"total_price\": \"4.09\"\n    },\n    {\n      \"name\": \"Turkey Sandwich\",\n      \"quantity\": 2,\n      \"unit_price\": \"9.05\",\n      \"total_price\": \"18.10\"\n    },\n    {\n      \"name\": \"Cheddar 8oz\",\n      \"quantity\": 1,\n      \"unit_price\": \"3.23\",\n      \"total_price\": \"3.23\"\n    },\n    {\n      \"name\": \"Turkey Sandwich\",\n      \"quantity\": 2,\n      \"unit_price\": \"7.91\",\n      \"total_price\": \"15.82\"\n    },\n    {\n      \"name\": \"Sourdough Loaf\",\n      \"quantity\": 1,\n      \"unit_price\": \"6.09\",\n      \"total_price\": \"6.09\"\n    }\n  ],\n  \"subtotal\": \"52.26\",\n  \"tax\": \"4.31\",\n  \"payment_method\": \"card\"\n}"
+}

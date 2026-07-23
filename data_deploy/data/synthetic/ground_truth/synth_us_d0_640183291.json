@@ -1,0 +1,40 @@
+{
+  "store_name": "PORT CITY HARDWARE",
+  "store_address": "88 Harbor St",
+  "store_phone": "(662) 909-6699",
+  "date": "2024-02-14",
+  "time": "19:17",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "AA Batteries 4pk",
+      "quantity": "2",
+      "unit_price": "6.28",
+      "total_price": "12.56"
+    },
+    {
+      "name": "Sourdough Loaf",
+      "quantity": "1",
+      "unit_price": "6.27",
+      "total_price": "6.27"
+    },
+    {
+      "name": "Ground Coffee 12oz",
+      "quantity": "1",
+      "unit_price": "8.37",
+      "total_price": "8.37"
+    },
+    {
+      "name": "Turkey Sandwich",
+      "quantity": "1",
+      "unit_price": "7.80",
+      "total_price": "7.80"
+    }
+  ],
+  "subtotal": "35.00",
+  "tax": "2.89",
+  "service_charge": null,
+  "discount": null,
+  "total": "37.89",
+  "payment_method": "cash"
+}

@@ -1,0 +1,52 @@
+{
+  "doc_id": "synth_id_d3_1603828849",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Toko Sembako Makmur",
+    "store_address": "Jl. Legian No:112",
+    "store_phone": "06510326283",
+    "date": "2024-04-25",
+    "time": "16:11:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Sate Ayam 10",
+        "quantity": "1",
+        "unit_price": "38040",
+        "total_price": "38040"
+      }
+    ],
+    "subtotal": "38040",
+    "tax": "3804",
+    "service_charge": "1902",
+    "discount": null,
+    "total": "43746",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Toko Sembako Makmur",
+      "total": "43746",
+      "store_address": "Jl. Legian No:112",
+      "store_phone": "06510326283",
+      "date": "2024-04-25",
+      "time": "16:11",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Sate Ayam 10",
+          "quantity": 1,
+          "unit_price": "38040",
+          "total_price": "38040"
+        }
+      ],
+      "subtotal": "38040",
+      "tax": "3804",
+      "service_charge": "1902",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Toko Sembako Makmur\",\n  \"total\": \"43746\",\n  \"store_address\": \"Jl. Legian No:112\",\n  \"store_phone\": \"06510326283\",\n  \"date\": \"2024-04-25\",\n  \"time\": \"16:11\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Sate Ayam 10\",\n      \"quantity\": 1,\n      \"unit_price\": \"38040\",\n      \"total_price\": \"38040\"\n    }\n  ],\n  \"subtotal\": \"38040\",\n  \"tax\": \"3804\",\n  \"service_charge\": \"1902\",\n  \"payment_method\": \"card\"\n}"
+}

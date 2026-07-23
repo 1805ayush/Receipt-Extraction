@@ -1,0 +1,76 @@
+{
+  "doc_id": "synth_id_d1_440213415",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "AYAM GEPREK JOSS",
+    "store_address": "Jl. Legian No.112",
+    "store_phone": "09943451857",
+    "date": "2024-03-02",
+    "time": "22:59:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Mie Goreng",
+        "quantity": "1",
+        "unit_price": "33666",
+        "total_price": "33666"
+      },
+      {
+        "name": "Nasi Putih",
+        "quantity": "2",
+        "unit_price": "7205",
+        "total_price": "14410"
+      },
+      {
+        "name": "Jus Alpukat",
+        "quantity": "2",
+        "unit_price": "17196",
+        "total_price": "34392"
+      }
+    ],
+    "subtotal": "82468",
+    "tax": "8247",
+    "service_charge": "4123",
+    "discount": null,
+    "total": "94838",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "AYAM GEPREK JOSS",
+      "total": "94838",
+      "store_address": "Jl. Legian No.112",
+      "store_phone": "09943451857",
+      "date": "2024-03-02",
+      "time": "22:59",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Mie Goreng",
+          "quantity": 1,
+          "unit_price": "33666",
+          "total_price": "33666"
+        },
+        {
+          "name": "Nasi Putih",
+          "quantity": 2,
+          "unit_price": "7205",
+          "total_price": "14410"
+        },
+        {
+          "name": "Jus Alpukat",
+          "quantity": 2,
+          "unit_price": "17196",
+          "total_price": "34392"
+        }
+      ],
+      "subtotal": "82468",
+      "tax": "8247",
+      "service_charge": "4123",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"AYAM GEPREK JOSS\",\n  \"total\": \"94838\",\n  \"store_address\": \"Jl. Legian No.112\",\n  \"store_phone\": \"09943451857\",\n  \"date\": \"2024-03-02\",\n  \"time\": \"22:59\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Mie Goreng\",\n      \"quantity\": 1,\n      \"unit_price\": \"33666\",\n      \"total_price\": \"33666\"\n    },\n    {\n      \"name\": \"Nasi Putih\",\n      \"quantity\": 2,\n      \"unit_price\": \"7205\",\n      \"total_price\": \"14410\"\n    },\n    {\n      \"name\": \"Jus Alpukat\",\n      \"quantity\": 2,\n      \"unit_price\": \"17196\",\n      \"total_price\": \"34392\"\n    }\n  ],\n  \"subtotal\": \"82468\",\n  \"tax\": \"8247\",\n  \"service_charge\": \"4123\",\n  \"payment_method\": \"card\"\n}"
+}

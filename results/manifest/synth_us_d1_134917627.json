@@ -1,0 +1,87 @@
+{
+  "doc_id": "synth_us_d1_134917627",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "MAPLE & MAIN BOOKS",
+    "store_address": "88 Harbor St",
+    "store_phone": "(277) 893-3790",
+    "date": "2025-03-15",
+    "time": "18:11:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Paper Towels",
+        "quantity": "1",
+        "unit_price": "6.97",
+        "total_price": "6.97"
+      },
+      {
+        "name": "Turkey Sandwich",
+        "quantity": "3",
+        "unit_price": "7.67",
+        "total_price": "23.01"
+      },
+      {
+        "name": "Dish Soap",
+        "quantity": "3",
+        "unit_price": "4.06",
+        "total_price": "12.18"
+      },
+      {
+        "name": "AA Batteries 4pk",
+        "quantity": "2",
+        "unit_price": "6.24",
+        "total_price": "12.48"
+      }
+    ],
+    "subtotal": "54.64",
+    "tax": "4.51",
+    "service_charge": null,
+    "discount": null,
+    "total": "59.15",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "MAPLE & MAIN BOOKS",
+      "total": "59.15",
+      "store_address": "88 Harbor St",
+      "store_phone": "(277) 893-3790",
+      "date": "2025-03-15",
+      "time": "18:11",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Paper Towels",
+          "quantity": 1,
+          "unit_price": "6.97",
+          "total_price": "6.97"
+        },
+        {
+          "name": "Turkey Sandwich",
+          "quantity": 3,
+          "unit_price": "7.67",
+          "total_price": "23.01"
+        },
+        {
+          "name": "Dish Soap",
+          "quantity": 3,
+          "unit_price": "4.06",
+          "total_price": "12.18"
+        },
+        {
+          "name": "AA Batteries 4pk",
+          "quantity": 2,
+          "unit_price": "6.24",
+          "total_price": "12.48"
+        }
+      ],
+      "subtotal": "54.64",
+      "tax": "4.51",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"MAPLE & MAIN BOOKS\",\n  \"total\": \"59.15\",\n  \"store_address\": \"88 Harbor St\",\n  \"store_phone\": \"(277) 893-3790\",\n  \"date\": \"2025-03-15\",\n  \"time\": \"18:11\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Paper Towels\",\n      \"quantity\": 1,\n      \"unit_price\": \"6.97\",\n      \"total_price\": \"6.97\"\n    },\n    {\n      \"name\": \"Turkey Sandwich\",\n      \"quantity\": 3,\n      \"unit_price\": \"7.67\",\n      \"total_price\": \"23.01\"\n    },\n    {\n      \"name\": \"Dish Soap\",\n      \"quantity\": 3,\n      \"unit_price\": \"4.06\",\n      \"total_price\": \"12.18\"\n    },\n    {\n      \"name\": \"AA Batteries 4pk\",\n      \"quantity\": 2,\n      \"unit_price\": \"6.24\",\n      \"total_price\": \"12.48\"\n    }\n  ],\n  \"subtotal\": \"54.64\",\n  \"tax\": \"4.51\",\n  \"payment_method\": \"card\"\n}"
+}

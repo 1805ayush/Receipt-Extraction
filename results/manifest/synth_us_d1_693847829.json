@@ -1,0 +1,99 @@
+{
+  "doc_id": "synth_us_d1_693847829",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Greenleaf Pharmacy",
+    "store_address": "88 Harbor St",
+    "store_phone": "(932) 578-9185",
+    "date": "2025-06-06",
+    "time": "21:54:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Whole Milk 1gal",
+        "quantity": "1",
+        "unit_price": "4.55",
+        "total_price": "4.55"
+      },
+      {
+        "name": "Paper Towels",
+        "quantity": "2",
+        "unit_price": "9.16",
+        "total_price": "18.32"
+      },
+      {
+        "name": "Ground Coffee 12oz",
+        "quantity": "2",
+        "unit_price": "9.53",
+        "total_price": "19.06"
+      },
+      {
+        "name": "Ground Coffee 12oz",
+        "quantity": "2",
+        "unit_price": "12.03",
+        "total_price": "24.06"
+      },
+      {
+        "name": "Turkey Sandwich",
+        "quantity": "2",
+        "unit_price": "9.74",
+        "total_price": "19.48"
+      }
+    ],
+    "subtotal": "85.47",
+    "tax": "7.05",
+    "service_charge": null,
+    "discount": null,
+    "total": "92.52",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Greenleaf Pharmacy",
+      "total": "92.52",
+      "store_address": "88 Harbor St",
+      "store_phone": "(932) 578-9185",
+      "date": "2025-06-06",
+      "time": "21:54",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Whole Milk 1gal",
+          "quantity": 1,
+          "unit_price": "4.55",
+          "total_price": "4.55"
+        },
+        {
+          "name": "Paper Towels",
+          "quantity": 2,
+          "unit_price": "9.16",
+          "total_price": "18.32"
+        },
+        {
+          "name": "Ground Coffee 12oz",
+          "quantity": 2,
+          "unit_price": "9.53",
+          "total_price": "19.06"
+        },
+        {
+          "name": "Ground Coffee 12oz",
+          "quantity": 2,
+          "unit_price": "12.03",
+          "total_price": "24.06"
+        },
+        {
+          "name": "Turkey Sandwich",
+          "quantity": 2,
+          "unit_price": "9.74",
+          "total_price": "19.48"
+        }
+      ],
+      "subtotal": "85.47",
+      "tax": "7.05",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Greenleaf Pharmacy\",\n  \"total\": \"92.52\",\n  \"store_address\": \"88 Harbor St\",\n  \"store_phone\": \"(932) 578-9185\",\n  \"date\": \"2025-06-06\",\n  \"time\": \"21:54\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Whole Milk 1gal\",\n      \"quantity\": 1,\n      \"unit_price\": \"4.55\",\n      \"total_price\": \"4.55\"\n    },\n    {\n      \"name\": \"Paper Towels\",\n      \"quantity\": 2,\n      \"unit_price\": \"9.16\",\n      \"total_price\": \"18.32\"\n    },\n    {\n      \"name\": \"Ground Coffee 12oz\",\n      \"quantity\": 2,\n      \"unit_price\": \"9.53\",\n      \"total_price\": \"19.06\"\n    },\n    {\n      \"name\": \"Ground Coffee 12oz\",\n      \"quantity\": 2,\n      \"unit_price\": \"12.03\",\n      \"total_price\": \"24.06\"\n    },\n    {\n      \"name\": \"Turkey Sandwich\",\n      \"quantity\": 2,\n      \"unit_price\": \"9.74\",\n      \"total_price\": \"19.48\"\n    }\n  ],\n  \"subtotal\": \"85.47\",\n  \"tax\": \"7.05\",\n  \"payment_method\": \"cash\"\n}"
+}

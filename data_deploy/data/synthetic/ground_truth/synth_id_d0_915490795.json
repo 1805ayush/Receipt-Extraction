@@ -1,0 +1,58 @@
+{
+  "store_name": "AYAM GEPREK JOSS",
+  "store_address": "Jl. Sudirman Kav.5",
+  "store_phone": "02173882477",
+  "date": "2025-01-25",
+  "time": "13:58",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Ayam Bakar",
+      "quantity": "1",
+      "unit_price": "38277",
+      "total_price": "38277"
+    },
+    {
+      "name": "Gado-Gado",
+      "quantity": "2",
+      "unit_price": "33911",
+      "total_price": "67822"
+    },
+    {
+      "name": "Kopi Susu",
+      "quantity": "3",
+      "unit_price": "26268",
+      "total_price": "78804"
+    },
+    {
+      "name": "Kerupuk",
+      "quantity": "1",
+      "unit_price": "5440",
+      "total_price": "5440"
+    },
+    {
+      "name": "Jus Alpukat",
+      "quantity": "3",
+      "unit_price": "19115",
+      "total_price": "57345"
+    },
+    {
+      "name": "Jus Alpukat",
+      "quantity": "2",
+      "unit_price": "23937",
+      "total_price": "47874"
+    },
+    {
+      "name": "Nasi Campur",
+      "quantity": "1",
+      "unit_price": "72205",
+      "total_price": "72205"
+    }
+  ],
+  "subtotal": "367767",
+  "tax": "36777",
+  "service_charge": "18388",
+  "discount": null,
+  "total": "422932",
+  "payment_method": "cash"
+}

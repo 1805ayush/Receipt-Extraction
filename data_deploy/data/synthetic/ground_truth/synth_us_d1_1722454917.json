@@ -1,0 +1,34 @@
+{
+  "store_name": "BLUE OAK GROCERY",
+  "store_address": "12 Market Square",
+  "store_phone": "(561) 604-3666",
+  "date": "2024-06-27",
+  "time": "09:41",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "AA Batteries 4pk",
+      "quantity": "1",
+      "unit_price": "6.78",
+      "total_price": "6.78"
+    },
+    {
+      "name": "Bananas /lb",
+      "quantity": "2",
+      "unit_price": "0.74",
+      "total_price": "1.48"
+    },
+    {
+      "name": "Ground Coffee 12oz",
+      "quantity": "3",
+      "unit_price": "11.69",
+      "total_price": "35.07"
+    }
+  ],
+  "subtotal": "43.33",
+  "tax": "3.57",
+  "service_charge": null,
+  "discount": null,
+  "total": "46.90",
+  "payment_method": "mobile"
+}

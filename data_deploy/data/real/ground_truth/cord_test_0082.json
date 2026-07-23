@@ -1,0 +1,34 @@
+{
+  "store_name": "CORD receipt",
+  "store_address": null,
+  "store_phone": null,
+  "date": null,
+  "time": null,
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Chocolate Log Cake",
+      "quantity": "1",
+      "unit_price": "115000",
+      "total_price": "115000"
+    },
+    {
+      "name": "Snowman Cake Chocolate",
+      "quantity": "1",
+      "unit_price": "60000",
+      "total_price": "60000"
+    },
+    {
+      "name": "Strawberry Log Cake",
+      "quantity": "2",
+      "unit_price": "105000",
+      "total_price": "210000"
+    }
+  ],
+  "subtotal": "385000",
+  "tax": null,
+  "service_charge": null,
+  "discount": null,
+  "total": "385000",
+  "payment_method": "unknown"
+}

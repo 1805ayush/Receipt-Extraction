@@ -1,0 +1,40 @@
+{
+  "store_name": "SUNRISE CAFE",
+  "store_address": "701 Lakeview Blvd",
+  "store_phone": "(824) 487-1372",
+  "date": "2025-09-19",
+  "time": "17:23",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Cold Brew 16oz",
+      "quantity": "1",
+      "unit_price": "4.01",
+      "total_price": "4.01"
+    },
+    {
+      "name": "Dish Soap",
+      "quantity": "1",
+      "unit_price": "4.21",
+      "total_price": "4.21"
+    },
+    {
+      "name": "Turkey Sandwich",
+      "quantity": "2",
+      "unit_price": "8.63",
+      "total_price": "17.26"
+    },
+    {
+      "name": "Turkey Sandwich",
+      "quantity": "1",
+      "unit_price": "9.65",
+      "total_price": "9.65"
+    }
+  ],
+  "subtotal": "35.13",
+  "tax": "2.90",
+  "service_charge": null,
+  "discount": null,
+  "total": "38.03",
+  "payment_method": "mobile"
+}

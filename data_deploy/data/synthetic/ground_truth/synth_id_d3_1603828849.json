@@ -1,0 +1,22 @@
+{
+  "store_name": "Toko Sembako Makmur",
+  "store_address": "Jl. Legian No.112",
+  "store_phone": "06510326283",
+  "date": "2024-04-25",
+  "time": "16:11",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Sate Ayam 10",
+      "quantity": "1",
+      "unit_price": "38040",
+      "total_price": "38040"
+    }
+  ],
+  "subtotal": "38040",
+  "tax": "3804",
+  "service_charge": "1902",
+  "discount": null,
+  "total": "43746",
+  "payment_method": "card"
+}

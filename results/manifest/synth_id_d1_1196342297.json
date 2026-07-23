@@ -1,0 +1,124 @@
+{
+  "doc_id": "synth_id_d1_1196342297",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Sate Khas Senayan",
+    "store_address": "Jl. Legian No.112",
+    "store_phone": "07664333068",
+    "date": "2025-01-18",
+    "time": "16:42:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Kopi Susu",
+        "quantity": "1",
+        "unit_price": "20693",
+        "total_price": "20693"
+      },
+      {
+        "name": "Kerupuk",
+        "quantity": "2",
+        "unit_price": "4126",
+        "total_price": "8252"
+      },
+      {
+        "name": "Es Teh Manis",
+        "quantity": "1",
+        "unit_price": "17217",
+        "total_price": "17217"
+      },
+      {
+        "name": "Mie Goreng",
+        "quantity": "3",
+        "unit_price": "27701",
+        "total_price": "83103"
+      },
+      {
+        "name": "Nasi Campur",
+        "quantity": "2",
+        "unit_price": "65304",
+        "total_price": "130608"
+      },
+      {
+        "name": "Nasi Campur",
+        "quantity": "2",
+        "unit_price": "44943",
+        "total_price": "89886"
+      },
+      {
+        "name": "Jus Alpukat",
+        "quantity": "1",
+        "unit_price": "24875",
+        "total_price": "24875"
+      }
+    ],
+    "subtotal": "374634",
+    "tax": "37463",
+    "service_charge": "18732",
+    "discount": null,
+    "total": "430829",
+    "payment_method": "mobile"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Sate Khas Senayan",
+      "total": "430829",
+      "store_address": "Jl. Legian No.112",
+      "store_phone": "07664333068",
+      "date": "2025-01-18",
+      "time": "16:42",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Kopi Susu",
+          "quantity": 1,
+          "unit_price": "20693",
+          "total_price": "20693"
+        },
+        {
+          "name": "Kerupuk",
+          "quantity": 2,
+          "unit_price": "4126",
+          "total_price": "8252"
+        },
+        {
+          "name": "Es Teh Manis",
+          "quantity": 1,
+          "unit_price": "17217",
+          "total_price": "17217"
+        },
+        {
+          "name": "Mie Goreng",
+          "quantity": 3,
+          "unit_price": "27701",
+          "total_price": "83103"
+        },
+        {
+          "name": "Nasi Campur",
+          "quantity": 2,
+          "unit_price": "65304",
+          "total_price": "130608"
+        },
+        {
+          "name": "Nasi Campur",
+          "quantity": 2,
+          "unit_price": "44943",
+          "total_price": "89886"
+        },
+        {
+          "name": "Jus Alpukat",
+          "quantity": 1,
+          "unit_price": "24875",
+          "total_price": "24875"
+        }
+      ],
+      "subtotal": "374634",
+      "tax": "37463",
+      "service_charge": "18732",
+      "payment_method": "mobile"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Sate Khas Senayan\",\n  \"total\": \"430829\",\n  \"store_address\": \"Jl. Legian No.112\",\n  \"store_phone\": \"07664333068\",\n  \"date\": \"2025-01-18\",\n  \"time\": \"16:42\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Kopi Susu\",\n      \"quantity\": 1,\n      \"unit_price\": \"20693\",\n      \"total_price\": \"20693\"\n    },\n    {\n      \"name\": \"Kerupuk\",\n      \"quantity\": 2,\n      \"unit_price\": \"4126\",\n      \"total_price\": \"8252\"\n    },\n    {\n      \"name\": \"Es Teh Manis\",\n      \"quantity\": 1,\n      \"unit_price\": \"17217\",\n      \"total_price\": \"17217\"\n    },\n    {\n      \"name\": \"Mie Goreng\",\n      \"quantity\": 3,\n      \"unit_price\": \"27701\",\n      \"total_price\": \"83103\"\n    },\n    {\n      \"name\": \"Nasi Campur\",\n      \"quantity\": 2,\n      \"unit_price\": \"65304\",\n      \"total_price\": \"130608\"\n    },\n    {\n      \"name\": \"Nasi Campur\",\n      \"quantity\": 2,\n      \"unit_price\": \"44943\",\n      \"total_price\": \"89886\"\n    },\n    {\n      \"name\": \"Jus Alpukat\",\n      \"quantity\": 1,\n      \"unit_price\": \"24875\",\n      \"total_price\": \"24875\"\n    }\n  ],\n  \"subtotal\": \"374634\",\n  \"tax\": \"37463\",\n  \"service_charge\": \"18732\",\n  \"payment_method\": \"mobile\"\n}"
+}

@@ -1,0 +1,174 @@
+{
+  "doc_id": "synth_id_d2_874443787",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Toko Sembako Makmur",
+    "store_address": "Jl. Sudirman Kav.5",
+    "store_phone": "07446631279",
+    "date": "2024-08-26",
+    "time": "12:19:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Mie Goreng",
+        "quantity": "3",
+        "unit_price": "26734",
+        "total_price": "80202"
+      },
+      {
+        "name": "Ayam Bakar",
+        "quantity": "3",
+        "unit_price": "49714",
+        "total_price": "149142"
+      },
+      {
+        "name": "Jus Alpukat",
+        "quantity": "2",
+        "unit_price": "22586",
+        "total_price": "45172"
+      },
+      {
+        "name": "Kopi Susu",
+        "quantity": "1",
+        "unit_price": "20404",
+        "total_price": "20404"
+      },
+      {
+        "name": "Nasi Putih",
+        "quantity": "3",
+        "unit_price": "7652",
+        "total_price": "22956"
+      },
+      {
+        "name": "Kerupuk",
+        "quantity": "1",
+        "unit_price": "3119",
+        "total_price": "3119"
+      },
+      {
+        "name": "Gado-Gado",
+        "quantity": "1",
+        "unit_price": "38814",
+        "total_price": "38814"
+      }
+    ],
+    "subtotal": "359809",
+    "tax": "35981",
+    "service_charge": "17990",
+    "discount": null,
+    "total": "413780",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Toko Sembako Makmur",
+      "store_address": "Jl. Sudirman Kav.5",
+      "store_phone": "07446631279",
+      "date": "2024-08-26",
+      "time": "12:19",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Mie Goreng",
+          "quantity": 3,
+          "unit_price": "26734"
+        },
+        {
+          "name": "Ayam Bakar",
+          "quantity": 3,
+          "unit_price": "49714"
+        },
+        {
+          "name": "Jus Alpukat",
+          "quantity": 2,
+          "unit_price": "22586"
+        },
+        {
+          "name": "Kopi Susu",
+          "quantity": 1,
+          "unit_price": "20404"
+        },
+        {
+          "name": "Nasi Putih",
+          "quantity": 3,
+          "unit_price": "7652"
+        },
+        {
+          "name": "Kerupuk",
+          "quantity": 1,
+          "unit_price": "3119"
+        },
+        {
+          "name": "Gado-Gado",
+          "quantity": 1,
+          "unit_price": "38814"
+        }
+      ],
+      "subtotal": "359809",
+      "tax": "35981",
+      "service_charge": "17990",
+      "total": "413780",
+      "payment_method": "card"
+    },
+    {
+      "store_name": "Toko Sembako Makmur",
+      "store_address": "Jl. Sudirman Kav.5",
+      "store_phone": "07446631279",
+      "date": "2024-08-26",
+      "time": "12:19",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Mie Goreng",
+          "quantity": 3,
+          "unit_price": "26734",
+          "total_price": "80202"
+        },
+        {
+          "name": "Ayam Bakar",
+          "quantity": 3,
+          "unit_price": "49714",
+          "total_price": "149142"
+        },
+        {
+          "name": "Jus Alpukat",
+          "quantity": 2,
+          "unit_price": "22586",
+          "total_price": "45172"
+        },
+        {
+          "name": "Kopi Susu",
+          "quantity": 1,
+          "unit_price": "20404",
+          "total_price": "20404"
+        },
+        {
+          "name": "Nasi Putih",
+          "quantity": 3,
+          "unit_price": "7652",
+          "total_price": "22956"
+        },
+        {
+          "name": "Kerupuk",
+          "quantity": 1,
+          "unit_price": "3119",
+          "total_price": "3119"
+        },
+        {
+          "name": "Gado-Gado",
+          "quantity": 1,
+          "unit_price": "38814",
+          "total_price": "38814"
+        }
+      ],
+      "subtotal": "359809",
+      "tax": "35981",
+      "service_charge": "17990",
+      "total": "413780",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 1,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Toko Sembako Makmur\",\n  \"store_address\": \"Jl. Sudirman Kav.5\",\n  \"store_phone\": \"07446631279\",\n  \"date\": \"2024-08-26\",\n  \"time\": \"12:19\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Mie Goreng\",\n      \"quantity\": 3,\n      \"unit_price\": \"26734\",\n      \"total_price\": \"80202\"\n    },\n    {\n      \"name\": \"Ayam Bakar\",\n      \"quantity\": 3,\n      \"unit_price\": \"49714\",\n      \"total_price\": \"149142\"\n    },\n    {\n      \"name\": \"Jus Alpukat\",\n      \"quantity\": 2,\n      \"unit_price\": \"22586\",\n      \"total_price\": \"45172\"\n    },\n    {\n      \"name\": \"Kopi Susu\",\n      \"quantity\": 1,\n      \"unit_price\": \"20404\",\n      \"total_price\": \"20404\"\n    },\n    {\n      \"name\": \"Nasi Putih\",\n      \"quantity\": 3,\n      \"unit_price\": \"7652\",\n      \"total_price\": \"22956\"\n    },\n    {\n      \"name\": \"Kerupuk\",\n      \"quantity\": 1,\n      \"unit_price\": \"3119\",\n      \"total_price\": \"3119\"\n    },\n    {\n      \"name\": \"Gado-Gado\",\n      \"quantity\": 1,\n      \"unit_price\": \"38814\",\n      \"total_price\": \"38814\"\n    }\n  ],\n  \"subtotal\": \"359809\",\n  \"tax\": \"35981\",\n  \"service_charge\": \"17990\",\n  \"total\": \"413780\",\n  \"payment_method\": \"card\"\n}"
+}

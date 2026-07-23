@@ -1,0 +1,123 @@
+{
+  "doc_id": "synth_us_d2_1722989659",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "RIVERSIDE DELI",
+    "store_address": "12 Market Square",
+    "store_phone": "(232) 753-2722",
+    "date": "2025-06-23",
+    "time": "15:22:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Trail Mix",
+        "quantity": "1",
+        "unit_price": "6.42",
+        "total_price": "6.42"
+      },
+      {
+        "name": "Paper Towels",
+        "quantity": "2",
+        "unit_price": "8.58",
+        "total_price": "17.16"
+      },
+      {
+        "name": "Sourdough Loaf",
+        "quantity": "2",
+        "unit_price": "6.24",
+        "total_price": "12.48"
+      },
+      {
+        "name": "Sparkling Water 6pk",
+        "quantity": "1",
+        "unit_price": "4.29",
+        "total_price": "4.29"
+      },
+      {
+        "name": "Sourdough Loaf",
+        "quantity": "2",
+        "unit_price": "5.34",
+        "total_price": "10.68"
+      },
+      {
+        "name": "Sourdough Loaf",
+        "quantity": "2",
+        "unit_price": "5.50",
+        "total_price": "11.00"
+      },
+      {
+        "name": "Cold Brew 16oz",
+        "quantity": "2",
+        "unit_price": "4.46",
+        "total_price": "8.92"
+      }
+    ],
+    "subtotal": "70.95",
+    "tax": "5.85",
+    "service_charge": null,
+    "discount": null,
+    "total": "76.80",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "RIVERSIDE DELI",
+      "total": "76.80",
+      "store_address": "12 Market Square",
+      "store_phone": "(232) 753-2722",
+      "date": "2025-06-23",
+      "time": "15:22",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Trail Mix",
+          "quantity": "1",
+          "unit_price": "6.42",
+          "total_price": "6.42"
+        },
+        {
+          "name": "Paper Towels",
+          "quantity": "2",
+          "unit_price": "8.58",
+          "total_price": "17.16"
+        },
+        {
+          "name": "Sourdough Loaf",
+          "quantity": "2",
+          "unit_price": "6.24",
+          "total_price": "12.48"
+        },
+        {
+          "name": "Sparkling Water 6pk",
+          "quantity": "1",
+          "unit_price": "4.29",
+          "total_price": "4.29"
+        },
+        {
+          "name": "Sourdough Loaf",
+          "quantity": "2",
+          "unit_price": "5.34",
+          "total_price": "10.68"
+        },
+        {
+          "name": "Sourdough Loaf",
+          "quantity": "2",
+          "unit_price": "5.50",
+          "total_price": "11.00"
+        },
+        {
+          "name": "Cold Brew 16oz",
+          "quantity": "2",
+          "unit_price": "4.46",
+          "total_price": "8.92"
+        }
+      ],
+      "subtotal": "70.95",
+      "tax": "5.85",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"RIVERSIDE DELI\",\n  \"total\": \"76.80\",\n  \"store_address\": \"12 Market Square\",\n  \"store_phone\": \"(232) 753-2722\",\n  \"date\": \"2025-06-23\",\n  \"time\": \"15:22\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Trail Mix\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"6.42\",\n      \"total_price\": \"6.42\"\n    },\n    {\n      \"name\": \"Paper Towels\",\n      \"quantity\": \"2\",\n      \"unit_price\": \"8.58\",\n      \"total_price\": \"17.16\"\n    },\n    {\n      \"name\": \"Sourdough Loaf\",\n      \"quantity\": \"2\",\n      \"unit_price\": \"6.24\",\n      \"total_price\": \"12.48\"\n    },\n    {\n      \"name\": \"Sparkling Water 6pk\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"4.29\",\n      \"total_price\": \"4.29\"\n    },\n    {\n      \"name\": \"Sourdough Loaf\",\n      \"quantity\": \"2\",\n      \"unit_price\": \"5.34\",\n      \"total_price\": \"10.68\"\n    },\n    {\n      \"name\": \"Sourdough Loaf\",\n      \"quantity\": \"2\",\n      \"unit_price\": \"5.50\",\n      \"total_price\": \"11.00\"\n    },\n    {\n      \"name\": \"Cold Brew 16oz\",\n      \"quantity\": \"2\",\n      \"unit_price\": \"4.46\",\n      \"total_price\": \"8.92\"\n    }\n  ],\n  \"subtotal\": \"70.95\",\n  \"tax\": \"5.85\",\n  \"payment_method\": \"card\"\n}"
+}

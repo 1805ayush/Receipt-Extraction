@@ -1,0 +1,87 @@
+{
+  "doc_id": "synth_us_d0_599707677",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "RIVERSIDE DELI",
+    "store_address": "3305 Twin Oaks Rd",
+    "store_phone": "(524) 581-9388",
+    "date": "2024-08-05",
+    "time": "20:07:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Paper Towels",
+        "quantity": "2",
+        "unit_price": "6.66",
+        "total_price": "13.32"
+      },
+      {
+        "name": "Cheddar 8oz",
+        "quantity": "3",
+        "unit_price": "4.67",
+        "total_price": "14.01"
+      },
+      {
+        "name": "Sourdough Loaf",
+        "quantity": "2",
+        "unit_price": "5.93",
+        "total_price": "11.86"
+      },
+      {
+        "name": "Cold Brew 16oz",
+        "quantity": "2",
+        "unit_price": "4.42",
+        "total_price": "8.84"
+      }
+    ],
+    "subtotal": "48.03",
+    "tax": "3.96",
+    "service_charge": null,
+    "discount": null,
+    "total": "51.99",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "RIVERSIDE DELI",
+      "total": "51.99",
+      "store_address": "3305 Twin Oaks Rd",
+      "store_phone": "(524) 581-9388",
+      "date": "2024-08-05",
+      "time": "20:07",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Paper Towels",
+          "quantity": 2,
+          "unit_price": "6.66",
+          "total_price": "13.32"
+        },
+        {
+          "name": "Cheddar 8oz",
+          "quantity": 3,
+          "unit_price": "4.67",
+          "total_price": "14.01"
+        },
+        {
+          "name": "Sourdough Loaf",
+          "quantity": 2,
+          "unit_price": "5.93",
+          "total_price": "11.86"
+        },
+        {
+          "name": "Cold Brew 16oz",
+          "quantity": 2,
+          "unit_price": "4.42",
+          "total_price": "8.84"
+        }
+      ],
+      "subtotal": "48.03",
+      "tax": "3.96",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"RIVERSIDE DELI\",\n  \"total\": \"51.99\",\n  \"store_address\": \"3305 Twin Oaks Rd\",\n  \"store_phone\": \"(524) 581-9388\",\n  \"date\": \"2024-08-05\",\n  \"time\": \"20:07\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Paper Towels\",\n      \"quantity\": 2,\n      \"unit_price\": \"6.66\",\n      \"total_price\": \"13.32\"\n    },\n    {\n      \"name\": \"Cheddar 8oz\",\n      \"quantity\": 3,\n      \"unit_price\": \"4.67\",\n      \"total_price\": \"14.01\"\n    },\n    {\n      \"name\": \"Sourdough Loaf\",\n      \"quantity\": 2,\n      \"unit_price\": \"5.93\",\n      \"total_price\": \"11.86\"\n    },\n    {\n      \"name\": \"Cold Brew 16oz\",\n      \"quantity\": 2,\n      \"unit_price\": \"4.42\",\n      \"total_price\": \"8.84\"\n    }\n  ],\n  \"subtotal\": \"48.03\",\n  \"tax\": \"3.96\",\n  \"payment_method\": \"cash\"\n}"
+}

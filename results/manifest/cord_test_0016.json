@@ -1,0 +1,124 @@
+{
+  "doc_id": "cord_test_0016",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "SOUR SALLY",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "[LG] BLACK SAKURA",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "59091"
+      },
+      {
+        "name": "LONGAN",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "0"
+      },
+      {
+        "name": "ROASTED ALMOND",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "0"
+      },
+      {
+        "name": "MANGGO",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "0"
+      },
+      {
+        "name": "MINERAL WATER (bundling) 5k",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "4545"
+      }
+    ],
+    "subtotal": "63636",
+    "tax": "6364",
+    "service_charge": null,
+    "discount": null,
+    "total": "70000",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "total": "70000",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "[LG] BLACK SAKURA",
+          "quantity": 1,
+          "total_price": "59091"
+        },
+        {
+          "name": "LONGAN",
+          "quantity": 1,
+          "total_price": "0"
+        },
+        {
+          "name": "ROASTED ALMOND",
+          "quantity": 1,
+          "total_price": "0"
+        },
+        {
+          "name": "MANGGO",
+          "quantity": 1,
+          "total_price": "0"
+        },
+        {
+          "name": "MINERAL WATER (bundling) 5k",
+          "quantity": 1,
+          "total_price": "4545"
+        }
+      ],
+      "subtotal": "63636",
+      "tax": "6364",
+      "payment_method": "cash"
+    },
+    {
+      "store_name": "SOUR SALLY",
+      "total": "70000",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "[LG] BLACK SAKURA",
+          "quantity": 1,
+          "total_price": "59091"
+        },
+        {
+          "name": "LONGAN",
+          "quantity": 1,
+          "total_price": "0"
+        },
+        {
+          "name": "ROASTED ALMOND",
+          "quantity": 1,
+          "total_price": "0"
+        },
+        {
+          "name": "MANGGO",
+          "quantity": 1,
+          "total_price": "0"
+        },
+        {
+          "name": "MINERAL WATER (bundling) 5k",
+          "quantity": 1,
+          "total_price": "4545"
+        }
+      ],
+      "subtotal": "63636",
+      "tax": "6364",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 1,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"SOUR SALLY\",\n  \"total\": \"70000\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"[LG] BLACK SAKURA\",\n      \"quantity\": 1,\n      \"total_price\": \"59091\"\n    },\n    {\n      \"name\": \"LONGAN\",\n      \"quantity\": 1,\n      \"total_price\": \"0\"\n    },\n    {\n      \"name\": \"ROASTED ALMOND\",\n      \"quantity\": 1,\n      \"total_price\": \"0\"\n    },\n    {\n      \"name\": \"MANGGO\",\n      \"quantity\": 1,\n      \"total_price\": \"0\"\n    },\n    {\n      \"name\": \"MINERAL WATER (bundling) 5k\",\n      \"quantity\": 1,\n      \"total_price\": \"4545\"\n    }\n  ],\n  \"subtotal\": \"63636\",\n  \"tax\": \"6364\",\n  \"payment_method\": \"cash\"\n}"
+}

@@ -1,0 +1,52 @@
+{
+  "doc_id": "synth_id_d1_1057486868",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Sate Khas Senayan",
+    "store_address": "Jl. Legian No.112",
+    "store_phone": "00673612085",
+    "date": "2024-11-06",
+    "time": "07:55:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Jus Alpukat",
+        "quantity": "1",
+        "unit_price": "15943",
+        "total_price": "15943"
+      }
+    ],
+    "subtotal": "15943",
+    "tax": "1594",
+    "service_charge": "797",
+    "discount": null,
+    "total": "18334",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Sate Khas Senayan",
+      "total": "18334",
+      "store_address": "Jl. Legian No.112",
+      "store_phone": "00673612085",
+      "date": "2024-11-06",
+      "time": "07:55",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Jus Alpukat",
+          "quantity": 1,
+          "unit_price": "15943",
+          "total_price": "15943"
+        }
+      ],
+      "subtotal": "15943",
+      "tax": "1594",
+      "service_charge": "797",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Sate Khas Senayan\",\n  \"total\": \"18334\",\n  \"store_address\": \"Jl. Legian No.112\",\n  \"store_phone\": \"00673612085\",\n  \"date\": \"2024-11-06\",\n  \"time\": \"07:55\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Jus Alpukat\",\n      \"quantity\": 1,\n      \"unit_price\": \"15943\",\n      \"total_price\": \"15943\"\n    }\n  ],\n  \"subtotal\": \"15943\",\n  \"tax\": \"1594\",\n  \"service_charge\": \"797\",\n  \"payment_method\": \"card\"\n}"
+}

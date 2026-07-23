@@ -1,0 +1,64 @@
+{
+  "store_name": "Greenleaf Pharmacy",
+  "store_address": "701 Lakeview Blvd",
+  "store_phone": "(562) 666-8972",
+  "date": "2025-02-20",
+  "time": "16:16",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Sourdough Loaf",
+      "quantity": "1",
+      "unit_price": "5.56",
+      "total_price": "5.56"
+    },
+    {
+      "name": "Trail Mix",
+      "quantity": "1",
+      "unit_price": "6.20",
+      "total_price": "6.20"
+    },
+    {
+      "name": "Paper Towels",
+      "quantity": "1",
+      "unit_price": "8.00",
+      "total_price": "8.00"
+    },
+    {
+      "name": "Sparkling Water 6pk",
+      "quantity": "2",
+      "unit_price": "5.78",
+      "total_price": "11.56"
+    },
+    {
+      "name": "Ground Coffee 12oz",
+      "quantity": "2",
+      "unit_price": "11.24",
+      "total_price": "22.48"
+    },
+    {
+      "name": "Cheddar 8oz",
+      "quantity": "2",
+      "unit_price": "3.90",
+      "total_price": "7.80"
+    },
+    {
+      "name": "Trail Mix",
+      "quantity": "1",
+      "unit_price": "7.21",
+      "total_price": "7.21"
+    },
+    {
+      "name": "Turkey Sandwich",
+      "quantity": "1",
+      "unit_price": "8.94",
+      "total_price": "8.94"
+    }
+  ],
+  "subtotal": "77.75",
+  "tax": "6.41",
+  "service_charge": null,
+  "discount": null,
+  "total": "84.16",
+  "payment_method": "card"
+}

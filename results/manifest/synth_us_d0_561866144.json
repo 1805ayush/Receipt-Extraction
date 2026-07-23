@@ -1,0 +1,123 @@
+{
+  "doc_id": "synth_us_d0_561866144",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Greenleaf Pharmacy",
+    "store_address": "3305 Twin Oaks Rd",
+    "store_phone": "(398) 261-1613",
+    "date": "2024-05-16",
+    "time": "11:16:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Ground Coffee 12oz",
+        "quantity": "1",
+        "unit_price": "8.52",
+        "total_price": "8.52"
+      },
+      {
+        "name": "Bananas /lb",
+        "quantity": "3",
+        "unit_price": "0.49",
+        "total_price": "1.47"
+      },
+      {
+        "name": "Sparkling Water 6pk",
+        "quantity": "1",
+        "unit_price": "6.96",
+        "total_price": "6.96"
+      },
+      {
+        "name": "Dish Soap",
+        "quantity": "1",
+        "unit_price": "3.68",
+        "total_price": "3.68"
+      },
+      {
+        "name": "Bananas /lb",
+        "quantity": "1",
+        "unit_price": "0.52",
+        "total_price": "0.52"
+      },
+      {
+        "name": "Dish Soap",
+        "quantity": "1",
+        "unit_price": "3.72",
+        "total_price": "3.72"
+      },
+      {
+        "name": "Bananas /lb",
+        "quantity": "2",
+        "unit_price": "0.68",
+        "total_price": "1.36"
+      }
+    ],
+    "subtotal": "26.23",
+    "tax": "2.16",
+    "service_charge": null,
+    "discount": null,
+    "total": "28.39",
+    "payment_method": "mobile"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Greenleaf Pharmacy",
+      "total": "28.39",
+      "store_address": "3305 Twin Oaks Rd",
+      "store_phone": "(398) 261-1613",
+      "date": "2024-05-16",
+      "time": "11:16",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Ground Coffee 12oz",
+          "quantity": "1",
+          "unit_price": "8.52",
+          "total_price": "8.52"
+        },
+        {
+          "name": "Bananas /lb",
+          "quantity": "3",
+          "unit_price": "0.49",
+          "total_price": "1.47"
+        },
+        {
+          "name": "Sparkling Water 6pk",
+          "quantity": "1",
+          "unit_price": "6.96",
+          "total_price": "6.96"
+        },
+        {
+          "name": "Dish Soap",
+          "quantity": "1",
+          "unit_price": "3.68",
+          "total_price": "3.68"
+        },
+        {
+          "name": "Bananas /lb",
+          "quantity": "1",
+          "unit_price": "0.52",
+          "total_price": "0.52"
+        },
+        {
+          "name": "Dish Soap",
+          "quantity": "1",
+          "unit_price": "3.72",
+          "total_price": "3.72"
+        },
+        {
+          "name": "Bananas /lb",
+          "quantity": "2",
+          "unit_price": "0.68",
+          "total_price": "1.36"
+        }
+      ],
+      "subtotal": "26.23",
+      "tax": "2.16",
+      "payment_method": "mobile"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Greenleaf Pharmacy\",\n  \"total\": \"28.39\",\n  \"store_address\": \"3305 Twin Oaks Rd\",\n  \"store_phone\": \"(398) 261-1613\",\n  \"date\": \"2024-05-16\",\n  \"time\": \"11:16\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Ground Coffee 12oz\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"8.52\",\n      \"total_price\": \"8.52\"\n    },\n    {\n      \"name\": \"Bananas /lb\",\n      \"quantity\": \"3\",\n      \"unit_price\": \"0.49\",\n      \"total_price\": \"1.47\"\n    },\n    {\n      \"name\": \"Sparkling Water 6pk\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"6.96\",\n      \"total_price\": \"6.96\"\n    },\n    {\n      \"name\": \"Dish Soap\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"3.68\",\n      \"total_price\": \"3.68\"\n    },\n    {\n      \"name\": \"Bananas /lb\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"0.52\",\n      \"total_price\": \"0.52\"\n    },\n    {\n      \"name\": \"Dish Soap\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"3.72\",\n      \"total_price\": \"3.72\"\n    },\n    {\n      \"name\": \"Bananas /lb\",\n      \"quantity\": \"2\",\n      \"unit_price\": \"0.68\",\n      \"total_price\": \"1.36\"\n    }\n  ],\n  \"subtotal\": \"26.23\",\n  \"tax\": \"2.16\",\n  \"payment_method\": \"mobile\"\n}"
+}

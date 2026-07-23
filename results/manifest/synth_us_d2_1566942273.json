@@ -1,0 +1,123 @@
+{
+  "doc_id": "synth_us_d2_1566942273",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "SUNRISE CAFE",
+    "store_address": "12 Market Square",
+    "store_phone": "(595) 323-7702",
+    "date": "2024-04-02",
+    "time": "19:51:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Sparkling Water 6pk",
+        "quantity": "2",
+        "unit_price": "4.60",
+        "total_price": "9.20"
+      },
+      {
+        "name": "Bananas /lb",
+        "quantity": "1",
+        "unit_price": "0.51",
+        "total_price": "0.51"
+      },
+      {
+        "name": "Sparkling Water 6pk",
+        "quantity": "1",
+        "unit_price": "5.79",
+        "total_price": "5.79"
+      },
+      {
+        "name": "Sparkling Water 6pk",
+        "quantity": "3",
+        "unit_price": "5.25",
+        "total_price": "15.75"
+      },
+      {
+        "name": "Sourdough Loaf",
+        "quantity": "1",
+        "unit_price": "6.14",
+        "total_price": "6.14"
+      },
+      {
+        "name": "AA Batteries 4pk",
+        "quantity": "1",
+        "unit_price": "8.72",
+        "total_price": "8.72"
+      },
+      {
+        "name": "Sparkling Water 6pk",
+        "quantity": "1",
+        "unit_price": "4.76",
+        "total_price": "4.76"
+      }
+    ],
+    "subtotal": "50.87",
+    "tax": "4.20",
+    "service_charge": null,
+    "discount": null,
+    "total": "55.07",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "SUNRISE CAFE",
+      "store_address": "12 Market Square",
+      "store_phone": "(595) 323-7702",
+      "date": "2024-04-02",
+      "time": "19:51",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Sparkling Water 6pk",
+          "quantity": 2,
+          "unit_price": "4.60",
+          "total_price": "9.20"
+        },
+        {
+          "name": "Bananas /lb",
+          "quantity": 1,
+          "unit_price": "0.51",
+          "total_price": "0.51"
+        },
+        {
+          "name": "Sparkling Water 6pk",
+          "quantity": 1,
+          "unit_price": "5.79",
+          "total_price": "5.79"
+        },
+        {
+          "name": "Sparkling Water 6pk",
+          "quantity": 3,
+          "unit_price": "5.25",
+          "total_price": "15.75"
+        },
+        {
+          "name": "Sourdough Loaf",
+          "quantity": 1,
+          "unit_price": "6.14",
+          "total_price": "6.14"
+        },
+        {
+          "name": "AA Batteries 4pk",
+          "quantity": 1,
+          "unit_price": "8.72",
+          "total_price": "8.72"
+        },
+        {
+          "name": "Sparkling Water 6pk",
+          "quantity": 1,
+          "unit_price": "4.76",
+          "total_price": "4.76"
+        }
+      ],
+      "subtotal": "50.87",
+      "tax": "4.20",
+      "total": "55.07",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"SUNRISE CAFE\",\n  \"store_address\": \"12 Market Square\",\n  \"store_phone\": \"(595) 323-7702\",\n  \"date\": \"2024-04-02\",\n  \"time\": \"19:51\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Sparkling Water 6pk\",\n      \"quantity\": 2,\n      \"unit_price\": \"4.60\",\n      \"total_price\": \"9.20\"\n    },\n    {\n      \"name\": \"Bananas /lb\",\n      \"quantity\": 1,\n      \"unit_price\": \"0.51\",\n      \"total_price\": \"0.51\"\n    },\n    {\n      \"name\": \"Sparkling Water 6pk\",\n      \"quantity\": 1,\n      \"unit_price\": \"5.79\",\n      \"total_price\": \"5.79\"\n    },\n    {\n      \"name\": \"Sparkling Water 6pk\",\n      \"quantity\": 3,\n      \"unit_price\": \"5.25\",\n      \"total_price\": \"15.75\"\n    },\n    {\n      \"name\": \"Sourdough Loaf\",\n      \"quantity\": 1,\n      \"unit_price\": \"6.14\",\n      \"total_price\": \"6.14\"\n    },\n    {\n      \"name\": \"AA Batteries 4pk\",\n      \"quantity\": 1,\n      \"unit_price\": \"8.72\",\n      \"total_price\": \"8.72\"\n    },\n    {\n      \"name\": \"Sparkling Water 6pk\",\n      \"quantity\": 1,\n      \"unit_price\": \"4.76\",\n      \"total_price\": \"4.76\"\n    }\n  ],\n  \"subtotal\": \"50.87\",\n  \"tax\": \"4.20\",\n  \"total\": \"55.07\",\n  \"payment_method\": \"card\"\n}"
+}

@@ -1,0 +1,76 @@
+{
+  "doc_id": "synth_id_d1_1140169349",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Kopi Kenangan",
+    "store_address": "Jl. Raya Ubud No.44",
+    "store_phone": "09194122453",
+    "date": "2025-06-02",
+    "time": "14:50:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Ayam Bakar",
+        "quantity": "1",
+        "unit_price": "42511",
+        "total_price": "42511"
+      },
+      {
+        "name": "Es Teh Manis",
+        "quantity": "1",
+        "unit_price": "15322",
+        "total_price": "15322"
+      },
+      {
+        "name": "Nasi Putih",
+        "quantity": "1",
+        "unit_price": "6770",
+        "total_price": "6770"
+      }
+    ],
+    "subtotal": "64603",
+    "tax": "6460",
+    "service_charge": "3230",
+    "discount": null,
+    "total": "74293",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Kopi Kenangan",
+      "total": "74293",
+      "store_address": "Jl. Raya Ubud No.44",
+      "store_phone": "09194122453",
+      "date": "2025-06-02",
+      "time": "14:50",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Ayam Bakar",
+          "quantity": 1,
+          "unit_price": "42511",
+          "total_price": "42511"
+        },
+        {
+          "name": "Es Teh Manis",
+          "quantity": 1,
+          "unit_price": "15322",
+          "total_price": "15322"
+        },
+        {
+          "name": "Nasi Putih",
+          "quantity": 1,
+          "unit_price": "6770",
+          "total_price": "6770"
+        }
+      ],
+      "subtotal": "64603",
+      "tax": "6460",
+      "service_charge": "3230",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Kopi Kenangan\",\n  \"total\": \"74293\",\n  \"store_address\": \"Jl. Raya Ubud No.44\",\n  \"store_phone\": \"09194122453\",\n  \"date\": \"2025-06-02\",\n  \"time\": \"14:50\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Ayam Bakar\",\n      \"quantity\": 1,\n      \"unit_price\": \"42511\",\n      \"total_price\": \"42511\"\n    },\n    {\n      \"name\": \"Es Teh Manis\",\n      \"quantity\": 1,\n      \"unit_price\": \"15322\",\n      \"total_price\": \"15322\"\n    },\n    {\n      \"name\": \"Nasi Putih\",\n      \"quantity\": 1,\n      \"unit_price\": \"6770\",\n      \"total_price\": \"6770\"\n    }\n  ],\n  \"subtotal\": \"64603\",\n  \"tax\": \"6460\",\n  \"service_charge\": \"3230\",\n  \"payment_method\": \"cash\"\n}"
+}

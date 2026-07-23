@@ -1,0 +1,207 @@
+{
+  "doc_id": "synth_id_d1_1269829408",
+  "doc_coverage": 1.0,
+  "doc_arith_ok": true,
+  "fields": [
+    {
+      "field": "store_name",
+      "value": "Kopi Kenangan",
+      "confidence": 0.5,
+      "signals": {
+        "arithmetic": null,
+        "omission": null,
+        "currency": null,
+        "doc_penalty": 0.0,
+        "combined_raw": null
+      },
+      "needs_review": false
+    },
+    {
+      "field": "store_address",
+      "value": "Jl. Raya Ubud No.44",
+      "confidence": 0.5,
+      "signals": {
+        "arithmetic": null,
+        "omission": null,
+        "currency": null,
+        "doc_penalty": 0.0,
+        "combined_raw": null
+      },
+      "needs_review": false
+    },
+    {
+      "field": "store_phone",
+      "value": "08529319692",
+      "confidence": 0.5,
+      "signals": {
+        "arithmetic": null,
+        "omission": null,
+        "currency": null,
+        "doc_penalty": 0.0,
+        "combined_raw": null
+      },
+      "needs_review": false
+    },
+    {
+      "field": "date",
+      "value": "2024-09-08",
+      "confidence": 0.5,
+      "signals": {
+        "arithmetic": null,
+        "omission": null,
+        "currency": null,
+        "doc_penalty": 0.0,
+        "combined_raw": null
+      },
+      "needs_review": false
+    },
+    {
+      "field": "time",
+      "value": "14:04:00",
+      "confidence": 0.5,
+      "signals": {
+        "arithmetic": null,
+        "omission": null,
+        "currency": null,
+        "doc_penalty": 0.0,
+        "combined_raw": null
+      },
+      "needs_review": false
+    },
+    {
+      "field": "currency",
+      "value": "IDR",
+      "confidence": 1.0,
+      "signals": {
+        "arithmetic": null,
+        "omission": null,
+        "currency": 1.0,
+        "doc_penalty": 0.0,
+        "combined_raw": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "field": "payment_method",
+      "value": "cash",
+      "confidence": 0.5,
+      "signals": {
+        "arithmetic": null,
+        "omission": null,
+        "currency": null,
+        "doc_penalty": 0.0,
+        "combined_raw": null
+      },
+      "needs_review": false
+    },
+    {
+      "field": "subtotal",
+      "value": "122496",
+      "confidence": 1.0,
+      "signals": {
+        "arithmetic": 1.0,
+        "omission": null,
+        "currency": null,
+        "doc_penalty": 0.0,
+        "combined_raw": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "field": "tax",
+      "value": "12250",
+      "confidence": 1.0,
+      "signals": {
+        "arithmetic": 1.0,
+        "omission": null,
+        "currency": null,
+        "doc_penalty": 0.0,
+        "combined_raw": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "field": "service_charge",
+      "value": "6125",
+      "confidence": 1.0,
+      "signals": {
+        "arithmetic": 1.0,
+        "omission": null,
+        "currency": null,
+        "doc_penalty": 0.0,
+        "combined_raw": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "field": "discount",
+      "value": null,
+      "confidence": 0.925,
+      "signals": {
+        "arithmetic": 1.0,
+        "omission": 0.85,
+        "currency": null,
+        "doc_penalty": 0.0,
+        "combined_raw": 0.925
+      },
+      "needs_review": false
+    },
+    {
+      "field": "total",
+      "value": "140871",
+      "confidence": 1.0,
+      "signals": {
+        "arithmetic": 1.0,
+        "omission": null,
+        "currency": null,
+        "doc_penalty": 0.0,
+        "combined_raw": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "field": "items[0].total_price",
+      "value": "51168",
+      "confidence": 1.0,
+      "signals": {
+        "arithmetic": 1.0,
+        "doc_penalty": 0.0,
+        "combined_raw": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "field": "items[1].total_price",
+      "value": "16992",
+      "confidence": 1.0,
+      "signals": {
+        "arithmetic": 1.0,
+        "doc_penalty": 0.0,
+        "combined_raw": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "field": "items[2].total_price",
+      "value": "28009",
+      "confidence": 1.0,
+      "signals": {
+        "arithmetic": 1.0,
+        "doc_penalty": 0.0,
+        "combined_raw": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "field": "items[3].total_price",
+      "value": "26327",
+      "confidence": 1.0,
+      "signals": {
+        "arithmetic": 1.0,
+        "doc_penalty": 0.0,
+        "combined_raw": 1.0
+      },
+      "needs_review": false
+    }
+  ]
+}

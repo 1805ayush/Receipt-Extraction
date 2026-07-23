@@ -1,0 +1,58 @@
+{
+  "store_name": "SUNRISE CAFE",
+  "store_address": "701 Lakeview Blvd",
+  "store_phone": "(481) 776-4942",
+  "date": "2024-04-12",
+  "time": "10:18",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Cheddar 8oz",
+      "quantity": "2",
+      "unit_price": "4.53",
+      "total_price": "9.06"
+    },
+    {
+      "name": "Sparkling Water 6pk",
+      "quantity": "3",
+      "unit_price": "6.74",
+      "total_price": "20.22"
+    },
+    {
+      "name": "Cold Brew 16oz",
+      "quantity": "1",
+      "unit_price": "4.45",
+      "total_price": "4.45"
+    },
+    {
+      "name": "Sparkling Water 6pk",
+      "quantity": "1",
+      "unit_price": "5.71",
+      "total_price": "5.71"
+    },
+    {
+      "name": "Ground Coffee 12oz",
+      "quantity": "1",
+      "unit_price": "10.85",
+      "total_price": "10.85"
+    },
+    {
+      "name": "Sparkling Water 6pk",
+      "quantity": "2",
+      "unit_price": "6.96",
+      "total_price": "13.92"
+    },
+    {
+      "name": "Sourdough Loaf",
+      "quantity": "1",
+      "unit_price": "4.33",
+      "total_price": "4.33"
+    }
+  ],
+  "subtotal": "68.54",
+  "tax": "5.65",
+  "service_charge": null,
+  "discount": null,
+  "total": "74.19",
+  "payment_method": "cash"
+}

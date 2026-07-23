@@ -1,0 +1,51 @@
+{
+  "doc_id": "synth_us_d2_1281810600",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "MAPLE & MAIN BOOKS",
+    "store_address": "12 Market Square",
+    "store_phone": "(551) 334-8137",
+    "date": "2024-07-02",
+    "time": "15:29:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Cold Brew 16oz",
+        "quantity": "1",
+        "unit_price": "3.90",
+        "total_price": "3.90"
+      }
+    ],
+    "subtotal": "3.90",
+    "tax": "0.32",
+    "service_charge": null,
+    "discount": null,
+    "total": "4.22",
+    "payment_method": "mobile"
+  },
+  "raw_samples": [
+    {
+      "store_name": "MAPLE & MAIN BOOKS",
+      "total": "4.22",
+      "store_address": "12 Market Square",
+      "store_phone": "(551) 334-8137",
+      "date": "2024-07-02",
+      "time": "15:29",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Cold Brew 16oz",
+          "quantity": 1,
+          "unit_price": "3.90",
+          "total_price": "3.90"
+        }
+      ],
+      "subtotal": "3.90",
+      "tax": "0.32",
+      "payment_method": "mobile"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"MAPLE & MAIN BOOKS\",\n  \"total\": \"4.22\",\n  \"store_address\": \"12 Market Square\",\n  \"store_phone\": \"(551) 334-8137\",\n  \"date\": \"2024-07-02\",\n  \"time\": \"15:29\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Cold Brew 16oz\",\n      \"quantity\": 1,\n      \"unit_price\": \"3.90\",\n      \"total_price\": \"3.90\"\n    }\n  ],\n  \"subtotal\": \"3.90\",\n  \"tax\": \"0.32\",\n  \"payment_method\": \"mobile\"\n}"
+}

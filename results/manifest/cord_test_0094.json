@@ -1,0 +1,80 @@
+{
+  "doc_id": "cord_test_0094",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "PHO 24",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "TAHU GORENG",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "28000"
+      },
+      {
+        "name": "CAKWE",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "17000"
+      },
+      {
+        "name": "PHO TAI CHIN (R)",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "63000"
+      },
+      {
+        "name": "TEA",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "11000"
+      }
+    ],
+    "subtotal": "119000",
+    "tax": "12733",
+    "service_charge": "8330",
+    "discount": null,
+    "total": "140063",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "PHO 24",
+      "total": "140063",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "TAHU GORENG",
+          "quantity": 1,
+          "total_price": "28000"
+        },
+        {
+          "name": "CAKWE",
+          "quantity": 1,
+          "total_price": "17000"
+        },
+        {
+          "name": "PHO TAI CHIN (R)",
+          "quantity": 1,
+          "total_price": "63000"
+        },
+        {
+          "name": "TEA",
+          "quantity": 1,
+          "total_price": "11000"
+        }
+      ],
+      "subtotal": "119000",
+      "service_charge": "8330",
+      "tax": "12733",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"PHO 24\",\n  \"total\": \"140063\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"TAHU GORENG\",\n      \"quantity\": 1,\n      \"total_price\": \"28000\"\n    },\n    {\n      \"name\": \"CAKWE\",\n      \"quantity\": 1,\n      \"total_price\": \"17000\"\n    },\n    {\n      \"name\": \"PHO TAI CHIN (R)\",\n      \"quantity\": 1,\n      \"total_price\": \"63000\"\n    },\n    {\n      \"name\": \"TEA\",\n      \"quantity\": 1,\n      \"total_price\": \"11000\"\n    }\n  ],\n  \"subtotal\": \"119000\",\n  \"service_charge\": \"8330\",\n  \"tax\": \"12733\",\n  \"payment_method\": \"card\"\n}"
+}

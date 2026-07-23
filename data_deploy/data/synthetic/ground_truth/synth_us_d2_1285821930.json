@@ -1,0 +1,58 @@
+{
+  "store_name": "PORT CITY HARDWARE",
+  "store_address": "1420 Magnolia Ave",
+  "store_phone": "(862) 579-4472",
+  "date": "2025-07-10",
+  "time": "17:45",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Sparkling Water 6pk",
+      "quantity": "1",
+      "unit_price": "4.59",
+      "total_price": "4.59"
+    },
+    {
+      "name": "Ground Coffee 12oz",
+      "quantity": "1",
+      "unit_price": "12.17",
+      "total_price": "12.17"
+    },
+    {
+      "name": "AA Batteries 4pk",
+      "quantity": "2",
+      "unit_price": "7.39",
+      "total_price": "14.78"
+    },
+    {
+      "name": "Sparkling Water 6pk",
+      "quantity": "1",
+      "unit_price": "5.42",
+      "total_price": "5.42"
+    },
+    {
+      "name": "Turkey Sandwich",
+      "quantity": "2",
+      "unit_price": "7.36",
+      "total_price": "14.72"
+    },
+    {
+      "name": "Ground Coffee 12oz",
+      "quantity": "1",
+      "unit_price": "9.63",
+      "total_price": "9.63"
+    },
+    {
+      "name": "Paper Towels",
+      "quantity": "3",
+      "unit_price": "8.68",
+      "total_price": "26.04"
+    }
+  ],
+  "subtotal": "87.35",
+  "tax": "7.21",
+  "service_charge": null,
+  "discount": null,
+  "total": "94.56",
+  "payment_method": "mobile"
+}

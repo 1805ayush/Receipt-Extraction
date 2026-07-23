@@ -1,0 +1,124 @@
+{
+  "doc_id": "synth_id_d2_373399426",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "BAKMI GADJAH MADA",
+    "store_address": "Jl. Malioboro No.7",
+    "store_phone": "06985418312",
+    "date": "2024-01-27",
+    "time": "14:22:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Es Teh Manis",
+        "quantity": "1",
+        "unit_price": "9529",
+        "total_price": "9529"
+      },
+      {
+        "name": "Es Teh Manis",
+        "quantity": "2",
+        "unit_price": "8713",
+        "total_price": "17426"
+      },
+      {
+        "name": "Kerupuk",
+        "quantity": "2",
+        "unit_price": "6792",
+        "total_price": "13584"
+      },
+      {
+        "name": "Kerupuk",
+        "quantity": "1",
+        "unit_price": "6131",
+        "total_price": "6131"
+      },
+      {
+        "name": "Gado-Gado",
+        "quantity": "1",
+        "unit_price": "34853",
+        "total_price": "34853"
+      },
+      {
+        "name": "Sate Ayam 10",
+        "quantity": "3",
+        "unit_price": "56234",
+        "total_price": "168702"
+      },
+      {
+        "name": "Jus Alpukat",
+        "quantity": "3",
+        "unit_price": "17904",
+        "total_price": "53712"
+      }
+    ],
+    "subtotal": "303937",
+    "tax": "30394",
+    "service_charge": "15197",
+    "discount": null,
+    "total": "349528",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "BAKMI GADJAH MADA",
+      "store_address": "Jl. Malioboro No.7",
+      "store_phone": "06985418312",
+      "date": "2024-01-27",
+      "time": "14:22",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Es Teh Manis",
+          "quantity": 1,
+          "unit_price": "9529",
+          "total_price": "9529"
+        },
+        {
+          "name": "Es Teh Manis",
+          "quantity": 2,
+          "unit_price": "8713",
+          "total_price": "17426"
+        },
+        {
+          "name": "Kerupuk",
+          "quantity": 2,
+          "unit_price": "6792",
+          "total_price": "13584"
+        },
+        {
+          "name": "Kerupuk",
+          "quantity": 1,
+          "unit_price": "6131",
+          "total_price": "6131"
+        },
+        {
+          "name": "Gado-Gado",
+          "quantity": 1,
+          "unit_price": "34853",
+          "total_price": "34853"
+        },
+        {
+          "name": "Sate Ayam 10",
+          "quantity": 3,
+          "unit_price": "56234",
+          "total_price": "168702"
+        },
+        {
+          "name": "Jus Alpukat",
+          "quantity": 3,
+          "unit_price": "17904",
+          "total_price": "53712"
+        }
+      ],
+      "subtotal": "303937",
+      "tax": "30394",
+      "service_charge": "15197",
+      "total": "349528",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"BAKMI GADJAH MADA\",\n  \"store_address\": \"Jl. Malioboro No.7\",\n  \"store_phone\": \"06985418312\",\n  \"date\": \"2024-01-27\",\n  \"time\": \"14:22\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Es Teh Manis\",\n      \"quantity\": 1,\n      \"unit_price\": \"9529\",\n      \"total_price\": \"9529\"\n    },\n    {\n      \"name\": \"Es Teh Manis\",\n      \"quantity\": 2,\n      \"unit_price\": \"8713\",\n      \"total_price\": \"17426\"\n    },\n    {\n      \"name\": \"Kerupuk\",\n      \"quantity\": 2,\n      \"unit_price\": \"6792\",\n      \"total_price\": \"13584\"\n    },\n    {\n      \"name\": \"Kerupuk\",\n      \"quantity\": 1,\n      \"unit_price\": \"6131\",\n      \"total_price\": \"6131\"\n    },\n    {\n      \"name\": \"Gado-Gado\",\n      \"quantity\": 1,\n      \"unit_price\": \"34853\",\n      \"total_price\": \"34853\"\n    },\n    {\n      \"name\": \"Sate Ayam 10\",\n      \"quantity\": 3,\n      \"unit_price\": \"56234\",\n      \"total_price\": \"168702\"\n    },\n    {\n      \"name\": \"Jus Alpukat\",\n      \"quantity\": 3,\n      \"unit_price\": \"17904\",\n      \"total_price\": \"53712\"\n    }\n  ],\n  \"subtotal\": \"303937\",\n  \"tax\": \"30394\",\n  \"service_charge\": \"15197\",\n  \"total\": \"349528\",\n  \"payment_method\": \"card\"\n}"
+}

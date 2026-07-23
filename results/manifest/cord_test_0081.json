@@ -1,0 +1,92 @@
+{
+  "doc_id": "cord_test_0081",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "BreadTalk",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "3002-Kyoto Choco Mochi",
+        "quantity": "2",
+        "unit_price": "14.000",
+        "total_price": "28.000"
+      },
+      {
+        "name": "1001-Choco Bun",
+        "quantity": "1",
+        "unit_price": "22.000",
+        "total_price": "22.000"
+      },
+      {
+        "name": "6001-Plastic Bag Small",
+        "quantity": "1",
+        "unit_price": "0",
+        "total_price": "0"
+      }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "service_charge": null,
+    "discount": null,
+    "total": "50.000",
+    "payment_method": "unknown"
+  },
+  "raw_samples": [
+    {
+      "total": "50.000",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "3002-Kyoto Choco Mochi",
+          "quantity": 2,
+          "unit_price": "14.000",
+          "total_price": "28.000"
+        },
+        {
+          "name": "1001-Choco Bun",
+          "quantity": 1,
+          "unit_price": "22.000",
+          "total_price": "22.000"
+        },
+        {
+          "name": "6001-Plastic Bag Small",
+          "quantity": 1,
+          "unit_price": "0",
+          "total_price": "0"
+        }
+      ]
+    },
+    {
+      "store_name": "BreadTalk",
+      "total": "50.000",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "3002-Kyoto Choco Mochi",
+          "quantity": 2,
+          "unit_price": "14.000",
+          "total_price": "28.000"
+        },
+        {
+          "name": "1001-Choco Bun",
+          "quantity": 1,
+          "unit_price": "22.000",
+          "total_price": "22.000"
+        },
+        {
+          "name": "6001-Plastic Bag Small",
+          "quantity": 1,
+          "unit_price": "0",
+          "total_price": "0"
+        }
+      ]
+    }
+  ],
+  "attempts": 1,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"BreadTalk\",\n  \"total\": \"50.000\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"3002-Kyoto Choco Mochi\",\n      \"quantity\": 2,\n      \"unit_price\": \"14.000\",\n      \"total_price\": \"28.000\"\n    },\n    {\n      \"name\": \"1001-Choco Bun\",\n      \"quantity\": 1,\n      \"unit_price\": \"22.000\",\n      \"total_price\": \"22.000\"\n    },\n    {\n      \"name\": \"6001-Plastic Bag Small\",\n      \"quantity\": 1,\n      \"unit_price\": \"0\",\n      \"total_price\": \"0\"\n    }\n  ]\n}"
+}

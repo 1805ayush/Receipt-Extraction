@@ -1,0 +1,88 @@
+{
+  "doc_id": "synth_id_d2_955345537",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "AYAM GEPREK JOSS",
+    "store_address": "Jl. Sudirman Kav.5",
+    "store_phone": "02825954887",
+    "date": "2024-04-11",
+    "time": "11:18:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Gado-Gado",
+        "quantity": "1",
+        "unit_price": "27275",
+        "total_price": "27275"
+      },
+      {
+        "name": "Kerupuk",
+        "quantity": "2",
+        "unit_price": "7229",
+        "total_price": "14458"
+      },
+      {
+        "name": "Gado-Gado",
+        "quantity": "2",
+        "unit_price": "29814",
+        "total_price": "59628"
+      },
+      {
+        "name": "Nasi Campur",
+        "quantity": "2",
+        "unit_price": "70654",
+        "total_price": "141308"
+      }
+    ],
+    "subtotal": "242669",
+    "tax": "24267",
+    "service_charge": "12133",
+    "discount": null,
+    "total": "279069",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "AYAM GEPREK JOSS",
+      "total": "279069",
+      "store_address": "Jl. Sudirman Kav.5",
+      "store_phone": "02825954887",
+      "date": "2024-04-11",
+      "time": "11:18",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Gado-Gado",
+          "quantity": 1,
+          "unit_price": "27275",
+          "total_price": "27275"
+        },
+        {
+          "name": "Kerupuk",
+          "quantity": 2,
+          "unit_price": "7229",
+          "total_price": "14458"
+        },
+        {
+          "name": "Gado-Gado",
+          "quantity": 2,
+          "unit_price": "29814",
+          "total_price": "59628"
+        },
+        {
+          "name": "Nasi Campur",
+          "quantity": 2,
+          "unit_price": "70654",
+          "total_price": "141308"
+        }
+      ],
+      "subtotal": "242669",
+      "tax": "24267",
+      "service_charge": "12133",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"AYAM GEPREK JOSS\",\n  \"total\": \"279069\",\n  \"store_address\": \"Jl. Sudirman Kav.5\",\n  \"store_phone\": \"02825954887\",\n  \"date\": \"2024-04-11\",\n  \"time\": \"11:18\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Gado-Gado\",\n      \"quantity\": 1,\n      \"unit_price\": \"27275\",\n      \"total_price\": \"27275\"\n    },\n    {\n      \"name\": \"Kerupuk\",\n      \"quantity\": 2,\n      \"unit_price\": \"7229\",\n      \"total_price\": \"14458\"\n    },\n    {\n      \"name\": \"Gado-Gado\",\n      \"quantity\": 2,\n      \"unit_price\": \"29814\",\n      \"total_price\": \"59628\"\n    },\n    {\n      \"name\": \"Nasi Campur\",\n      \"quantity\": 2,\n      \"unit_price\": \"70654\",\n      \"total_price\": \"141308\"\n    }\n  ],\n  \"subtotal\": \"242669\",\n  \"tax\": \"24267\",\n  \"service_charge\": \"12133\",\n  \"payment_method\": \"cash\"\n}"
+}

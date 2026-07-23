@@ -1,0 +1,52 @@
+{
+  "store_name": "BLUE OAK GROCERY",
+  "store_address": "3305 Twin Oaks Rd",
+  "store_phone": "(865) 577-2624",
+  "date": "2024-01-19",
+  "time": "11:58",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Turkey Sandwich",
+      "quantity": "1",
+      "unit_price": "6.93",
+      "total_price": "6.93"
+    },
+    {
+      "name": "Paper Towels",
+      "quantity": "1",
+      "unit_price": "6.34",
+      "total_price": "6.34"
+    },
+    {
+      "name": "Sparkling Water 6pk",
+      "quantity": "1",
+      "unit_price": "6.30",
+      "total_price": "6.30"
+    },
+    {
+      "name": "Sourdough Loaf",
+      "quantity": "2",
+      "unit_price": "6.12",
+      "total_price": "12.24"
+    },
+    {
+      "name": "Sourdough Loaf",
+      "quantity": "3",
+      "unit_price": "5.96",
+      "total_price": "17.88"
+    },
+    {
+      "name": "Cheddar 8oz",
+      "quantity": "1",
+      "unit_price": "4.79",
+      "total_price": "4.79"
+    }
+  ],
+  "subtotal": "54.48",
+  "tax": "4.49",
+  "service_charge": null,
+  "discount": null,
+  "total": "58.97",
+  "payment_method": "card"
+}

@@ -1,0 +1,124 @@
+{
+  "doc_id": "synth_id_d1_1881988384",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "WARUNG BALI SARI",
+    "store_address": "Jl. Legian No.112",
+    "store_phone": "07003661109",
+    "date": "2025-04-08",
+    "time": "08:06:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Kerupuk",
+        "quantity": "2",
+        "unit_price": "3053",
+        "total_price": "6106"
+      },
+      {
+        "name": "Ayam Bakar",
+        "quantity": "2",
+        "unit_price": "32051",
+        "total_price": "64102"
+      },
+      {
+        "name": "Jus Alpukat",
+        "quantity": "2",
+        "unit_price": "26420",
+        "total_price": "52840"
+      },
+      {
+        "name": "Gado-Gado",
+        "quantity": "1",
+        "unit_price": "23250",
+        "total_price": "23250"
+      },
+      {
+        "name": "Kopi Susu",
+        "quantity": "2",
+        "unit_price": "26979",
+        "total_price": "53958"
+      },
+      {
+        "name": "Sate Ayam 10",
+        "quantity": "1",
+        "unit_price": "53678",
+        "total_price": "53678"
+      },
+      {
+        "name": "Nasi Campur",
+        "quantity": "1",
+        "unit_price": "71615",
+        "total_price": "71615"
+      }
+    ],
+    "subtotal": "325549",
+    "tax": "32555",
+    "service_charge": "16277",
+    "discount": null,
+    "total": "374381",
+    "payment_method": "mobile"
+  },
+  "raw_samples": [
+    {
+      "store_name": "WARUNG BALI SARI",
+      "total": "374381",
+      "store_address": "Jl. Legian No.112",
+      "store_phone": "07003661109",
+      "date": "2025-04-08",
+      "time": "08:06",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Kerupuk",
+          "quantity": 2,
+          "unit_price": "3053",
+          "total_price": "6106"
+        },
+        {
+          "name": "Ayam Bakar",
+          "quantity": 2,
+          "unit_price": "32051",
+          "total_price": "64102"
+        },
+        {
+          "name": "Jus Alpukat",
+          "quantity": 2,
+          "unit_price": "26420",
+          "total_price": "52840"
+        },
+        {
+          "name": "Gado-Gado",
+          "quantity": 1,
+          "unit_price": "23250",
+          "total_price": "23250"
+        },
+        {
+          "name": "Kopi Susu",
+          "quantity": 2,
+          "unit_price": "26979",
+          "total_price": "53958"
+        },
+        {
+          "name": "Sate Ayam 10",
+          "quantity": 1,
+          "unit_price": "53678",
+          "total_price": "53678"
+        },
+        {
+          "name": "Nasi Campur",
+          "quantity": 1,
+          "unit_price": "71615",
+          "total_price": "71615"
+        }
+      ],
+      "subtotal": "325549",
+      "tax": "32555",
+      "service_charge": "16277",
+      "payment_method": "mobile"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"WARUNG BALI SARI\",\n  \"total\": \"374381\",\n  \"store_address\": \"Jl. Legian No.112\",\n  \"store_phone\": \"07003661109\",\n  \"date\": \"2025-04-08\",\n  \"time\": \"08:06\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Kerupuk\",\n      \"quantity\": 2,\n      \"unit_price\": \"3053\",\n      \"total_price\": \"6106\"\n    },\n    {\n      \"name\": \"Ayam Bakar\",\n      \"quantity\": 2,\n      \"unit_price\": \"32051\",\n      \"total_price\": \"64102\"\n    },\n    {\n      \"name\": \"Jus Alpukat\",\n      \"quantity\": 2,\n      \"unit_price\": \"26420\",\n      \"total_price\": \"52840\"\n    },\n    {\n      \"name\": \"Gado-Gado\",\n      \"quantity\": 1,\n      \"unit_price\": \"23250\",\n      \"total_price\": \"23250\"\n    },\n    {\n      \"name\": \"Kopi Susu\",\n      \"quantity\": 2,\n      \"unit_price\": \"26979\",\n      \"total_price\": \"53958\"\n    },\n    {\n      \"name\": \"Sate Ayam 10\",\n      \"quantity\": 1,\n      \"unit_price\": \"53678\",\n      \"total_price\": \"53678\"\n    },\n    {\n      \"name\": \"Nasi Campur\",\n      \"quantity\": 1,\n      \"unit_price\": \"71615\",\n      \"total_price\": \"71615\"\n    }\n  ],\n  \"subtotal\": \"325549\",\n  \"tax\": \"32555\",\n  \"service_charge\": \"16277\",\n  \"payment_method\": \"mobile\"\n}"
+}

@@ -1,0 +1,46 @@
+{
+  "store_name": "The Daily Grind",
+  "store_address": "1420 Magnolia Ave",
+  "store_phone": "(649) 643-7420",
+  "date": "2024-05-06",
+  "time": "09:29",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Trail Mix",
+      "quantity": "3",
+      "unit_price": "6.36",
+      "total_price": "19.08"
+    },
+    {
+      "name": "Sourdough Loaf",
+      "quantity": "1",
+      "unit_price": "4.58",
+      "total_price": "4.58"
+    },
+    {
+      "name": "Bananas /lb",
+      "quantity": "1",
+      "unit_price": "0.70",
+      "total_price": "0.70"
+    },
+    {
+      "name": "AA Batteries 4pk",
+      "quantity": "1",
+      "unit_price": "6.68",
+      "total_price": "6.68"
+    },
+    {
+      "name": "AA Batteries 4pk",
+      "quantity": "1",
+      "unit_price": "7.43",
+      "total_price": "7.43"
+    }
+  ],
+  "subtotal": "38.47",
+  "tax": "3.17",
+  "service_charge": null,
+  "discount": null,
+  "total": "41.64",
+  "payment_method": "mobile"
+}

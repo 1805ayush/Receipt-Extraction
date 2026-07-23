@@ -1,0 +1,52 @@
+{
+  "store_name": "Harbor Fuel & Go",
+  "store_address": "701 Lakeview Blvd",
+  "store_phone": "(237) 638-8117",
+  "date": "2024-12-09",
+  "time": "16:11",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "AA Batteries 4pk",
+      "quantity": "2",
+      "unit_price": "5.35",
+      "total_price": "10.70"
+    },
+    {
+      "name": "Whole Milk 1gal",
+      "quantity": "2",
+      "unit_price": "4.72",
+      "total_price": "9.44"
+    },
+    {
+      "name": "Trail Mix",
+      "quantity": "3",
+      "unit_price": "7.35",
+      "total_price": "22.05"
+    },
+    {
+      "name": "Trail Mix",
+      "quantity": "2",
+      "unit_price": "5.26",
+      "total_price": "10.52"
+    },
+    {
+      "name": "Whole Milk 1gal",
+      "quantity": "1",
+      "unit_price": "4.19",
+      "total_price": "4.19"
+    },
+    {
+      "name": "Paper Towels",
+      "quantity": "1",
+      "unit_price": "5.79",
+      "total_price": "5.79"
+    }
+  ],
+  "subtotal": "62.69",
+  "tax": "5.17",
+  "service_charge": null,
+  "discount": null,
+  "total": "67.86",
+  "payment_method": "card"
+}

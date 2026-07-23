@@ -1,0 +1,28 @@
+{
+  "store_name": "CORD receipt",
+  "store_address": null,
+  "store_phone": null,
+  "date": null,
+  "time": null,
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "XXI Java Tea (M)",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "18000"
+    },
+    {
+      "name": "Combo 2",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "30000"
+    }
+  ],
+  "subtotal": null,
+  "tax": null,
+  "service_charge": null,
+  "discount": null,
+  "total": "48000",
+  "payment_method": "unknown"
+}

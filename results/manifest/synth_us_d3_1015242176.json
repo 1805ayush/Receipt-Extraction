@@ -1,0 +1,52 @@
+{
+  "doc_id": "synth_us_d3_1015242176",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "MAPLE & MAIN BOOKS",
+    "store_address": "1420 Magnolia Ave",
+    "store_phone": "(982) 981-5040",
+    "date": "2025-03-20",
+    "time": "10:08:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Turkey Sandwich",
+        "quantity": "2",
+        "unit_price": "7.63",
+        "total_price": "15.26"
+      }
+    ],
+    "subtotal": "15.26",
+    "tax": "1.26",
+    "service_charge": null,
+    "discount": "1.53",
+    "total": "14.99",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "MAPLE & MAIN BOOKS",
+      "total": "14.99",
+      "store_address": "1420 Magnolia Ave",
+      "store_phone": "(982) 981-5040",
+      "date": "2025-03-20",
+      "time": "10:08",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Turkey Sandwich",
+          "quantity": 2,
+          "unit_price": "7.63",
+          "total_price": "15.26"
+        }
+      ],
+      "subtotal": "15.26",
+      "tax": "1.26",
+      "discount": "1.53",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"MAPLE & MAIN BOOKS\",\n  \"total\": \"14.99\",\n  \"store_address\": \"1420 Magnolia Ave\",\n  \"store_phone\": \"(982) 981-5040\",\n  \"date\": \"2025-03-20\",\n  \"time\": \"10:08\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Turkey Sandwich\",\n      \"quantity\": 2,\n      \"unit_price\": \"7.63\",\n      \"total_price\": \"15.26\"\n    }\n  ],\n  \"subtotal\": \"15.26\",\n  \"tax\": \"1.26\",\n  \"discount\": \"1.53\",\n  \"payment_method\": \"cash\"\n}"
+}

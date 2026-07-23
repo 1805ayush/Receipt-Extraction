@@ -1,0 +1,52 @@
+{
+  "store_name": "WARUNG BALI SARI",
+  "store_address": "Jl. Sudirman Kav.5",
+  "store_phone": "04297249608",
+  "date": "2024-10-21",
+  "time": "16:51",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Sate Ayam 10",
+      "quantity": "3",
+      "unit_price": "42235",
+      "total_price": "126705"
+    },
+    {
+      "name": "Kopi Susu",
+      "quantity": "2",
+      "unit_price": "25887",
+      "total_price": "51774"
+    },
+    {
+      "name": "Sate Ayam 10",
+      "quantity": "2",
+      "unit_price": "56682",
+      "total_price": "113364"
+    },
+    {
+      "name": "Gado-Gado",
+      "quantity": "1",
+      "unit_price": "27807",
+      "total_price": "27807"
+    },
+    {
+      "name": "Kopi Susu",
+      "quantity": "3",
+      "unit_price": "24340",
+      "total_price": "73020"
+    },
+    {
+      "name": "Sate Ayam 10",
+      "quantity": "1",
+      "unit_price": "40994",
+      "total_price": "40994"
+    }
+  ],
+  "subtotal": "433664",
+  "tax": "43366",
+  "service_charge": "21683",
+  "discount": null,
+  "total": "498713",
+  "payment_method": "card"
+}

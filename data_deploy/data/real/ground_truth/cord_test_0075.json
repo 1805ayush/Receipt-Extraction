@@ -1,0 +1,52 @@
+{
+  "store_name": "CORD receipt",
+  "store_address": null,
+  "store_phone": null,
+  "date": null,
+  "time": null,
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "CHOCO PUFF",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "29091"
+    },
+    {
+      "name": "CREAMY BEEF CLS FTC",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "42727"
+    },
+    {
+      "name": "NEW ORIENTAL CHK RICE",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "34545"
+    },
+    {
+      "name": "LIPTON PITCHER",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "54545"
+    },
+    {
+      "name": "SC/P SUPER SUPREME",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "47273"
+    },
+    {
+      "name": "CB/P BLACK PEPP BEEF",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "48182"
+    }
+  ],
+  "subtotal": "256363",
+  "tax": "25637",
+  "service_charge": null,
+  "discount": null,
+  "total": "282000",
+  "payment_method": "unknown"
+}

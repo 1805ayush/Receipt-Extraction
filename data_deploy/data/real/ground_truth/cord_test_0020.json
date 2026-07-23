@@ -1,0 +1,46 @@
+{
+  "store_name": "CORD receipt",
+  "store_address": null,
+  "store_phone": null,
+  "date": null,
+  "time": null,
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "cashew nuts chkn",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "64500"
+    },
+    {
+      "name": "garlic pepper beef",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "79500"
+    },
+    {
+      "name": "red curry beef",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "69500"
+    },
+    {
+      "name": "phad thai",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "64500"
+    },
+    {
+      "name": "steamed rice",
+      "quantity": "4",
+      "unit_price": null,
+      "total_price": "47600"
+    }
+  ],
+  "subtotal": "325600",
+  "tax": "34351",
+  "service_charge": null,
+  "discount": null,
+  "total": "377859",
+  "payment_method": "unknown"
+}

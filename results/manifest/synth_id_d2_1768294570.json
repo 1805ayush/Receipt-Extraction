@@ -1,0 +1,124 @@
+{
+  "doc_id": "synth_id_d2_1768294570",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "MIE ACEH TITI",
+    "store_address": "Jl. Gajah Mada No.20",
+    "store_phone": "05297095789",
+    "date": "2025-08-04",
+    "time": "14:35:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Es Teh Manis",
+        "quantity": "1",
+        "unit_price": "8828",
+        "total_price": "8828"
+      },
+      {
+        "name": "Mie Goreng",
+        "quantity": "1",
+        "unit_price": "37912",
+        "total_price": "37912"
+      },
+      {
+        "name": "Nasi Putih",
+        "quantity": "1",
+        "unit_price": "6259",
+        "total_price": "6259"
+      },
+      {
+        "name": "Es Teh Manis",
+        "quantity": "1",
+        "unit_price": "15401",
+        "total_price": "15401"
+      },
+      {
+        "name": "Kopi Susu",
+        "quantity": "3",
+        "unit_price": "27168",
+        "total_price": "81504"
+      },
+      {
+        "name": "Sate Ayam 10",
+        "quantity": "3",
+        "unit_price": "42504",
+        "total_price": "127512"
+      },
+      {
+        "name": "Gado-Gado",
+        "quantity": "3",
+        "unit_price": "36661",
+        "total_price": "109983"
+      }
+    ],
+    "subtotal": "387399",
+    "tax": "38740",
+    "service_charge": "19370",
+    "discount": null,
+    "total": "445509",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "MIE ACEH TITI",
+      "total": "445509",
+      "store_address": "Jl. Gajah Mada No.20",
+      "store_phone": "05297095789",
+      "date": "2025-08-04",
+      "time": "14:35",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Es Teh Manis",
+          "quantity": 1,
+          "unit_price": "8828",
+          "total_price": "8828"
+        },
+        {
+          "name": "Mie Goreng",
+          "quantity": 1,
+          "unit_price": "37912",
+          "total_price": "37912"
+        },
+        {
+          "name": "Nasi Putih",
+          "quantity": 1,
+          "unit_price": "6259",
+          "total_price": "6259"
+        },
+        {
+          "name": "Es Teh Manis",
+          "quantity": 1,
+          "unit_price": "15401",
+          "total_price": "15401"
+        },
+        {
+          "name": "Kopi Susu",
+          "quantity": 3,
+          "unit_price": "27168",
+          "total_price": "81504"
+        },
+        {
+          "name": "Sate Ayam 10",
+          "quantity": 3,
+          "unit_price": "42504",
+          "total_price": "127512"
+        },
+        {
+          "name": "Gado-Gado",
+          "quantity": 3,
+          "unit_price": "36661",
+          "total_price": "109983"
+        }
+      ],
+      "subtotal": "387399",
+      "tax": "38740",
+      "service_charge": "19370",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"MIE ACEH TITI\",\n  \"total\": \"445509\",\n  \"store_address\": \"Jl. Gajah Mada No.20\",\n  \"store_phone\": \"05297095789\",\n  \"date\": \"2025-08-04\",\n  \"time\": \"14:35\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Es Teh Manis\",\n      \"quantity\": 1,\n      \"unit_price\": \"8828\",\n      \"total_price\": \"8828\"\n    },\n    {\n      \"name\": \"Mie Goreng\",\n      \"quantity\": 1,\n      \"unit_price\": \"37912\",\n      \"total_price\": \"37912\"\n    },\n    {\n      \"name\": \"Nasi Putih\",\n      \"quantity\": 1,\n      \"unit_price\": \"6259\",\n      \"total_price\": \"6259\"\n    },\n    {\n      \"name\": \"Es Teh Manis\",\n      \"quantity\": 1,\n      \"unit_price\": \"15401\",\n      \"total_price\": \"15401\"\n    },\n    {\n      \"name\": \"Kopi Susu\",\n      \"quantity\": 3,\n      \"unit_price\": \"27168\",\n      \"total_price\": \"81504\"\n    },\n    {\n      \"name\": \"Sate Ayam 10\",\n      \"quantity\": 3,\n      \"unit_price\": \"42504\",\n      \"total_price\": \"127512\"\n    },\n    {\n      \"name\": \"Gado-Gado\",\n      \"quantity\": 3,\n      \"unit_price\": \"36661\",\n      \"total_price\": \"109983\"\n    }\n  ],\n  \"subtotal\": \"387399\",\n  \"tax\": \"38740\",\n  \"service_charge\": \"19370\",\n  \"payment_method\": \"card\"\n}"
+}

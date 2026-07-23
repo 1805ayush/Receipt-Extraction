@@ -1,0 +1,112 @@
+{
+  "doc_id": "synth_id_d1_1196050747",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Sate Khas Senayan",
+    "store_address": "Jl. Malioboro No.7",
+    "store_phone": "07326697044",
+    "date": "2025-06-26",
+    "time": "18:29:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Sate Ayam 10",
+        "quantity": "1",
+        "unit_price": "57471",
+        "total_price": "57471"
+      },
+      {
+        "name": "Ayam Bakar",
+        "quantity": "2",
+        "unit_price": "34907",
+        "total_price": "69814"
+      },
+      {
+        "name": "Es Teh Manis",
+        "quantity": "1",
+        "unit_price": "8559",
+        "total_price": "8559"
+      },
+      {
+        "name": "Es Teh Manis",
+        "quantity": "1",
+        "unit_price": "15363",
+        "total_price": "15363"
+      },
+      {
+        "name": "Gado-Gado",
+        "quantity": "1",
+        "unit_price": "27997",
+        "total_price": "27997"
+      },
+      {
+        "name": "Jus Alpukat",
+        "quantity": "1",
+        "unit_price": "17542",
+        "total_price": "17542"
+      }
+    ],
+    "subtotal": "196746",
+    "tax": "19675",
+    "service_charge": "9837",
+    "discount": null,
+    "total": "226258",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Sate Khas Senayan",
+      "store_address": "Jl. Malioboro No.7",
+      "store_phone": "07326697044",
+      "date": "2025-06-26",
+      "time": "18:29",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Sate Ayam 10",
+          "quantity": 1,
+          "unit_price": "57471",
+          "total_price": "57471"
+        },
+        {
+          "name": "Ayam Bakar",
+          "quantity": 2,
+          "unit_price": "34907",
+          "total_price": "69814"
+        },
+        {
+          "name": "Es Teh Manis",
+          "quantity": 1,
+          "unit_price": "8559",
+          "total_price": "8559"
+        },
+        {
+          "name": "Es Teh Manis",
+          "quantity": 1,
+          "unit_price": "15363",
+          "total_price": "15363"
+        },
+        {
+          "name": "Gado-Gado",
+          "quantity": 1,
+          "unit_price": "27997",
+          "total_price": "27997"
+        },
+        {
+          "name": "Jus Alpukat",
+          "quantity": 1,
+          "unit_price": "17542",
+          "total_price": "17542"
+        }
+      ],
+      "subtotal": "196746",
+      "tax": "19675",
+      "service_charge": "9837",
+      "total": "226258",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Sate Khas Senayan\",\n  \"store_address\": \"Jl. Malioboro No.7\",\n  \"store_phone\": \"07326697044\",\n  \"date\": \"2025-06-26\",\n  \"time\": \"18:29\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Sate Ayam 10\",\n      \"quantity\": 1,\n      \"unit_price\": \"57471\",\n      \"total_price\": \"57471\"\n    },\n    {\n      \"name\": \"Ayam Bakar\",\n      \"quantity\": 2,\n      \"unit_price\": \"34907\",\n      \"total_price\": \"69814\"\n    },\n    {\n      \"name\": \"Es Teh Manis\",\n      \"quantity\": 1,\n      \"unit_price\": \"8559\",\n      \"total_price\": \"8559\"\n    },\n    {\n      \"name\": \"Es Teh Manis\",\n      \"quantity\": 1,\n      \"unit_price\": \"15363\",\n      \"total_price\": \"15363\"\n    },\n    {\n      \"name\": \"Gado-Gado\",\n      \"quantity\": 1,\n      \"unit_price\": \"27997\",\n      \"total_price\": \"27997\"\n    },\n    {\n      \"name\": \"Jus Alpukat\",\n      \"quantity\": 1,\n      \"unit_price\": \"17542\",\n      \"total_price\": \"17542\"\n    }\n  ],\n  \"subtotal\": \"196746\",\n  \"tax\": \"19675\",\n  \"service_charge\": \"9837\",\n  \"total\": \"226258\",\n  \"payment_method\": \"card\"\n}"
+}

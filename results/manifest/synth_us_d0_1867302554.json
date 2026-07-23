@@ -1,0 +1,75 @@
+{
+  "doc_id": "synth_us_d0_1867302554",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "BLUE OAK GROCERY",
+    "store_address": "12 Market Square",
+    "store_phone": "(348) 574-1865",
+    "date": "2025-04-15",
+    "time": "22:06:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Cold Brew 16oz",
+        "quantity": "1",
+        "unit_price": "5.23",
+        "total_price": "5.23"
+      },
+      {
+        "name": "AA Batteries 4pk",
+        "quantity": "1",
+        "unit_price": "8.91",
+        "total_price": "8.91"
+      },
+      {
+        "name": "Paper Towels",
+        "quantity": "1",
+        "unit_price": "9.58",
+        "total_price": "9.58"
+      }
+    ],
+    "subtotal": "23.72",
+    "tax": "1.96",
+    "service_charge": null,
+    "discount": null,
+    "total": "25.68",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "BLUE OAK GROCERY",
+      "store_address": "12 Market Square",
+      "store_phone": "(348) 574-1865",
+      "date": "2025-04-15",
+      "time": "22:06",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Cold Brew 16oz",
+          "quantity": "1",
+          "unit_price": "5.23",
+          "total_price": "5.23"
+        },
+        {
+          "name": "AA Batteries 4pk",
+          "quantity": "1",
+          "unit_price": "8.91",
+          "total_price": "8.91"
+        },
+        {
+          "name": "Paper Towels",
+          "quantity": "1",
+          "unit_price": "9.58",
+          "total_price": "9.58"
+        }
+      ],
+      "subtotal": "23.72",
+      "tax": "1.96",
+      "total": "25.68",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"BLUE OAK GROCERY\",\n  \"store_address\": \"12 Market Square\",\n  \"store_phone\": \"(348) 574-1865\",\n  \"date\": \"2025-04-15\",\n  \"time\": \"22:06\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Cold Brew 16oz\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"5.23\",\n      \"total_price\": \"5.23\"\n    },\n    {\n      \"name\": \"AA Batteries 4pk\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"8.91\",\n      \"total_price\": \"8.91\"\n    },\n    {\n      \"name\": \"Paper Towels\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"9.58\",\n      \"total_price\": \"9.58\"\n    }\n  ],\n  \"subtotal\": \"23.72\",\n  \"tax\": \"1.96\",\n  \"total\": \"25.68\",\n  \"payment_method\": \"cash\"\n}"
+}

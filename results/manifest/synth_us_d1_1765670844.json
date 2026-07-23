@@ -1,0 +1,75 @@
+{
+  "doc_id": "synth_us_d1_1765670844",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "SUNRISE CAFE",
+    "store_address": "3305 Twin Oaks Rd",
+    "store_phone": "(501) 434-2113",
+    "date": "2024-07-18",
+    "time": "07:30:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Turkey Sandwich",
+        "quantity": "2",
+        "unit_price": "7.88",
+        "total_price": "15.76"
+      },
+      {
+        "name": "Ground Coffee 12oz",
+        "quantity": "2",
+        "unit_price": "8.57",
+        "total_price": "17.14"
+      },
+      {
+        "name": "Dish Soap",
+        "quantity": "2",
+        "unit_price": "3.68",
+        "total_price": "7.36"
+      }
+    ],
+    "subtotal": "40.26",
+    "tax": "3.32",
+    "service_charge": null,
+    "discount": null,
+    "total": "43.58",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "SUNRISE CAFE",
+      "total": "43.58",
+      "store_address": "3305 Twin Oaks Rd",
+      "store_phone": "(501) 434-2113",
+      "date": "2024-07-18",
+      "time": "07:30",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Turkey Sandwich",
+          "quantity": 2,
+          "unit_price": "7.88",
+          "total_price": "15.76"
+        },
+        {
+          "name": "Ground Coffee 12oz",
+          "quantity": 2,
+          "unit_price": "8.57",
+          "total_price": "17.14"
+        },
+        {
+          "name": "Dish Soap",
+          "quantity": 2,
+          "unit_price": "3.68",
+          "total_price": "7.36"
+        }
+      ],
+      "subtotal": "40.26",
+      "tax": "3.32",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"SUNRISE CAFE\",\n  \"total\": \"43.58\",\n  \"store_address\": \"3305 Twin Oaks Rd\",\n  \"store_phone\": \"(501) 434-2113\",\n  \"date\": \"2024-07-18\",\n  \"time\": \"07:30\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Turkey Sandwich\",\n      \"quantity\": 2,\n      \"unit_price\": \"7.88\",\n      \"total_price\": \"15.76\"\n    },\n    {\n      \"name\": \"Ground Coffee 12oz\",\n      \"quantity\": 2,\n      \"unit_price\": \"8.57\",\n      \"total_price\": \"17.14\"\n    },\n    {\n      \"name\": \"Dish Soap\",\n      \"quantity\": 2,\n      \"unit_price\": \"3.68\",\n      \"total_price\": \"7.36\"\n    }\n  ],\n  \"subtotal\": \"40.26\",\n  \"tax\": \"3.32\",\n  \"payment_method\": \"card\"\n}"
+}

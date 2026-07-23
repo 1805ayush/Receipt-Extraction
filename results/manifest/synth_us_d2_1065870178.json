@@ -1,0 +1,75 @@
+{
+  "doc_id": "synth_us_d2_1065870178",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "RIVERSIDE DELI",
+    "store_address": "701 Lakeview Blvd",
+    "store_phone": "(251) 282-7647",
+    "date": "2025-03-07",
+    "time": "13:30:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Turkey Sandwich",
+        "quantity": "1",
+        "unit_price": "8.25",
+        "total_price": "8.25"
+      },
+      {
+        "name": "Bananas /lb",
+        "quantity": "1",
+        "unit_price": "0.57",
+        "total_price": "0.57"
+      },
+      {
+        "name": "Trail Mix",
+        "quantity": "1",
+        "unit_price": "6.93",
+        "total_price": "6.93"
+      }
+    ],
+    "subtotal": "15.75",
+    "tax": "1.30",
+    "service_charge": null,
+    "discount": null,
+    "total": "17.05",
+    "payment_method": "mobile"
+  },
+  "raw_samples": [
+    {
+      "store_name": "RIVERSIDE DELI",
+      "store_address": "701 Lakeview Blvd",
+      "store_phone": "(251) 282-7647",
+      "date": "2025-03-07",
+      "time": "13:30",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Turkey Sandwich",
+          "quantity": 1,
+          "unit_price": "8.25",
+          "total_price": "8.25"
+        },
+        {
+          "name": "Bananas /lb",
+          "quantity": 1,
+          "unit_price": "0.57",
+          "total_price": "0.57"
+        },
+        {
+          "name": "Trail Mix",
+          "quantity": 1,
+          "unit_price": "6.93",
+          "total_price": "6.93"
+        }
+      ],
+      "subtotal": "15.75",
+      "tax": "1.30",
+      "total": "17.05",
+      "payment_method": "mobile"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"RIVERSIDE DELI\",\n  \"store_address\": \"701 Lakeview Blvd\",\n  \"store_phone\": \"(251) 282-7647\",\n  \"date\": \"2025-03-07\",\n  \"time\": \"13:30\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Turkey Sandwich\",\n      \"quantity\": 1,\n      \"unit_price\": \"8.25\",\n      \"total_price\": \"8.25\"\n    },\n    {\n      \"name\": \"Bananas /lb\",\n      \"quantity\": 1,\n      \"unit_price\": \"0.57\",\n      \"total_price\": \"0.57\"\n    },\n    {\n      \"name\": \"Trail Mix\",\n      \"quantity\": 1,\n      \"unit_price\": \"6.93\",\n      \"total_price\": \"6.93\"\n    }\n  ],\n  \"subtotal\": \"15.75\",\n  \"tax\": \"1.30\",\n  \"total\": \"17.05\",\n  \"payment_method\": \"mobile\"\n}"
+}

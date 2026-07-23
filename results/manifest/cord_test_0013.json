@@ -1,0 +1,59 @@
+{
+  "doc_id": "cord_test_0013",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "A FUNG",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "BASO KUAH",
+        "quantity": "1",
+        "unit_price": "43636",
+        "total_price": "43636"
+      },
+      {
+        "name": "A.MINERAL GELAS",
+        "quantity": "1",
+        "unit_price": "3000",
+        "total_price": "3000"
+      }
+    ],
+    "subtotal": "46636",
+    "tax": "4664",
+    "service_charge": null,
+    "discount": null,
+    "total": "51300",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "A FUNG",
+      "total": "51300",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "BASO KUAH",
+          "quantity": 1,
+          "unit_price": "43636",
+          "total_price": "43636"
+        },
+        {
+          "name": "A.MINERAL GELAS",
+          "quantity": 1,
+          "unit_price": "3000",
+          "total_price": "3000"
+        }
+      ],
+      "subtotal": "46636",
+      "tax": "4664",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"A FUNG\",\n  \"total\": \"51300\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"BASO KUAH\",\n      \"quantity\": 1,\n      \"unit_price\": \"43636\",\n      \"total_price\": \"43636\"\n    },\n    {\n      \"name\": \"A.MINERAL GELAS\",\n      \"quantity\": 1,\n      \"unit_price\": \"3000\",\n      \"total_price\": \"3000\"\n    }\n  ],\n  \"subtotal\": \"46636\",\n  \"tax\": \"4664\",\n  \"payment_method\": \"cash\"\n}"
+}

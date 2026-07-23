@@ -1,0 +1,58 @@
+{
+  "store_name": "Corner Market",
+  "store_address": "701 Lakeview Blvd",
+  "store_phone": "(261) 476-5822",
+  "date": "2024-05-30",
+  "time": "14:05",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Sparkling Water 6pk",
+      "quantity": "1",
+      "unit_price": "6.98",
+      "total_price": "6.98"
+    },
+    {
+      "name": "Whole Milk 1gal",
+      "quantity": "2",
+      "unit_price": "4.22",
+      "total_price": "8.44"
+    },
+    {
+      "name": "Sparkling Water 6pk",
+      "quantity": "1",
+      "unit_price": "5.38",
+      "total_price": "5.38"
+    },
+    {
+      "name": "Cold Brew 16oz",
+      "quantity": "2",
+      "unit_price": "4.29",
+      "total_price": "8.58"
+    },
+    {
+      "name": "Ground Coffee 12oz",
+      "quantity": "2",
+      "unit_price": "10.42",
+      "total_price": "20.84"
+    },
+    {
+      "name": "Cold Brew 16oz",
+      "quantity": "3",
+      "unit_price": "4.76",
+      "total_price": "14.28"
+    },
+    {
+      "name": "Whole Milk 1gal",
+      "quantity": "1",
+      "unit_price": "3.94",
+      "total_price": "3.94"
+    }
+  ],
+  "subtotal": "68.44",
+  "tax": "5.65",
+  "service_charge": null,
+  "discount": null,
+  "total": "74.09",
+  "payment_method": "cash"
+}

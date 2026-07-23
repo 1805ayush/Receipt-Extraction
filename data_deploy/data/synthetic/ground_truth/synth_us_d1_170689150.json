@@ -1,0 +1,22 @@
+{
+  "store_name": "PORT CITY HARDWARE",
+  "store_address": "701 Lakeview Blvd",
+  "store_phone": "(675) 918-6775",
+  "date": "2024-01-04",
+  "time": "10:24",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Whole Milk 1gal",
+      "quantity": "1",
+      "unit_price": "3.53",
+      "total_price": "3.53"
+    }
+  ],
+  "subtotal": "3.53",
+  "tax": "0.29",
+  "service_charge": null,
+  "discount": null,
+  "total": "3.82",
+  "payment_method": "card"
+}

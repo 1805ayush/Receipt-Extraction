@@ -1,0 +1,251 @@
+{
+  "doc_id": "synth_id_d1_300535210",
+  "doc_coverage": 1.0,
+  "doc_arith_ok": true,
+  "fields": [
+    {
+      "field": "store_name",
+      "value": "BAKMI GADJAH MADA",
+      "confidence": 0.5,
+      "signals": {
+        "arithmetic": null,
+        "omission": null,
+        "currency": null,
+        "doc_penalty": 0.0,
+        "combined_raw": null
+      },
+      "needs_review": false
+    },
+    {
+      "field": "store_address",
+      "value": "Jl. Sudirman Kav.5",
+      "confidence": 0.5,
+      "signals": {
+        "arithmetic": null,
+        "omission": null,
+        "currency": null,
+        "doc_penalty": 0.0,
+        "combined_raw": null
+      },
+      "needs_review": false
+    },
+    {
+      "field": "store_phone",
+      "value": "00773987185",
+      "confidence": 0.5,
+      "signals": {
+        "arithmetic": null,
+        "omission": null,
+        "currency": null,
+        "doc_penalty": 0.0,
+        "combined_raw": null
+      },
+      "needs_review": false
+    },
+    {
+      "field": "date",
+      "value": "2024-07-05",
+      "confidence": 0.5,
+      "signals": {
+        "arithmetic": null,
+        "omission": null,
+        "currency": null,
+        "doc_penalty": 0.0,
+        "combined_raw": null
+      },
+      "needs_review": false
+    },
+    {
+      "field": "time",
+      "value": "13:51:00",
+      "confidence": 0.5,
+      "signals": {
+        "arithmetic": null,
+        "omission": null,
+        "currency": null,
+        "doc_penalty": 0.0,
+        "combined_raw": null
+      },
+      "needs_review": false
+    },
+    {
+      "field": "currency",
+      "value": "IDR",
+      "confidence": 1.0,
+      "signals": {
+        "arithmetic": null,
+        "omission": null,
+        "currency": 1.0,
+        "doc_penalty": 0.0,
+        "combined_raw": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "field": "payment_method",
+      "value": "card",
+      "confidence": 0.5,
+      "signals": {
+        "arithmetic": null,
+        "omission": null,
+        "currency": null,
+        "doc_penalty": 0.0,
+        "combined_raw": null
+      },
+      "needs_review": false
+    },
+    {
+      "field": "subtotal",
+      "value": "389167",
+      "confidence": 1.0,
+      "signals": {
+        "arithmetic": 1.0,
+        "omission": null,
+        "currency": null,
+        "doc_penalty": 0.0,
+        "combined_raw": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "field": "tax",
+      "value": "38917",
+      "confidence": 1.0,
+      "signals": {
+        "arithmetic": 1.0,
+        "omission": null,
+        "currency": null,
+        "doc_penalty": 0.0,
+        "combined_raw": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "field": "service_charge",
+      "value": "19458",
+      "confidence": 1.0,
+      "signals": {
+        "arithmetic": 1.0,
+        "omission": null,
+        "currency": null,
+        "doc_penalty": 0.0,
+        "combined_raw": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "field": "discount",
+      "value": null,
+      "confidence": 0.925,
+      "signals": {
+        "arithmetic": 1.0,
+        "omission": 0.85,
+        "currency": null,
+        "doc_penalty": 0.0,
+        "combined_raw": 0.925
+      },
+      "needs_review": false
+    },
+    {
+      "field": "total",
+      "value": "447542",
+      "confidence": 1.0,
+      "signals": {
+        "arithmetic": 1.0,
+        "omission": null,
+        "currency": null,
+        "doc_penalty": 0.0,
+        "combined_raw": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "field": "items[0].total_price",
+      "value": "25239",
+      "confidence": 1.0,
+      "signals": {
+        "arithmetic": 1.0,
+        "doc_penalty": 0.0,
+        "combined_raw": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "field": "items[1].total_price",
+      "value": "73560",
+      "confidence": 1.0,
+      "signals": {
+        "arithmetic": 1.0,
+        "doc_penalty": 0.0,
+        "combined_raw": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "field": "items[2].total_price",
+      "value": "89997",
+      "confidence": 1.0,
+      "signals": {
+        "arithmetic": 1.0,
+        "doc_penalty": 0.0,
+        "combined_raw": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "field": "items[3].total_price",
+      "value": "62372",
+      "confidence": 1.0,
+      "signals": {
+        "arithmetic": 1.0,
+        "doc_penalty": 0.0,
+        "combined_raw": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "field": "items[4].total_price",
+      "value": "24426",
+      "confidence": 1.0,
+      "signals": {
+        "arithmetic": 1.0,
+        "doc_penalty": 0.0,
+        "combined_raw": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "field": "items[5].total_price",
+      "value": "53904",
+      "confidence": 1.0,
+      "signals": {
+        "arithmetic": 1.0,
+        "doc_penalty": 0.0,
+        "combined_raw": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "field": "items[6].total_price",
+      "value": "50121",
+      "confidence": 1.0,
+      "signals": {
+        "arithmetic": 1.0,
+        "doc_penalty": 0.0,
+        "combined_raw": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "field": "items[7].total_price",
+      "value": "9548",
+      "confidence": 1.0,
+      "signals": {
+        "arithmetic": 1.0,
+        "doc_penalty": 0.0,
+        "combined_raw": 1.0
+      },
+      "needs_review": false
+    }
+  ]
+}

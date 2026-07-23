@@ -1,0 +1,75 @@
+{
+  "doc_id": "synth_us_d0_1631775357",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "RIVERSIDE DELI",
+    "store_address": "1420 Magnolia Ave",
+    "store_phone": "(846) 319-6722",
+    "date": "2024-10-21",
+    "time": "17:47:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Cold Brew 16oz",
+        "quantity": "3",
+        "unit_price": "4.34",
+        "total_price": "13.02"
+      },
+      {
+        "name": "Sparkling Water 6pk",
+        "quantity": "2",
+        "unit_price": "5.57",
+        "total_price": "11.14"
+      },
+      {
+        "name": "AA Batteries 4pk",
+        "quantity": "1",
+        "unit_price": "8.10",
+        "total_price": "8.10"
+      }
+    ],
+    "subtotal": "32.26",
+    "tax": "2.66",
+    "service_charge": null,
+    "discount": null,
+    "total": "34.92",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "RIVERSIDE DELI",
+      "total": "34.92",
+      "store_address": "1420 Magnolia Ave",
+      "store_phone": "(846) 319-6722",
+      "date": "2024-10-21",
+      "time": "17:47",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Cold Brew 16oz",
+          "quantity": 3,
+          "unit_price": "4.34",
+          "total_price": "13.02"
+        },
+        {
+          "name": "Sparkling Water 6pk",
+          "quantity": 2,
+          "unit_price": "5.57",
+          "total_price": "11.14"
+        },
+        {
+          "name": "AA Batteries 4pk",
+          "quantity": 1,
+          "unit_price": "8.10",
+          "total_price": "8.10"
+        }
+      ],
+      "subtotal": "32.26",
+      "tax": "2.66",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"RIVERSIDE DELI\",\n  \"total\": \"34.92\",\n  \"store_address\": \"1420 Magnolia Ave\",\n  \"store_phone\": \"(846) 319-6722\",\n  \"date\": \"2024-10-21\",\n  \"time\": \"17:47\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Cold Brew 16oz\",\n      \"quantity\": 3,\n      \"unit_price\": \"4.34\",\n      \"total_price\": \"13.02\"\n    },\n    {\n      \"name\": \"Sparkling Water 6pk\",\n      \"quantity\": 2,\n      \"unit_price\": \"5.57\",\n      \"total_price\": \"11.14\"\n    },\n    {\n      \"name\": \"AA Batteries 4pk\",\n      \"quantity\": 1,\n      \"unit_price\": \"8.10\",\n      \"total_price\": \"8.10\"\n    }\n  ],\n  \"subtotal\": \"32.26\",\n  \"tax\": \"2.66\",\n  \"payment_method\": \"card\"\n}"
+}

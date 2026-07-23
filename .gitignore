@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+receipt_extraction_venv/
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Environment
+.env
+.env.local
+
+# The full-resolution local dataset — the deployed slice lives in data_deploy/.
+# We regenerate this locally via scripts/generate_dataset.py and scripts/ingest_cord.py.
+data/synthetic/images/
+data/synthetic/ground_truth/
+data/synthetic/manifest.jsonl
+data/real/images/
+data/real/ground_truth/
+
+# Reviewer edits — regenerated on the fly, not part of the repo
+results/corrections.jsonl
+
+# Anything an editor / OS drops
+*.log
+.vscode/
+.idea/

@@ -1,0 +1,111 @@
+{
+  "doc_id": "synth_us_d1_459716009",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "PORT CITY HARDWARE",
+    "store_address": "88 Harbor St",
+    "store_phone": "(803) 833-2743",
+    "date": "2025-06-20",
+    "time": "13:15:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Dish Soap",
+        "quantity": "2",
+        "unit_price": "2.70",
+        "total_price": "5.40"
+      },
+      {
+        "name": "Sourdough Loaf",
+        "quantity": "1",
+        "unit_price": "5.55",
+        "total_price": "5.55"
+      },
+      {
+        "name": "Ground Coffee 12oz",
+        "quantity": "2",
+        "unit_price": "11.05",
+        "total_price": "22.10"
+      },
+      {
+        "name": "Dish Soap",
+        "quantity": "1",
+        "unit_price": "3.94",
+        "total_price": "3.94"
+      },
+      {
+        "name": "Dish Soap",
+        "quantity": "3",
+        "unit_price": "3.63",
+        "total_price": "10.89"
+      },
+      {
+        "name": "Ground Coffee 12oz",
+        "quantity": "1",
+        "unit_price": "10.38",
+        "total_price": "10.38"
+      }
+    ],
+    "subtotal": "58.26",
+    "tax": "4.81",
+    "service_charge": null,
+    "discount": null,
+    "total": "63.07",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "PORT CITY HARDWARE",
+      "total": "63.07",
+      "store_address": "88 Harbor St",
+      "store_phone": "(803) 833-2743",
+      "date": "2025-06-20",
+      "time": "13:15",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Dish Soap",
+          "quantity": "2",
+          "unit_price": "2.70",
+          "total_price": "5.40"
+        },
+        {
+          "name": "Sourdough Loaf",
+          "quantity": "1",
+          "unit_price": "5.55",
+          "total_price": "5.55"
+        },
+        {
+          "name": "Ground Coffee 12oz",
+          "quantity": "2",
+          "unit_price": "11.05",
+          "total_price": "22.10"
+        },
+        {
+          "name": "Dish Soap",
+          "quantity": "1",
+          "unit_price": "3.94",
+          "total_price": "3.94"
+        },
+        {
+          "name": "Dish Soap",
+          "quantity": "3",
+          "unit_price": "3.63",
+          "total_price": "10.89"
+        },
+        {
+          "name": "Ground Coffee 12oz",
+          "quantity": "1",
+          "unit_price": "10.38",
+          "total_price": "10.38"
+        }
+      ],
+      "subtotal": "58.26",
+      "tax": "4.81",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"PORT CITY HARDWARE\",\n  \"total\": \"63.07\",\n  \"store_address\": \"88 Harbor St\",\n  \"store_phone\": \"(803) 833-2743\",\n  \"date\": \"2025-06-20\",\n  \"time\": \"13:15\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Dish Soap\",\n      \"quantity\": \"2\",\n      \"unit_price\": \"2.70\",\n      \"total_price\": \"5.40\"\n    },\n    {\n      \"name\": \"Sourdough Loaf\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"5.55\",\n      \"total_price\": \"5.55\"\n    },\n    {\n      \"name\": \"Ground Coffee 12oz\",\n      \"quantity\": \"2\",\n      \"unit_price\": \"11.05\",\n      \"total_price\": \"22.10\"\n    },\n    {\n      \"name\": \"Dish Soap\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"3.94\",\n      \"total_price\": \"3.94\"\n    },\n    {\n      \"name\": \"Dish Soap\",\n      \"quantity\": \"3\",\n      \"unit_price\": \"3.63\",\n      \"total_price\": \"10.89\"\n    },\n    {\n      \"name\": \"Ground Coffee 12oz\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"10.38\",\n      \"total_price\": \"10.38\"\n    }\n  ],\n  \"subtotal\": \"58.26\",\n  \"tax\": \"4.81\",\n  \"payment_method\": \"card\"\n}"
+}

@@ -1,0 +1,112 @@
+{
+  "doc_id": "synth_id_d1_1628416575",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Toko Sembako Makmur",
+    "store_address": "Jl. Gajah Mada No.20",
+    "store_phone": "00804649507",
+    "date": "2025-07-29",
+    "time": "19:27:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Nasi Campur",
+        "quantity": "2",
+        "unit_price": "74033",
+        "total_price": "148066"
+      },
+      {
+        "name": "Sate Ayam 10",
+        "quantity": "2",
+        "unit_price": "36401",
+        "total_price": "72802"
+      },
+      {
+        "name": "Nasi Putih",
+        "quantity": "1",
+        "unit_price": "7127",
+        "total_price": "7127"
+      },
+      {
+        "name": "Jus Alpukat",
+        "quantity": "1",
+        "unit_price": "20987",
+        "total_price": "20987"
+      },
+      {
+        "name": "Kerupuk",
+        "quantity": "1",
+        "unit_price": "3479",
+        "total_price": "3479"
+      },
+      {
+        "name": "Jus Alpukat",
+        "quantity": "2",
+        "unit_price": "23114",
+        "total_price": "46228"
+      }
+    ],
+    "subtotal": "298689",
+    "tax": "29869",
+    "service_charge": "14934",
+    "discount": null,
+    "total": "343492",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Toko Sembako Makmur",
+      "total": "343492",
+      "store_address": "Jl. Gajah Mada No.20",
+      "store_phone": "00804649507",
+      "date": "2025-07-29",
+      "time": "19:27",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Nasi Campur",
+          "quantity": "2",
+          "unit_price": "74033",
+          "total_price": "148066"
+        },
+        {
+          "name": "Sate Ayam 10",
+          "quantity": "2",
+          "unit_price": "36401",
+          "total_price": "72802"
+        },
+        {
+          "name": "Nasi Putih",
+          "quantity": "1",
+          "unit_price": "7127",
+          "total_price": "7127"
+        },
+        {
+          "name": "Jus Alpukat",
+          "quantity": "1",
+          "unit_price": "20987",
+          "total_price": "20987"
+        },
+        {
+          "name": "Kerupuk",
+          "quantity": "1",
+          "unit_price": "3479",
+          "total_price": "3479"
+        },
+        {
+          "name": "Jus Alpukat",
+          "quantity": "2",
+          "unit_price": "23114",
+          "total_price": "46228"
+        }
+      ],
+      "subtotal": "298689",
+      "tax": "29869",
+      "service_charge": "14934",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Toko Sembako Makmur\",\n  \"total\": \"343492\",\n  \"store_address\": \"Jl. Gajah Mada No.20\",\n  \"store_phone\": \"00804649507\",\n  \"date\": \"2025-07-29\",\n  \"time\": \"19:27\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Nasi Campur\",\n      \"quantity\": \"2\",\n      \"unit_price\": \"74033\",\n      \"total_price\": \"148066\"\n    },\n    {\n      \"name\": \"Sate Ayam 10\",\n      \"quantity\": \"2\",\n      \"unit_price\": \"36401\",\n      \"total_price\": \"72802\"\n    },\n    {\n      \"name\": \"Nasi Putih\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"7127\",\n      \"total_price\": \"7127\"\n    },\n    {\n      \"name\": \"Jus Alpukat\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"20987\",\n      \"total_price\": \"20987\"\n    },\n    {\n      \"name\": \"Kerupuk\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"3479\",\n      \"total_price\": \"3479\"\n    },\n    {\n      \"name\": \"Jus Alpukat\",\n      \"quantity\": \"2\",\n      \"unit_price\": \"23114\",\n      \"total_price\": \"46228\"\n    }\n  ],\n  \"subtotal\": \"298689\",\n  \"tax\": \"29869\",\n  \"service_charge\": \"14934\",\n  \"payment_method\": \"card\"\n}"
+}

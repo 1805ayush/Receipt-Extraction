@@ -1,0 +1,45 @@
+{
+  "doc_id": "cord_test_0032",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "\u0e14\u0e35",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "USD",
+    "items": [
+      {
+        "name": "THAI ICED GREEN TEA",
+        "quantity": "1",
+        "unit_price": "24.000",
+        "total_price": "24.000"
+      }
+    ],
+    "subtotal": "24.000",
+    "tax": null,
+    "service_charge": null,
+    "discount": null,
+    "total": "24.000",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "\u0e14\u0e35",
+      "total": "24.000",
+      "items": [
+        {
+          "name": "THAI ICED GREEN TEA",
+          "quantity": "1",
+          "unit_price": "24.000",
+          "total_price": "24.000"
+        }
+      ],
+      "subtotal": "24.000",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"\u0e14\u0e35\",\n  \"total\": \"24.000\",\n  \"items\": [\n    {\n      \"name\": \"THAI ICED GREEN TEA\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"24.000\",\n      \"total_price\": \"24.000\"\n    }\n  ],\n  \"subtotal\": \"24.000\",\n  \"payment_method\": \"cash\"\n}"
+}

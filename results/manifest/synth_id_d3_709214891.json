@@ -1,0 +1,109 @@
+{
+  "doc_id": "synth_id_d3_709214891",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Toko Sembako Makmur",
+    "store_address": "Jl. Legian No.112",
+    "store_phone": "08527439289",
+    "date": "2023-03-25",
+    "time": "14:43:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Ayam Bakar",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "70895"
+      },
+      {
+        "name": "Kopi Susu",
+        "quantity": "2",
+        "unit_price": null,
+        "total_price": "36162"
+      },
+      {
+        "name": "Mie Goreng",
+        "quantity": "2",
+        "unit_price": null,
+        "total_price": "45850"
+      },
+      {
+        "name": "Es Teh Manis",
+        "quantity": "3",
+        "unit_price": null,
+        "total_price": "48483"
+      }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "service_charge": null,
+    "discount": null,
+    "total": "207667",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Toko Sembako Makmur",
+      "store_address": "Jl. Legian No.112",
+      "store_phone": "08527439289",
+      "date": "2023-03-25",
+      "time": "14:43",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Ayam Bakar",
+          "quantity": 1
+        },
+        {
+          "name": "Kopi Susu",
+          "quantity": 2
+        },
+        {
+          "name": "Mie Goreng",
+          "quantity": 2
+        },
+        {
+          "name": "Es Teh Manis",
+          "quantity": 3
+        }
+      ],
+      "total": "207667",
+      "payment_method": "cash"
+    },
+    {
+      "store_name": "Toko Sembako Makmur",
+      "store_address": "Jl. Legian No.112",
+      "store_phone": "08527439289",
+      "date": "2023-03-25",
+      "time": "14:43",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Ayam Bakar",
+          "quantity": 1,
+          "total_price": 70895
+        },
+        {
+          "name": "Kopi Susu",
+          "quantity": 2,
+          "total_price": 36162
+        },
+        {
+          "name": "Mie Goreng",
+          "quantity": 2,
+          "total_price": 45850
+        },
+        {
+          "name": "Es Teh Manis",
+          "quantity": 3,
+          "total_price": 48483
+        }
+      ],
+      "total": "207667",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 1,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Toko Sembako Makmur\",\n  \"store_address\": \"Jl. Legian No.112\",\n  \"store_phone\": \"08527439289\",\n  \"date\": \"2023-03-25\",\n  \"time\": \"14:43\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Ayam Bakar\",\n      \"quantity\": 1,\n      \"total_price\": 70895\n    },\n    {\n      \"name\": \"Kopi Susu\",\n      \"quantity\": 2,\n      \"total_price\": 36162\n    },\n    {\n      \"name\": \"Mie Goreng\",\n      \"quantity\": 2,\n      \"total_price\": 45850\n    },\n    {\n      \"name\": \"Es Teh Manis\",\n      \"quantity\": 3,\n      \"total_price\": 48483\n    }\n  ],\n  \"total\": \"207667\",\n  \"payment_method\": \"cash\"\n}"
+}

@@ -1,0 +1,58 @@
+{
+  "doc_id": "cord_test_0060",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Bola Ubi",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Topping Milo Sparkle (untuk 1 Porsi)",
+        "quantity": "1",
+        "unit_price": "1250",
+        "total_price": "1250"
+      },
+      {
+        "name": "Bola Ubi Mini Original (14 Pcs)",
+        "quantity": "2",
+        "unit_price": "12500",
+        "total_price": "25000"
+      }
+    ],
+    "subtotal": "26250",
+    "tax": null,
+    "service_charge": null,
+    "discount": null,
+    "total": "26250",
+    "payment_method": "mobile"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Bola Ubi",
+      "total": "26250",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Topping Milo Sparkle (untuk 1 Porsi)",
+          "quantity": 1,
+          "unit_price": "1250",
+          "total_price": "1250"
+        },
+        {
+          "name": "Bola Ubi Mini Original (14 Pcs)",
+          "quantity": 2,
+          "unit_price": "12500",
+          "total_price": "25000"
+        }
+      ],
+      "subtotal": "26250",
+      "payment_method": "mobile"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Bola Ubi\",\n  \"total\": \"26250\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Topping Milo Sparkle (untuk 1 Porsi)\",\n      \"quantity\": 1,\n      \"unit_price\": \"1250\",\n      \"total_price\": \"1250\"\n    },\n    {\n      \"name\": \"Bola Ubi Mini Original (14 Pcs)\",\n      \"quantity\": 2,\n      \"unit_price\": \"12500\",\n      \"total_price\": \"25000\"\n    }\n  ],\n  \"subtotal\": \"26250\",\n  \"payment_method\": \"mobile\"\n}"
+}

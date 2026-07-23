@@ -1,0 +1,111 @@
+{
+  "doc_id": "synth_us_d1_1128466620",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "The Daily Grind",
+    "store_address": "1420 Magnolia Ave",
+    "store_phone": "(354) 617-6386",
+    "date": "2024-12-22",
+    "time": "20:54:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Cold Brew 16oz",
+        "quantity": "1",
+        "unit_price": "5.15",
+        "total_price": "5.15"
+      },
+      {
+        "name": "Bananas /lb",
+        "quantity": "2",
+        "unit_price": "0.72",
+        "total_price": "1.44"
+      },
+      {
+        "name": "Sourdough Loaf",
+        "quantity": "1",
+        "unit_price": "6.19",
+        "total_price": "6.19"
+      },
+      {
+        "name": "Cheddar 8oz",
+        "quantity": "1",
+        "unit_price": "5.39",
+        "total_price": "5.39"
+      },
+      {
+        "name": "Whole Milk 1gal",
+        "quantity": "2",
+        "unit_price": "4.45",
+        "total_price": "8.90"
+      },
+      {
+        "name": "Whole Milk 1gal",
+        "quantity": "1",
+        "unit_price": "3.88",
+        "total_price": "3.88"
+      }
+    ],
+    "subtotal": "30.95",
+    "tax": "2.55",
+    "service_charge": null,
+    "discount": null,
+    "total": "33.50",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "The Daily Grind",
+      "total": "33.50",
+      "store_address": "1420 Magnolia Ave",
+      "store_phone": "(354) 617-6386",
+      "date": "2024-12-22",
+      "time": "20:54",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Cold Brew 16oz",
+          "quantity": 1,
+          "unit_price": "5.15",
+          "total_price": "5.15"
+        },
+        {
+          "name": "Bananas /lb",
+          "quantity": 2,
+          "unit_price": "0.72",
+          "total_price": "1.44"
+        },
+        {
+          "name": "Sourdough Loaf",
+          "quantity": 1,
+          "unit_price": "6.19",
+          "total_price": "6.19"
+        },
+        {
+          "name": "Cheddar 8oz",
+          "quantity": 1,
+          "unit_price": "5.39",
+          "total_price": "5.39"
+        },
+        {
+          "name": "Whole Milk 1gal",
+          "quantity": 2,
+          "unit_price": "4.45",
+          "total_price": "8.90"
+        },
+        {
+          "name": "Whole Milk 1gal",
+          "quantity": 1,
+          "unit_price": "3.88",
+          "total_price": "3.88"
+        }
+      ],
+      "subtotal": "30.95",
+      "tax": "2.55",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"The Daily Grind\",\n  \"total\": \"33.50\",\n  \"store_address\": \"1420 Magnolia Ave\",\n  \"store_phone\": \"(354) 617-6386\",\n  \"date\": \"2024-12-22\",\n  \"time\": \"20:54\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Cold Brew 16oz\",\n      \"quantity\": 1,\n      \"unit_price\": \"5.15\",\n      \"total_price\": \"5.15\"\n    },\n    {\n      \"name\": \"Bananas /lb\",\n      \"quantity\": 2,\n      \"unit_price\": \"0.72\",\n      \"total_price\": \"1.44\"\n    },\n    {\n      \"name\": \"Sourdough Loaf\",\n      \"quantity\": 1,\n      \"unit_price\": \"6.19\",\n      \"total_price\": \"6.19\"\n    },\n    {\n      \"name\": \"Cheddar 8oz\",\n      \"quantity\": 1,\n      \"unit_price\": \"5.39\",\n      \"total_price\": \"5.39\"\n    },\n    {\n      \"name\": \"Whole Milk 1gal\",\n      \"quantity\": 2,\n      \"unit_price\": \"4.45\",\n      \"total_price\": \"8.90\"\n    },\n    {\n      \"name\": \"Whole Milk 1gal\",\n      \"quantity\": 1,\n      \"unit_price\": \"3.88\",\n      \"total_price\": \"3.88\"\n    }\n  ],\n  \"subtotal\": \"30.95\",\n  \"tax\": \"2.55\",\n  \"payment_method\": \"card\"\n}"
+}

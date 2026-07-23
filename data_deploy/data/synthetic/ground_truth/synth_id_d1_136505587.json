@@ -1,0 +1,58 @@
+{
+  "store_name": "WARUNG BALI SARI",
+  "store_address": "Jl. Legian No.112",
+  "store_phone": "09560155726",
+  "date": "2024-06-30",
+  "time": "09:25",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Es Teh Manis",
+      "quantity": "1",
+      "unit_price": "10672",
+      "total_price": "10672"
+    },
+    {
+      "name": "Ayam Bakar",
+      "quantity": "1",
+      "unit_price": "30690",
+      "total_price": "30690"
+    },
+    {
+      "name": "Kerupuk",
+      "quantity": "1",
+      "unit_price": "7614",
+      "total_price": "7614"
+    },
+    {
+      "name": "Kerupuk",
+      "quantity": "2",
+      "unit_price": "4847",
+      "total_price": "9694"
+    },
+    {
+      "name": "Mie Goreng",
+      "quantity": "1",
+      "unit_price": "30972",
+      "total_price": "30972"
+    },
+    {
+      "name": "Jus Alpukat",
+      "quantity": "1",
+      "unit_price": "25027",
+      "total_price": "25027"
+    },
+    {
+      "name": "Sate Ayam 10",
+      "quantity": "1",
+      "unit_price": "35868",
+      "total_price": "35868"
+    }
+  ],
+  "subtotal": "150537",
+  "tax": "15054",
+  "service_charge": "7527",
+  "discount": null,
+  "total": "173118",
+  "payment_method": "cash"
+}

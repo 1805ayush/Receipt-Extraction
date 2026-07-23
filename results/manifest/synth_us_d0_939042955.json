@@ -1,0 +1,99 @@
+{
+  "doc_id": "synth_us_d0_939042955",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Greenleaf Pharmacy",
+    "store_address": "88 Harbor St",
+    "store_phone": "(453) 940-3867",
+    "date": "2025-04-22",
+    "time": "14:09:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Bananas /lb",
+        "quantity": "2",
+        "unit_price": "0.70",
+        "total_price": "1.40"
+      },
+      {
+        "name": "Whole Milk 1gal",
+        "quantity": "2",
+        "unit_price": "4.00",
+        "total_price": "8.00"
+      },
+      {
+        "name": "Whole Milk 1gal",
+        "quantity": "3",
+        "unit_price": "3.51",
+        "total_price": "10.53"
+      },
+      {
+        "name": "Dish Soap",
+        "quantity": "1",
+        "unit_price": "4.03",
+        "total_price": "4.03"
+      },
+      {
+        "name": "Cold Brew 16oz",
+        "quantity": "2",
+        "unit_price": "3.78",
+        "total_price": "7.56"
+      }
+    ],
+    "subtotal": "31.52",
+    "tax": "2.60",
+    "service_charge": null,
+    "discount": null,
+    "total": "34.12",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Greenleaf Pharmacy",
+      "total": "34.12",
+      "store_address": "88 Harbor St",
+      "store_phone": "(453) 940-3867",
+      "date": "2025-04-22",
+      "time": "14:09",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Bananas /lb",
+          "quantity": 2,
+          "unit_price": "0.70",
+          "total_price": "1.40"
+        },
+        {
+          "name": "Whole Milk 1gal",
+          "quantity": 2,
+          "unit_price": "4.00",
+          "total_price": "8.00"
+        },
+        {
+          "name": "Whole Milk 1gal",
+          "quantity": 3,
+          "unit_price": "3.51",
+          "total_price": "10.53"
+        },
+        {
+          "name": "Dish Soap",
+          "quantity": 1,
+          "unit_price": "4.03",
+          "total_price": "4.03"
+        },
+        {
+          "name": "Cold Brew 16oz",
+          "quantity": 2,
+          "unit_price": "3.78",
+          "total_price": "7.56"
+        }
+      ],
+      "subtotal": "31.52",
+      "tax": "2.60",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Greenleaf Pharmacy\",\n  \"total\": \"34.12\",\n  \"store_address\": \"88 Harbor St\",\n  \"store_phone\": \"(453) 940-3867\",\n  \"date\": \"2025-04-22\",\n  \"time\": \"14:09\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Bananas /lb\",\n      \"quantity\": 2,\n      \"unit_price\": \"0.70\",\n      \"total_price\": \"1.40\"\n    },\n    {\n      \"name\": \"Whole Milk 1gal\",\n      \"quantity\": 2,\n      \"unit_price\": \"4.00\",\n      \"total_price\": \"8.00\"\n    },\n    {\n      \"name\": \"Whole Milk 1gal\",\n      \"quantity\": 3,\n      \"unit_price\": \"3.51\",\n      \"total_price\": \"10.53\"\n    },\n    {\n      \"name\": \"Dish Soap\",\n      \"quantity\": 1,\n      \"unit_price\": \"4.03\",\n      \"total_price\": \"4.03\"\n    },\n    {\n      \"name\": \"Cold Brew 16oz\",\n      \"quantity\": 2,\n      \"unit_price\": \"3.78\",\n      \"total_price\": \"7.56\"\n    }\n  ],\n  \"subtotal\": \"31.52\",\n  \"tax\": \"2.60\",\n  \"payment_method\": \"card\"\n}"
+}

@@ -1,0 +1,46 @@
+{
+  "store_name": "QuickStop #4417",
+  "store_address": "3305 Twin Oaks Rd",
+  "store_phone": "(388) 314-1995",
+  "date": "2024-07-09",
+  "time": "21:18",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Whole Milk 1gal",
+      "quantity": "2",
+      "unit_price": "4.67",
+      "total_price": "9.34"
+    },
+    {
+      "name": "Sourdough Loaf",
+      "quantity": "3",
+      "unit_price": "6.39",
+      "total_price": "19.17"
+    },
+    {
+      "name": "Paper Towels",
+      "quantity": "3",
+      "unit_price": "7.93",
+      "total_price": "23.79"
+    },
+    {
+      "name": "Sparkling Water 6pk",
+      "quantity": "1",
+      "unit_price": "5.65",
+      "total_price": "5.65"
+    },
+    {
+      "name": "Turkey Sandwich",
+      "quantity": "1",
+      "unit_price": "6.97",
+      "total_price": "6.97"
+    }
+  ],
+  "subtotal": "64.92",
+  "tax": "5.36",
+  "service_charge": null,
+  "discount": null,
+  "total": "70.28",
+  "payment_method": "mobile"
+}

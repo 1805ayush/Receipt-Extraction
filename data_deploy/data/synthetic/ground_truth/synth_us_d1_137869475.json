@@ -1,0 +1,52 @@
+{
+  "store_name": "RIVERSIDE DELI",
+  "store_address": "1420 Magnolia Ave",
+  "store_phone": "(490) 520-4268",
+  "date": "2025-07-29",
+  "time": "20:44",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Whole Milk 1gal",
+      "quantity": "2",
+      "unit_price": "4.15",
+      "total_price": "8.30"
+    },
+    {
+      "name": "Dish Soap",
+      "quantity": "1",
+      "unit_price": "3.70",
+      "total_price": "3.70"
+    },
+    {
+      "name": "Trail Mix",
+      "quantity": "3",
+      "unit_price": "4.87",
+      "total_price": "14.61"
+    },
+    {
+      "name": "Sparkling Water 6pk",
+      "quantity": "1",
+      "unit_price": "6.11",
+      "total_price": "6.11"
+    },
+    {
+      "name": "Trail Mix",
+      "quantity": "1",
+      "unit_price": "4.97",
+      "total_price": "4.97"
+    },
+    {
+      "name": "Dish Soap",
+      "quantity": "3",
+      "unit_price": "2.62",
+      "total_price": "7.86"
+    }
+  ],
+  "subtotal": "45.55",
+  "tax": "3.76",
+  "service_charge": null,
+  "discount": null,
+  "total": "49.31",
+  "payment_method": "mobile"
+}

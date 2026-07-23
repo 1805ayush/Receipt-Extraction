@@ -1,0 +1,28 @@
+{
+  "store_name": "RIVERSIDE DELI",
+  "store_address": "3305 Twin Oaks Rd",
+  "store_phone": "(265) 934-4292",
+  "date": "2024-11-07",
+  "time": "10:42",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Cheddar 8oz",
+      "quantity": "2",
+      "unit_price": "4.33",
+      "total_price": "8.66"
+    },
+    {
+      "name": "Cheddar 8oz",
+      "quantity": "2",
+      "unit_price": "5.17",
+      "total_price": "10.34"
+    }
+  ],
+  "subtotal": "19.00",
+  "tax": "1.57",
+  "service_charge": null,
+  "discount": null,
+  "total": "20.57",
+  "payment_method": "card"
+}

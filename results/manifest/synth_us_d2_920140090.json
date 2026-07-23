@@ -1,0 +1,100 @@
+{
+  "doc_id": "synth_us_d2_920140090",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "SUNRISE CAFE",
+    "store_address": "12 Market Square",
+    "store_phone": "(904) 488-5900",
+    "date": "2024-10-09",
+    "time": "20:25:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Cheddar 8oz",
+        "quantity": "2",
+        "unit_price": "3.46",
+        "total_price": "6.92"
+      },
+      {
+        "name": "Sparkling Water 6pk",
+        "quantity": "1",
+        "unit_price": "6.97",
+        "total_price": "6.97"
+      },
+      {
+        "name": "Bananas /lb",
+        "quantity": "1",
+        "unit_price": "0.55",
+        "total_price": "0.55"
+      },
+      {
+        "name": "Trail Mix",
+        "quantity": "3",
+        "unit_price": "7.16",
+        "total_price": "21.48"
+      },
+      {
+        "name": "Trail Mix",
+        "quantity": "1",
+        "unit_price": "7.32",
+        "total_price": "7.32"
+      }
+    ],
+    "subtotal": "43.24",
+    "tax": "3.57",
+    "service_charge": null,
+    "discount": "4.32",
+    "total": "42.49",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "SUNRISE CAFE",
+      "store_address": "12 Market Square",
+      "store_phone": "(904) 488-5900",
+      "date": "2024-10-09",
+      "time": "20:25",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Cheddar 8oz",
+          "quantity": 2,
+          "unit_price": "3.46",
+          "total_price": "6.92"
+        },
+        {
+          "name": "Sparkling Water 6pk",
+          "quantity": 1,
+          "unit_price": "6.97",
+          "total_price": "6.97"
+        },
+        {
+          "name": "Bananas /lb",
+          "quantity": 1,
+          "unit_price": "0.55",
+          "total_price": "0.55"
+        },
+        {
+          "name": "Trail Mix",
+          "quantity": 3,
+          "unit_price": "7.16",
+          "total_price": "21.48"
+        },
+        {
+          "name": "Trail Mix",
+          "quantity": 1,
+          "unit_price": "7.32",
+          "total_price": "7.32"
+        }
+      ],
+      "subtotal": "43.24",
+      "tax": "3.57",
+      "discount": "4.32",
+      "total": "42.49",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"SUNRISE CAFE\",\n  \"store_address\": \"12 Market Square\",\n  \"store_phone\": \"(904) 488-5900\",\n  \"date\": \"2024-10-09\",\n  \"time\": \"20:25\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Cheddar 8oz\",\n      \"quantity\": 2,\n      \"unit_price\": \"3.46\",\n      \"total_price\": \"6.92\"\n    },\n    {\n      \"name\": \"Sparkling Water 6pk\",\n      \"quantity\": 1,\n      \"unit_price\": \"6.97\",\n      \"total_price\": \"6.97\"\n    },\n    {\n      \"name\": \"Bananas /lb\",\n      \"quantity\": 1,\n      \"unit_price\": \"0.55\",\n      \"total_price\": \"0.55\"\n    },\n    {\n      \"name\": \"Trail Mix\",\n      \"quantity\": 3,\n      \"unit_price\": \"7.16\",\n      \"total_price\": \"21.48\"\n    },\n    {\n      \"name\": \"Trail Mix\",\n      \"quantity\": 1,\n      \"unit_price\": \"7.32\",\n      \"total_price\": \"7.32\"\n    }\n  ],\n  \"subtotal\": \"43.24\",\n  \"tax\": \"3.57\",\n  \"discount\": \"4.32\",\n  \"total\": \"42.49\",\n  \"payment_method\": \"card\"\n}"
+}

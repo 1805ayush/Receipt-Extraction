@@ -1,0 +1,52 @@
+{
+  "store_name": "CORD receipt",
+  "store_address": null,
+  "store_phone": null,
+  "date": null,
+  "time": null,
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "RedVelvet Cheese Slc",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "38000"
+    },
+    {
+      "name": "Chicken Baked Rice",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "55000"
+    },
+    {
+      "name": "Fish n Chips",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "65000"
+    },
+    {
+      "name": "Mushroom Soup",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "35000"
+    },
+    {
+      "name": "Chamomile",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "25000"
+    },
+    {
+      "name": "Iced Tea",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "20000"
+    }
+  ],
+  "subtotal": "238000",
+  "tax": "25585",
+  "service_charge": null,
+  "discount": null,
+  "total": "281435",
+  "payment_method": "unknown"
+}

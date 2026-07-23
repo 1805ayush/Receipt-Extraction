@@ -1,0 +1,28 @@
+{
+  "store_name": "CORD receipt",
+  "store_address": null,
+  "store_phone": null,
+  "date": null,
+  "time": null,
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Cheezemania",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "9500"
+    },
+    {
+      "name": "Mamamia",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "12500"
+    }
+  ],
+  "subtotal": "22000",
+  "tax": null,
+  "service_charge": null,
+  "discount": null,
+  "total": "22000",
+  "payment_method": "unknown"
+}

@@ -1,0 +1,52 @@
+{
+  "doc_id": "synth_id_d2_817804383",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Sate Khas Senayan",
+    "store_address": "Jl. Malioboro No.7",
+    "store_phone": "01237981300",
+    "date": "2025-06-05",
+    "time": "16:25:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Nasi Putih",
+        "quantity": "1",
+        "unit_price": "7514",
+        "total_price": "7514"
+      }
+    ],
+    "subtotal": "7514",
+    "tax": "751",
+    "service_charge": "376",
+    "discount": null,
+    "total": "8641",
+    "payment_method": "mobile"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Sate Khas Senayan",
+      "store_address": "Jl. Malioboro No.7",
+      "store_phone": "01237981300",
+      "date": "2025-06-05",
+      "time": "16:25",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Nasi Putih",
+          "quantity": 1,
+          "unit_price": "7514",
+          "total_price": "7514"
+        }
+      ],
+      "subtotal": "7514",
+      "tax": "751",
+      "service_charge": "376",
+      "total": "8641",
+      "payment_method": "mobile"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Sate Khas Senayan\",\n  \"store_address\": \"Jl. Malioboro No.7\",\n  \"store_phone\": \"01237981300\",\n  \"date\": \"2025-06-05\",\n  \"time\": \"16:25\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Nasi Putih\",\n      \"quantity\": 1,\n      \"unit_price\": \"7514\",\n      \"total_price\": \"7514\"\n    }\n  ],\n  \"subtotal\": \"7514\",\n  \"tax\": \"751\",\n  \"service_charge\": \"376\",\n  \"total\": \"8641\",\n  \"payment_method\": \"mobile\"\n}"
+}

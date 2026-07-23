@@ -1,0 +1,64 @@
+{
+  "store_name": "BAKMI GADJAH MADA",
+  "store_address": "Jl. Sudirman Kav.5",
+  "store_phone": "00773987185",
+  "date": "2024-07-05",
+  "time": "13:51",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Gado-Gado",
+      "quantity": "1",
+      "unit_price": "25239",
+      "total_price": "25239"
+    },
+    {
+      "name": "Nasi Campur",
+      "quantity": "1",
+      "unit_price": "73560",
+      "total_price": "73560"
+    },
+    {
+      "name": "Mie Goreng",
+      "quantity": "3",
+      "unit_price": "29999",
+      "total_price": "89997"
+    },
+    {
+      "name": "Ayam Bakar",
+      "quantity": "2",
+      "unit_price": "31186",
+      "total_price": "62372"
+    },
+    {
+      "name": "Kopi Susu",
+      "quantity": "1",
+      "unit_price": "24426",
+      "total_price": "24426"
+    },
+    {
+      "name": "Jus Alpukat",
+      "quantity": "2",
+      "unit_price": "26952",
+      "total_price": "53904"
+    },
+    {
+      "name": "Ayam Bakar",
+      "quantity": "1",
+      "unit_price": "50121",
+      "total_price": "50121"
+    },
+    {
+      "name": "Kerupuk",
+      "quantity": "2",
+      "unit_price": "4774",
+      "total_price": "9548"
+    }
+  ],
+  "subtotal": "389167",
+  "tax": "38917",
+  "service_charge": "19458",
+  "discount": null,
+  "total": "447542",
+  "payment_method": "card"
+}

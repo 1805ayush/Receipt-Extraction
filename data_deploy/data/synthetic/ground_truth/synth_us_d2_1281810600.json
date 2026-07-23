@@ -1,0 +1,22 @@
+{
+  "store_name": "MAPLE & MAIN BOOKS",
+  "store_address": "12 Market Square",
+  "store_phone": "(551) 334-8137",
+  "date": "2024-07-02",
+  "time": "15:29",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Cold Brew 16oz",
+      "quantity": "1",
+      "unit_price": "3.90",
+      "total_price": "3.90"
+    }
+  ],
+  "subtotal": "3.90",
+  "tax": "0.32",
+  "service_charge": null,
+  "discount": null,
+  "total": "4.22",
+  "payment_method": "mobile"
+}

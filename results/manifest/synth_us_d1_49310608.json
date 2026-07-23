@@ -1,0 +1,111 @@
+{
+  "doc_id": "synth_us_d1_49310608",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "BLUE OAK GROCERY",
+    "store_address": "3305 Twin Oaks Rd",
+    "store_phone": "(865) 577-2624",
+    "date": "2024-01-19",
+    "time": "11:58:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Turkey Sandwich",
+        "quantity": "1",
+        "unit_price": "6.93",
+        "total_price": "6.93"
+      },
+      {
+        "name": "Paper Towels",
+        "quantity": "1",
+        "unit_price": "6.34",
+        "total_price": "6.34"
+      },
+      {
+        "name": "Sparkling Water 6pk",
+        "quantity": "1",
+        "unit_price": "6.30",
+        "total_price": "6.30"
+      },
+      {
+        "name": "Sourdough Loaf",
+        "quantity": "2",
+        "unit_price": "6.12",
+        "total_price": "12.24"
+      },
+      {
+        "name": "Sourdough Loaf",
+        "quantity": "3",
+        "unit_price": "5.96",
+        "total_price": "17.88"
+      },
+      {
+        "name": "Cheddar 8oz",
+        "quantity": "1",
+        "unit_price": "4.79",
+        "total_price": "4.79"
+      }
+    ],
+    "subtotal": "54.48",
+    "tax": "4.49",
+    "service_charge": null,
+    "discount": null,
+    "total": "58.97",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "BLUE OAK GROCERY",
+      "total": "58.97",
+      "store_address": "3305 Twin Oaks Rd",
+      "store_phone": "(865) 577-2624",
+      "date": "2024-01-19",
+      "time": "11:58",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Turkey Sandwich",
+          "quantity": 1,
+          "unit_price": "6.93",
+          "total_price": "6.93"
+        },
+        {
+          "name": "Paper Towels",
+          "quantity": 1,
+          "unit_price": "6.34",
+          "total_price": "6.34"
+        },
+        {
+          "name": "Sparkling Water 6pk",
+          "quantity": 1,
+          "unit_price": "6.30",
+          "total_price": "6.30"
+        },
+        {
+          "name": "Sourdough Loaf",
+          "quantity": 2,
+          "unit_price": "6.12",
+          "total_price": "12.24"
+        },
+        {
+          "name": "Sourdough Loaf",
+          "quantity": 3,
+          "unit_price": "5.96",
+          "total_price": "17.88"
+        },
+        {
+          "name": "Cheddar 8oz",
+          "quantity": 1,
+          "unit_price": "4.79",
+          "total_price": "4.79"
+        }
+      ],
+      "subtotal": "54.48",
+      "tax": "4.49",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"BLUE OAK GROCERY\",\n  \"total\": \"58.97\",\n  \"store_address\": \"3305 Twin Oaks Rd\",\n  \"store_phone\": \"(865) 577-2624\",\n  \"date\": \"2024-01-19\",\n  \"time\": \"11:58\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Turkey Sandwich\",\n      \"quantity\": 1,\n      \"unit_price\": \"6.93\",\n      \"total_price\": \"6.93\"\n    },\n    {\n      \"name\": \"Paper Towels\",\n      \"quantity\": 1,\n      \"unit_price\": \"6.34\",\n      \"total_price\": \"6.34\"\n    },\n    {\n      \"name\": \"Sparkling Water 6pk\",\n      \"quantity\": 1,\n      \"unit_price\": \"6.30\",\n      \"total_price\": \"6.30\"\n    },\n    {\n      \"name\": \"Sourdough Loaf\",\n      \"quantity\": 2,\n      \"unit_price\": \"6.12\",\n      \"total_price\": \"12.24\"\n    },\n    {\n      \"name\": \"Sourdough Loaf\",\n      \"quantity\": 3,\n      \"unit_price\": \"5.96\",\n      \"total_price\": \"17.88\"\n    },\n    {\n      \"name\": \"Cheddar 8oz\",\n      \"quantity\": 1,\n      \"unit_price\": \"4.79\",\n      \"total_price\": \"4.79\"\n    }\n  ],\n  \"subtotal\": \"54.48\",\n  \"tax\": \"4.49\",\n  \"payment_method\": \"card\"\n}"
+}

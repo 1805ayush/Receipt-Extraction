@@ -1,0 +1,22 @@
+{
+  "store_name": "Sate Khas Senayan",
+  "store_address": "Jl. Legian No.112",
+  "store_phone": "00673612085",
+  "date": "2024-11-06",
+  "time": "07:55",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Jus Alpukat",
+      "quantity": "1",
+      "unit_price": "15943",
+      "total_price": "15943"
+    }
+  ],
+  "subtotal": "15943",
+  "tax": "1594",
+  "service_charge": "797",
+  "discount": null,
+  "total": "18334",
+  "payment_method": "card"
+}

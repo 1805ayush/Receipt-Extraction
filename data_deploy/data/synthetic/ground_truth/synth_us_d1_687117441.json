@@ -1,0 +1,46 @@
+{
+  "store_name": "Greenleaf Pharmacy",
+  "store_address": "12 Market Square",
+  "store_phone": "(958) 499-5277",
+  "date": "2025-06-03",
+  "time": "22:27",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Sourdough Loaf",
+      "quantity": "2",
+      "unit_price": "5.92",
+      "total_price": "11.84"
+    },
+    {
+      "name": "Dish Soap",
+      "quantity": "2",
+      "unit_price": "4.08",
+      "total_price": "8.16"
+    },
+    {
+      "name": "AA Batteries 4pk",
+      "quantity": "2",
+      "unit_price": "7.59",
+      "total_price": "15.18"
+    },
+    {
+      "name": "Cold Brew 16oz",
+      "quantity": "3",
+      "unit_price": "4.71",
+      "total_price": "14.13"
+    },
+    {
+      "name": "Paper Towels",
+      "quantity": "2",
+      "unit_price": "6.52",
+      "total_price": "13.04"
+    }
+  ],
+  "subtotal": "62.35",
+  "tax": "5.14",
+  "service_charge": null,
+  "discount": null,
+  "total": "67.49",
+  "payment_method": "card"
+}

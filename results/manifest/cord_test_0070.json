@@ -1,0 +1,186 @@
+{
+  "doc_id": "cord_test_0070",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "NJAN",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "USD",
+    "items": [
+      {
+        "name": "UDANG RE =*LARGE*==",
+        "quantity": "2",
+        "unit_price": "216000",
+        "total_price": "432000"
+      },
+      {
+        "name": "AYM GR JUN NJAN =*MEDIUM*=",
+        "quantity": "1",
+        "unit_price": "108000",
+        "total_price": "108000"
+      },
+      {
+        "name": "SAPO TH SEAFOOD =*LARGE*==",
+        "quantity": "1",
+        "unit_price": "172000",
+        "total_price": "172000"
+      },
+      {
+        "name": "POCAI 3 =*MEDIUM*=",
+        "quantity": "2",
+        "unit_price": "111000",
+        "total_price": "222000"
+      },
+      {
+        "name": "GURAME FILLET M ASAM MANIS",
+        "quantity": "1",
+        "unit_price": "163000",
+        "total_price": "163000"
+      },
+      {
+        "name": "BIHUN GORENG JJ =*LARGE*==",
+        "quantity": "1",
+        "unit_price": "116000",
+        "total_price": "116000"
+      },
+      {
+        "name": "ICED TEA",
+        "quantity": "5",
+        "unit_price": "12000",
+        "total_price": "60000"
+      },
+      {
+        "name": "NASI PUTIH",
+        "quantity": "7",
+        "unit_price": "10000",
+        "total_price": "70000"
+      }
+    ],
+    "subtotal": "1343000",
+    "tax": "142358",
+    "service_charge": "80580",
+    "discount": null,
+    "total": "1565938",
+    "payment_method": "unknown"
+  },
+  "raw_samples": [
+    {
+      "total": "1565938",
+      "items": [
+        {
+          "name": "UDANG RE =*LARGE*==",
+          "quantity": 2,
+          "unit_price": "216000",
+          "total_price": "432000"
+        },
+        {
+          "name": "AYM GR JUN NJAN =*MEDIUM*=",
+          "quantity": 1,
+          "unit_price": "108000",
+          "total_price": "108000"
+        },
+        {
+          "name": "SAPO TH SEAFOOD =*LARGE*==",
+          "quantity": 1,
+          "unit_price": "172000",
+          "total_price": "172000"
+        },
+        {
+          "name": "POCAI 3 =*MEDIUM*=",
+          "quantity": 2,
+          "unit_price": "111000",
+          "total_price": "222000"
+        },
+        {
+          "name": "GURAME FILLET M ASAM MANIS",
+          "quantity": 1,
+          "unit_price": "163000",
+          "total_price": "163000"
+        },
+        {
+          "name": "BIHUN GORENG JJ =*LARGE*==",
+          "quantity": 1,
+          "unit_price": "116000",
+          "total_price": "116000"
+        },
+        {
+          "name": "ICED TEA",
+          "quantity": 5,
+          "unit_price": "12000",
+          "total_price": "60000"
+        },
+        {
+          "name": "NASI PUTIH",
+          "quantity": 7,
+          "unit_price": "10000",
+          "total_price": "70000"
+        }
+      ],
+      "subtotal": "1343000",
+      "tax": "142358",
+      "service_charge": "80580"
+    },
+    {
+      "store_name": "NJAN",
+      "total": "1565938",
+      "items": [
+        {
+          "name": "UDANG RE =*LARGE*==",
+          "quantity": 2,
+          "unit_price": "216000",
+          "total_price": "432000"
+        },
+        {
+          "name": "AYM GR JUN NJAN =*MEDIUM*=",
+          "quantity": 1,
+          "unit_price": "108000",
+          "total_price": "108000"
+        },
+        {
+          "name": "SAPO TH SEAFOOD =*LARGE*==",
+          "quantity": 1,
+          "unit_price": "172000",
+          "total_price": "172000"
+        },
+        {
+          "name": "POCAI 3 =*MEDIUM*=",
+          "quantity": 2,
+          "unit_price": "111000",
+          "total_price": "222000"
+        },
+        {
+          "name": "GURAME FILLET M ASAM MANIS",
+          "quantity": 1,
+          "unit_price": "163000",
+          "total_price": "163000"
+        },
+        {
+          "name": "BIHUN GORENG JJ =*LARGE*==",
+          "quantity": 1,
+          "unit_price": "116000",
+          "total_price": "116000"
+        },
+        {
+          "name": "ICED TEA",
+          "quantity": 5,
+          "unit_price": "12000",
+          "total_price": "60000"
+        },
+        {
+          "name": "NASI PUTIH",
+          "quantity": 7,
+          "unit_price": "10000",
+          "total_price": "70000"
+        }
+      ],
+      "subtotal": "1343000",
+      "tax": "142358",
+      "service_charge": "80580"
+    }
+  ],
+  "attempts": 1,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"NJAN\",\n  \"total\": \"1565938\",\n  \"items\": [\n    {\n      \"name\": \"UDANG RE =*LARGE*==\",\n      \"quantity\": 2,\n      \"unit_price\": \"216000\",\n      \"total_price\": \"432000\"\n    },\n    {\n      \"name\": \"AYM GR JUN NJAN =*MEDIUM*=\",\n      \"quantity\": 1,\n      \"unit_price\": \"108000\",\n      \"total_price\": \"108000\"\n    },\n    {\n      \"name\": \"SAPO TH SEAFOOD =*LARGE*==\",\n      \"quantity\": 1,\n      \"unit_price\": \"172000\",\n      \"total_price\": \"172000\"\n    },\n    {\n      \"name\": \"POCAI 3 =*MEDIUM*=\",\n      \"quantity\": 2,\n      \"unit_price\": \"111000\",\n      \"total_price\": \"222000\"\n    },\n    {\n      \"name\": \"GURAME FILLET M ASAM MANIS\",\n      \"quantity\": 1,\n      \"unit_price\": \"163000\",\n      \"total_price\": \"163000\"\n    },\n    {\n      \"name\": \"BIHUN GORENG JJ =*LARGE*==\",\n      \"quantity\": 1,\n      \"unit_price\": \"116000\",\n      \"total_price\": \"116000\"\n    },\n    {\n      \"name\": \"ICED TEA\",\n      \"quantity\": 5,\n      \"unit_price\": \"12000\",\n      \"total_price\": \"60000\"\n    },\n    {\n      \"name\": \"NASI PUTIH\",\n      \"quantity\": 7,\n      \"unit_price\": \"10000\",\n      \"total_price\": \"70000\"\n    }\n  ],\n  \"subtotal\": \"1343000\",\n  \"tax\": \"142358\",\n  \"service_charge\": \"80580\"\n}"
+}

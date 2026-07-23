@@ -1,0 +1,100 @@
+{
+  "doc_id": "synth_id_d1_1872852789",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Nasi Padang Sederhana",
+    "store_address": "Jl. Legian No.112",
+    "store_phone": "03163406161",
+    "date": "2024-02-08",
+    "time": "16:32:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Nasi Putih",
+        "quantity": "1",
+        "unit_price": "8665",
+        "total_price": "8665"
+      },
+      {
+        "name": "Nasi Campur",
+        "quantity": "2",
+        "unit_price": "61676",
+        "total_price": "123352"
+      },
+      {
+        "name": "Gado-Gado",
+        "quantity": "1",
+        "unit_price": "37954",
+        "total_price": "37954"
+      },
+      {
+        "name": "Ayam Bakar",
+        "quantity": "1",
+        "unit_price": "35966",
+        "total_price": "35966"
+      },
+      {
+        "name": "Gado-Gado",
+        "quantity": "1",
+        "unit_price": "34533",
+        "total_price": "34533"
+      }
+    ],
+    "subtotal": "240470",
+    "tax": "24047",
+    "service_charge": "12024",
+    "discount": null,
+    "total": "276541",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Nasi Padang Sederhana",
+      "total": "276541",
+      "store_address": "Jl. Legian No.112",
+      "store_phone": "03163406161",
+      "date": "2024-02-08",
+      "time": "16:32",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Nasi Putih",
+          "quantity": 1,
+          "unit_price": "8665",
+          "total_price": "8665"
+        },
+        {
+          "name": "Nasi Campur",
+          "quantity": 2,
+          "unit_price": "61676",
+          "total_price": "123352"
+        },
+        {
+          "name": "Gado-Gado",
+          "quantity": 1,
+          "unit_price": "37954",
+          "total_price": "37954"
+        },
+        {
+          "name": "Ayam Bakar",
+          "quantity": 1,
+          "unit_price": "35966",
+          "total_price": "35966"
+        },
+        {
+          "name": "Gado-Gado",
+          "quantity": 1,
+          "unit_price": "34533",
+          "total_price": "34533"
+        }
+      ],
+      "subtotal": "240470",
+      "tax": "24047",
+      "service_charge": "12024",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Nasi Padang Sederhana\",\n  \"total\": \"276541\",\n  \"store_address\": \"Jl. Legian No.112\",\n  \"store_phone\": \"03163406161\",\n  \"date\": \"2024-02-08\",\n  \"time\": \"16:32\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Nasi Putih\",\n      \"quantity\": 1,\n      \"unit_price\": \"8665\",\n      \"total_price\": \"8665\"\n    },\n    {\n      \"name\": \"Nasi Campur\",\n      \"quantity\": 2,\n      \"unit_price\": \"61676\",\n      \"total_price\": \"123352\"\n    },\n    {\n      \"name\": \"Gado-Gado\",\n      \"quantity\": 1,\n      \"unit_price\": \"37954\",\n      \"total_price\": \"37954\"\n    },\n    {\n      \"name\": \"Ayam Bakar\",\n      \"quantity\": 1,\n      \"unit_price\": \"35966\",\n      \"total_price\": \"35966\"\n    },\n    {\n      \"name\": \"Gado-Gado\",\n      \"quantity\": 1,\n      \"unit_price\": \"34533\",\n      \"total_price\": \"34533\"\n    }\n  ],\n  \"subtotal\": \"240470\",\n  \"tax\": \"24047\",\n  \"service_charge\": \"12024\",\n  \"payment_method\": \"card\"\n}"
+}

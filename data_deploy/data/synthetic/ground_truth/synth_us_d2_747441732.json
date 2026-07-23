@@ -1,0 +1,40 @@
+{
+  "store_name": "SUNRISE CAFE",
+  "store_address": "3305 Twin Oaks Rd",
+  "store_phone": "(616) 292-7404",
+  "date": "2024-05-27",
+  "time": "20:43",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Cold Brew 16oz",
+      "quantity": "2",
+      "unit_price": "4.16",
+      "total_price": "8.32"
+    },
+    {
+      "name": "Paper Towels",
+      "quantity": "1",
+      "unit_price": "8.15",
+      "total_price": "8.15"
+    },
+    {
+      "name": "Trail Mix",
+      "quantity": "1",
+      "unit_price": "5.66",
+      "total_price": "5.66"
+    },
+    {
+      "name": "Sourdough Loaf",
+      "quantity": "1",
+      "unit_price": "6.15",
+      "total_price": "6.15"
+    }
+  ],
+  "subtotal": "28.28",
+  "tax": "2.33",
+  "service_charge": null,
+  "discount": null,
+  "total": "30.61",
+  "payment_method": "mobile"
+}

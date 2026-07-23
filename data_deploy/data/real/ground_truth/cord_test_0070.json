@@ -1,0 +1,64 @@
+{
+  "store_name": "CORD receipt",
+  "store_address": null,
+  "store_phone": null,
+  "date": null,
+  "time": null,
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "UDANG RE",
+      "quantity": "2",
+      "unit_price": "216000",
+      "total_price": "432000"
+    },
+    {
+      "name": "AYM GR JUN NJAN",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "108000"
+    },
+    {
+      "name": "SAPO TH SEAFOOD",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "172000"
+    },
+    {
+      "name": "POCAI 3",
+      "quantity": "2",
+      "unit_price": "111000",
+      "total_price": "222000"
+    },
+    {
+      "name": "GURAME FILLET M",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "163000"
+    },
+    {
+      "name": "BIHUN GORENG JJ",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "116000"
+    },
+    {
+      "name": "ICED TEA",
+      "quantity": "5",
+      "unit_price": "12000",
+      "total_price": "60000"
+    },
+    {
+      "name": "NASI PUTIH",
+      "quantity": "7",
+      "unit_price": "10000",
+      "total_price": "70000"
+    }
+  ],
+  "subtotal": "1343000",
+  "tax": "142358",
+  "service_charge": null,
+  "discount": null,
+  "total": "1565938",
+  "payment_method": "unknown"
+}

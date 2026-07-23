@@ -1,0 +1,75 @@
+{
+  "doc_id": "cord_test_0058",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "N/A",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "USD",
+    "items": [
+      {
+        "name": "PHO BO TAI",
+        "quantity": "1",
+        "unit_price": "55000",
+        "total_price": "55000"
+      }
+    ],
+    "subtotal": "55000",
+    "tax": "5500",
+    "service_charge": null,
+    "discount": null,
+    "total": "60500",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "total": "60500",
+      "items": [
+        {
+          "name": "PHO BO TAI",
+          "quantity": "1",
+          "unit_price": "55000",
+          "total_price": "55000"
+        }
+      ],
+      "subtotal": "55000",
+      "tax": "5500",
+      "payment_method": "cash"
+    },
+    {
+      "store_name": null,
+      "total": "60500",
+      "items": [
+        {
+          "name": "PHO BO TAI",
+          "quantity": "1",
+          "unit_price": "55000",
+          "total_price": "55000"
+        }
+      ],
+      "subtotal": "55000",
+      "tax": "5500",
+      "payment_method": "cash"
+    },
+    {
+      "store_name": "N/A",
+      "total": "60500",
+      "items": [
+        {
+          "name": "PHO BO TAI",
+          "quantity": "1",
+          "unit_price": "55000",
+          "total_price": "55000"
+        }
+      ],
+      "subtotal": "55000",
+      "tax": "5500",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 2,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"N/A\",\n  \"total\": \"60500\",\n  \"items\": [\n    {\n      \"name\": \"PHO BO TAI\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"55000\",\n      \"total_price\": \"55000\"\n    }\n  ],\n  \"subtotal\": \"55000\",\n  \"tax\": \"5500\",\n  \"payment_method\": \"cash\"\n}"
+}

@@ -1,0 +1,52 @@
+{
+  "store_name": "Kopi Kenangan",
+  "store_address": "Jl. Gajah Mada No.20",
+  "store_phone": "09533260009",
+  "date": "2024-09-03",
+  "time": "11:41",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Jus Alpukat",
+      "quantity": "3",
+      "unit_price": "27481",
+      "total_price": "82443"
+    },
+    {
+      "name": "Es Teh Manis",
+      "quantity": "2",
+      "unit_price": "13631",
+      "total_price": "27262"
+    },
+    {
+      "name": "Es Teh Manis",
+      "quantity": "2",
+      "unit_price": "16900",
+      "total_price": "33800"
+    },
+    {
+      "name": "Nasi Campur",
+      "quantity": "1",
+      "unit_price": "74490",
+      "total_price": "74490"
+    },
+    {
+      "name": "Nasi Putih",
+      "quantity": "2",
+      "unit_price": "8248",
+      "total_price": "16496"
+    },
+    {
+      "name": "Ayam Bakar",
+      "quantity": "1",
+      "unit_price": "46398",
+      "total_price": "46398"
+    }
+  ],
+  "subtotal": "280889",
+  "tax": "28089",
+  "service_charge": "14044",
+  "discount": null,
+  "total": "323022",
+  "payment_method": "cash"
+}

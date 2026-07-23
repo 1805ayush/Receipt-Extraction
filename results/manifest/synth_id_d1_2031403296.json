@@ -1,0 +1,124 @@
+{
+  "doc_id": "synth_id_d1_2031403296",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "AYAM GEPREK JOSS",
+    "store_address": "Jl. Raya Ubud No.44",
+    "store_phone": "09837672410",
+    "date": "2025-05-25",
+    "time": "19:00:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Kerupuk",
+        "quantity": "2",
+        "unit_price": "7241",
+        "total_price": "14482"
+      },
+      {
+        "name": "Kopi Susu",
+        "quantity": "2",
+        "unit_price": "26994",
+        "total_price": "53988"
+      },
+      {
+        "name": "Nasi Campur",
+        "quantity": "1",
+        "unit_price": "60830",
+        "total_price": "60830"
+      },
+      {
+        "name": "Es Teh Manis",
+        "quantity": "1",
+        "unit_price": "17772",
+        "total_price": "17772"
+      },
+      {
+        "name": "Es Teh Manis",
+        "quantity": "1",
+        "unit_price": "16182",
+        "total_price": "16182"
+      },
+      {
+        "name": "Nasi Putih",
+        "quantity": "1",
+        "unit_price": "8607",
+        "total_price": "8607"
+      },
+      {
+        "name": "Gado-Gado",
+        "quantity": "1",
+        "unit_price": "37024",
+        "total_price": "37024"
+      }
+    ],
+    "subtotal": "208885",
+    "tax": "20889",
+    "service_charge": "10444",
+    "discount": null,
+    "total": "240218",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "AYAM GEPREK JOSS",
+      "total": "240218",
+      "store_address": "Jl. Raya Ubud No.44",
+      "store_phone": "09837672410",
+      "date": "2025-05-25",
+      "time": "19:00",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Kerupuk",
+          "quantity": 2,
+          "unit_price": "7241",
+          "total_price": "14482"
+        },
+        {
+          "name": "Kopi Susu",
+          "quantity": 2,
+          "unit_price": "26994",
+          "total_price": "53988"
+        },
+        {
+          "name": "Nasi Campur",
+          "quantity": 1,
+          "unit_price": "60830",
+          "total_price": "60830"
+        },
+        {
+          "name": "Es Teh Manis",
+          "quantity": 1,
+          "unit_price": "17772",
+          "total_price": "17772"
+        },
+        {
+          "name": "Es Teh Manis",
+          "quantity": 1,
+          "unit_price": "16182",
+          "total_price": "16182"
+        },
+        {
+          "name": "Nasi Putih",
+          "quantity": 1,
+          "unit_price": "8607",
+          "total_price": "8607"
+        },
+        {
+          "name": "Gado-Gado",
+          "quantity": 1,
+          "unit_price": "37024",
+          "total_price": "37024"
+        }
+      ],
+      "subtotal": "208885",
+      "tax": "20889",
+      "service_charge": "10444",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"AYAM GEPREK JOSS\",\n  \"total\": \"240218\",\n  \"store_address\": \"Jl. Raya Ubud No.44\",\n  \"store_phone\": \"09837672410\",\n  \"date\": \"2025-05-25\",\n  \"time\": \"19:00\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Kerupuk\",\n      \"quantity\": 2,\n      \"unit_price\": \"7241\",\n      \"total_price\": \"14482\"\n    },\n    {\n      \"name\": \"Kopi Susu\",\n      \"quantity\": 2,\n      \"unit_price\": \"26994\",\n      \"total_price\": \"53988\"\n    },\n    {\n      \"name\": \"Nasi Campur\",\n      \"quantity\": 1,\n      \"unit_price\": \"60830\",\n      \"total_price\": \"60830\"\n    },\n    {\n      \"name\": \"Es Teh Manis\",\n      \"quantity\": 1,\n      \"unit_price\": \"17772\",\n      \"total_price\": \"17772\"\n    },\n    {\n      \"name\": \"Es Teh Manis\",\n      \"quantity\": 1,\n      \"unit_price\": \"16182\",\n      \"total_price\": \"16182\"\n    },\n    {\n      \"name\": \"Nasi Putih\",\n      \"quantity\": 1,\n      \"unit_price\": \"8607\",\n      \"total_price\": \"8607\"\n    },\n    {\n      \"name\": \"Gado-Gado\",\n      \"quantity\": 1,\n      \"unit_price\": \"37024\",\n      \"total_price\": \"37024\"\n    }\n  ],\n  \"subtotal\": \"208885\",\n  \"tax\": \"20889\",\n  \"service_charge\": \"10444\",\n  \"payment_method\": \"card\"\n}"
+}

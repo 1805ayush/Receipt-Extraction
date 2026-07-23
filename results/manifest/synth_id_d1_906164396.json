@@ -1,0 +1,112 @@
+{
+  "doc_id": "synth_id_d1_906164396",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "WARUNG BALI SARI",
+    "store_address": "Jl. Sudirman Kav.5",
+    "store_phone": "04297249608",
+    "date": "2024-10-21",
+    "time": "16:51:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Sate Ayam 10",
+        "quantity": "3",
+        "unit_price": "42235",
+        "total_price": "126705"
+      },
+      {
+        "name": "Kopi Susu",
+        "quantity": "2",
+        "unit_price": "25887",
+        "total_price": "51774"
+      },
+      {
+        "name": "Sate Ayam 10",
+        "quantity": "2",
+        "unit_price": "56682",
+        "total_price": "113364"
+      },
+      {
+        "name": "Gado-Gado",
+        "quantity": "1",
+        "unit_price": "27807",
+        "total_price": "27807"
+      },
+      {
+        "name": "Kopi Susu",
+        "quantity": "3",
+        "unit_price": "24340",
+        "total_price": "73020"
+      },
+      {
+        "name": "Sate Ayam 10",
+        "quantity": "1",
+        "unit_price": "40994",
+        "total_price": "40994"
+      }
+    ],
+    "subtotal": "433664",
+    "tax": "43366",
+    "service_charge": "21683",
+    "discount": null,
+    "total": "498713",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "WARUNG BALI SARI",
+      "store_address": "Jl. Sudirman Kav.5",
+      "store_phone": "04297249608",
+      "date": "2024-10-21",
+      "time": "16:51",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Sate Ayam 10",
+          "quantity": 3,
+          "unit_price": "42235",
+          "total_price": "126705"
+        },
+        {
+          "name": "Kopi Susu",
+          "quantity": 2,
+          "unit_price": "25887",
+          "total_price": "51774"
+        },
+        {
+          "name": "Sate Ayam 10",
+          "quantity": 2,
+          "unit_price": "56682",
+          "total_price": "113364"
+        },
+        {
+          "name": "Gado-Gado",
+          "quantity": 1,
+          "unit_price": "27807",
+          "total_price": "27807"
+        },
+        {
+          "name": "Kopi Susu",
+          "quantity": 3,
+          "unit_price": "24340",
+          "total_price": "73020"
+        },
+        {
+          "name": "Sate Ayam 10",
+          "quantity": 1,
+          "unit_price": "40994",
+          "total_price": "40994"
+        }
+      ],
+      "subtotal": "433664",
+      "tax": "43366",
+      "service_charge": "21683",
+      "total": "498713",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"WARUNG BALI SARI\",\n  \"store_address\": \"Jl. Sudirman Kav.5\",\n  \"store_phone\": \"04297249608\",\n  \"date\": \"2024-10-21\",\n  \"time\": \"16:51\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Sate Ayam 10\",\n      \"quantity\": 3,\n      \"unit_price\": \"42235\",\n      \"total_price\": \"126705\"\n    },\n    {\n      \"name\": \"Kopi Susu\",\n      \"quantity\": 2,\n      \"unit_price\": \"25887\",\n      \"total_price\": \"51774\"\n    },\n    {\n      \"name\": \"Sate Ayam 10\",\n      \"quantity\": 2,\n      \"unit_price\": \"56682\",\n      \"total_price\": \"113364\"\n    },\n    {\n      \"name\": \"Gado-Gado\",\n      \"quantity\": 1,\n      \"unit_price\": \"27807\",\n      \"total_price\": \"27807\"\n    },\n    {\n      \"name\": \"Kopi Susu\",\n      \"quantity\": 3,\n      \"unit_price\": \"24340\",\n      \"total_price\": \"73020\"\n    },\n    {\n      \"name\": \"Sate Ayam 10\",\n      \"quantity\": 1,\n      \"unit_price\": \"40994\",\n      \"total_price\": \"40994\"\n    }\n  ],\n  \"subtotal\": \"433664\",\n  \"tax\": \"43366\",\n  \"service_charge\": \"21683\",\n  \"total\": \"498713\",\n  \"payment_method\": \"card\"\n}"
+}

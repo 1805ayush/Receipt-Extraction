@@ -1,0 +1,51 @@
+{
+  "doc_id": "synth_us_d1_179653598",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Harbor Fuel & Go",
+    "store_address": "701 Lakeview Blvd",
+    "store_phone": "(220) 625-5294",
+    "date": "2024-12-02",
+    "time": "19:54:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Bananas /lb",
+        "quantity": "1",
+        "unit_price": "0.68",
+        "total_price": "0.68"
+      }
+    ],
+    "subtotal": "0.68",
+    "tax": "0.06",
+    "service_charge": null,
+    "discount": null,
+    "total": "0.74",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Harbor Fuel & Go",
+      "total": "0.74",
+      "store_address": "701 Lakeview Blvd",
+      "store_phone": "(220) 625-5294",
+      "date": "2024-12-02",
+      "time": "19:54",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Bananas /lb",
+          "quantity": "1",
+          "unit_price": "0.68",
+          "total_price": "0.68"
+        }
+      ],
+      "subtotal": "0.68",
+      "tax": "0.06",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Harbor Fuel & Go\",\n  \"total\": \"0.74\",\n  \"store_address\": \"701 Lakeview Blvd\",\n  \"store_phone\": \"(220) 625-5294\",\n  \"date\": \"2024-12-02\",\n  \"time\": \"19:54\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Bananas /lb\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"0.68\",\n      \"total_price\": \"0.68\"\n    }\n  ],\n  \"subtotal\": \"0.68\",\n  \"tax\": \"0.06\",\n  \"payment_method\": \"cash\"\n}"
+}

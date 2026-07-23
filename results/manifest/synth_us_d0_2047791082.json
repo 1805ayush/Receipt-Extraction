@@ -1,0 +1,135 @@
+{
+  "doc_id": "synth_us_d0_2047791082",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "SUNRISE CAFE",
+    "store_address": "88 Harbor St",
+    "store_phone": "(972) 499-5215",
+    "date": "2024-10-05",
+    "time": "21:07:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Bananas /lb",
+        "quantity": "1",
+        "unit_price": "0.73",
+        "total_price": "0.73"
+      },
+      {
+        "name": "AA Batteries 4pk",
+        "quantity": "1",
+        "unit_price": "6.79",
+        "total_price": "6.79"
+      },
+      {
+        "name": "Whole Milk 1gal",
+        "quantity": "3",
+        "unit_price": "4.37",
+        "total_price": "13.11"
+      },
+      {
+        "name": "Sourdough Loaf",
+        "quantity": "2",
+        "unit_price": "5.18",
+        "total_price": "10.36"
+      },
+      {
+        "name": "Trail Mix",
+        "quantity": "1",
+        "unit_price": "6.34",
+        "total_price": "6.34"
+      },
+      {
+        "name": "Sparkling Water 6pk",
+        "quantity": "1",
+        "unit_price": "6.27",
+        "total_price": "6.27"
+      },
+      {
+        "name": "Whole Milk 1gal",
+        "quantity": "2",
+        "unit_price": "4.75",
+        "total_price": "9.50"
+      },
+      {
+        "name": "Ground Coffee 12oz",
+        "quantity": "1",
+        "unit_price": "8.95",
+        "total_price": "8.95"
+      }
+    ],
+    "subtotal": "62.05",
+    "tax": "5.12",
+    "service_charge": null,
+    "discount": null,
+    "total": "67.17",
+    "payment_method": "mobile"
+  },
+  "raw_samples": [
+    {
+      "store_name": "SUNRISE CAFE",
+      "total": "67.17",
+      "store_address": "88 Harbor St",
+      "store_phone": "(972) 499-5215",
+      "date": "2024-10-05",
+      "time": "21:07",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Bananas /lb",
+          "quantity": 1,
+          "unit_price": "0.73",
+          "total_price": "0.73"
+        },
+        {
+          "name": "AA Batteries 4pk",
+          "quantity": 1,
+          "unit_price": "6.79",
+          "total_price": "6.79"
+        },
+        {
+          "name": "Whole Milk 1gal",
+          "quantity": 3,
+          "unit_price": "4.37",
+          "total_price": "13.11"
+        },
+        {
+          "name": "Sourdough Loaf",
+          "quantity": 2,
+          "unit_price": "5.18",
+          "total_price": "10.36"
+        },
+        {
+          "name": "Trail Mix",
+          "quantity": 1,
+          "unit_price": "6.34",
+          "total_price": "6.34"
+        },
+        {
+          "name": "Sparkling Water 6pk",
+          "quantity": 1,
+          "unit_price": "6.27",
+          "total_price": "6.27"
+        },
+        {
+          "name": "Whole Milk 1gal",
+          "quantity": 2,
+          "unit_price": "4.75",
+          "total_price": "9.50"
+        },
+        {
+          "name": "Ground Coffee 12oz",
+          "quantity": 1,
+          "unit_price": "8.95",
+          "total_price": "8.95"
+        }
+      ],
+      "subtotal": "62.05",
+      "tax": "5.12",
+      "payment_method": "mobile"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"SUNRISE CAFE\",\n  \"total\": \"67.17\",\n  \"store_address\": \"88 Harbor St\",\n  \"store_phone\": \"(972) 499-5215\",\n  \"date\": \"2024-10-05\",\n  \"time\": \"21:07\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Bananas /lb\",\n      \"quantity\": 1,\n      \"unit_price\": \"0.73\",\n      \"total_price\": \"0.73\"\n    },\n    {\n      \"name\": \"AA Batteries 4pk\",\n      \"quantity\": 1,\n      \"unit_price\": \"6.79\",\n      \"total_price\": \"6.79\"\n    },\n    {\n      \"name\": \"Whole Milk 1gal\",\n      \"quantity\": 3,\n      \"unit_price\": \"4.37\",\n      \"total_price\": \"13.11\"\n    },\n    {\n      \"name\": \"Sourdough Loaf\",\n      \"quantity\": 2,\n      \"unit_price\": \"5.18\",\n      \"total_price\": \"10.36\"\n    },\n    {\n      \"name\": \"Trail Mix\",\n      \"quantity\": 1,\n      \"unit_price\": \"6.34\",\n      \"total_price\": \"6.34\"\n    },\n    {\n      \"name\": \"Sparkling Water 6pk\",\n      \"quantity\": 1,\n      \"unit_price\": \"6.27\",\n      \"total_price\": \"6.27\"\n    },\n    {\n      \"name\": \"Whole Milk 1gal\",\n      \"quantity\": 2,\n      \"unit_price\": \"4.75\",\n      \"total_price\": \"9.50\"\n    },\n    {\n      \"name\": \"Ground Coffee 12oz\",\n      \"quantity\": 1,\n      \"unit_price\": \"8.95\",\n      \"total_price\": \"8.95\"\n    }\n  ],\n  \"subtotal\": \"62.05\",\n  \"tax\": \"5.12\",\n  \"payment_method\": \"mobile\"\n}"
+}

@@ -1,0 +1,136 @@
+{
+  "doc_id": "synth_id_d1_2085812759",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Toko Sembako Makmur",
+    "store_address": "Jl. Legian No.112",
+    "store_phone": "08564398997",
+    "date": "2024-12-31",
+    "time": "14:32:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Es Teh Manis",
+        "quantity": "1",
+        "unit_price": "8207",
+        "total_price": "8207"
+      },
+      {
+        "name": "Nasi Campur",
+        "quantity": "2",
+        "unit_price": "66534",
+        "total_price": "133068"
+      },
+      {
+        "name": "Kerupuk",
+        "quantity": "2",
+        "unit_price": "3673",
+        "total_price": "7346"
+      },
+      {
+        "name": "Kopi Susu",
+        "quantity": "2",
+        "unit_price": "26672",
+        "total_price": "53344"
+      },
+      {
+        "name": "Ayam Bakar",
+        "quantity": "1",
+        "unit_price": "35957",
+        "total_price": "35957"
+      },
+      {
+        "name": "Nasi Campur",
+        "quantity": "1",
+        "unit_price": "36659",
+        "total_price": "36659"
+      },
+      {
+        "name": "Ayam Bakar",
+        "quantity": "2",
+        "unit_price": "32039",
+        "total_price": "64078"
+      },
+      {
+        "name": "Es Teh Manis",
+        "quantity": "2",
+        "unit_price": "16923",
+        "total_price": "33846"
+      }
+    ],
+    "subtotal": "372505",
+    "tax": "37251",
+    "service_charge": "18625",
+    "discount": null,
+    "total": "428381",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Toko Sembako Makmur",
+      "total": "428381",
+      "store_address": "Jl. Legian No.112",
+      "store_phone": "08564398997",
+      "date": "2024-12-31",
+      "time": "14:32",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Es Teh Manis",
+          "quantity": 1,
+          "unit_price": "8207",
+          "total_price": "8207"
+        },
+        {
+          "name": "Nasi Campur",
+          "quantity": 2,
+          "unit_price": "66534",
+          "total_price": "133068"
+        },
+        {
+          "name": "Kerupuk",
+          "quantity": 2,
+          "unit_price": "3673",
+          "total_price": "7346"
+        },
+        {
+          "name": "Kopi Susu",
+          "quantity": 2,
+          "unit_price": "26672",
+          "total_price": "53344"
+        },
+        {
+          "name": "Ayam Bakar",
+          "quantity": 1,
+          "unit_price": "35957",
+          "total_price": "35957"
+        },
+        {
+          "name": "Nasi Campur",
+          "quantity": 1,
+          "unit_price": "36659",
+          "total_price": "36659"
+        },
+        {
+          "name": "Ayam Bakar",
+          "quantity": 2,
+          "unit_price": "32039",
+          "total_price": "64078"
+        },
+        {
+          "name": "Es Teh Manis",
+          "quantity": 2,
+          "unit_price": "16923",
+          "total_price": "33846"
+        }
+      ],
+      "subtotal": "372505",
+      "tax": "37251",
+      "service_charge": "18625",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Toko Sembako Makmur\",\n  \"total\": \"428381\",\n  \"store_address\": \"Jl. Legian No.112\",\n  \"store_phone\": \"08564398997\",\n  \"date\": \"2024-12-31\",\n  \"time\": \"14:32\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Es Teh Manis\",\n      \"quantity\": 1,\n      \"unit_price\": \"8207\",\n      \"total_price\": \"8207\"\n    },\n    {\n      \"name\": \"Nasi Campur\",\n      \"quantity\": 2,\n      \"unit_price\": \"66534\",\n      \"total_price\": \"133068\"\n    },\n    {\n      \"name\": \"Kerupuk\",\n      \"quantity\": 2,\n      \"unit_price\": \"3673\",\n      \"total_price\": \"7346\"\n    },\n    {\n      \"name\": \"Kopi Susu\",\n      \"quantity\": 2,\n      \"unit_price\": \"26672\",\n      \"total_price\": \"53344\"\n    },\n    {\n      \"name\": \"Ayam Bakar\",\n      \"quantity\": 1,\n      \"unit_price\": \"35957\",\n      \"total_price\": \"35957\"\n    },\n    {\n      \"name\": \"Nasi Campur\",\n      \"quantity\": 1,\n      \"unit_price\": \"36659\",\n      \"total_price\": \"36659\"\n    },\n    {\n      \"name\": \"Ayam Bakar\",\n      \"quantity\": 2,\n      \"unit_price\": \"32039\",\n      \"total_price\": \"64078\"\n    },\n    {\n      \"name\": \"Es Teh Manis\",\n      \"quantity\": 2,\n      \"unit_price\": \"16923\",\n      \"total_price\": \"33846\"\n    }\n  ],\n  \"subtotal\": \"372505\",\n  \"tax\": \"37251\",\n  \"service_charge\": \"18625\",\n  \"payment_method\": \"cash\"\n}"
+}

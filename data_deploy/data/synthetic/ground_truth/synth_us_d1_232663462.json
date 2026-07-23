@@ -1,0 +1,58 @@
+{
+  "store_name": "Harbor Fuel & Go",
+  "store_address": "3305 Twin Oaks Rd",
+  "store_phone": "(370) 372-4830",
+  "date": "2024-01-20",
+  "time": "10:02",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Sparkling Water 6pk",
+      "quantity": "1",
+      "unit_price": "5.58",
+      "total_price": "5.58"
+    },
+    {
+      "name": "Whole Milk 1gal",
+      "quantity": "1",
+      "unit_price": "4.09",
+      "total_price": "4.09"
+    },
+    {
+      "name": "Paper Towels",
+      "quantity": "3",
+      "unit_price": "8.62",
+      "total_price": "25.86"
+    },
+    {
+      "name": "Dish Soap",
+      "quantity": "2",
+      "unit_price": "3.90",
+      "total_price": "7.80"
+    },
+    {
+      "name": "Trail Mix",
+      "quantity": "2",
+      "unit_price": "5.84",
+      "total_price": "11.68"
+    },
+    {
+      "name": "Cheddar 8oz",
+      "quantity": "1",
+      "unit_price": "3.36",
+      "total_price": "3.36"
+    },
+    {
+      "name": "Trail Mix",
+      "quantity": "1",
+      "unit_price": "6.81",
+      "total_price": "6.81"
+    }
+  ],
+  "subtotal": "65.18",
+  "tax": "5.38",
+  "service_charge": null,
+  "discount": null,
+  "total": "70.56",
+  "payment_method": "card"
+}

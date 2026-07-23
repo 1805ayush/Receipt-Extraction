@@ -1,0 +1,112 @@
+{
+  "doc_id": "synth_us_d1_1194819984",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "BLUE OAK GROCERY",
+    "store_address": "1420 Magnolia Ave",
+    "store_phone": "(612) 382-6444",
+    "date": "2024-09-14",
+    "time": "16:37:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Sparkling Water 6pk",
+        "quantity": "1",
+        "unit_price": "6.57",
+        "total_price": "6.57"
+      },
+      {
+        "name": "Cold Brew 16oz",
+        "quantity": "1",
+        "unit_price": "4.04",
+        "total_price": "4.04"
+      },
+      {
+        "name": "Cheddar 8oz",
+        "quantity": "1",
+        "unit_price": "3.39",
+        "total_price": "3.39"
+      },
+      {
+        "name": "Paper Towels",
+        "quantity": "2",
+        "unit_price": "7.48",
+        "total_price": "14.96"
+      },
+      {
+        "name": "Cheddar 8oz",
+        "quantity": "2",
+        "unit_price": "3.71",
+        "total_price": "7.42"
+      },
+      {
+        "name": "Turkey Sandwich",
+        "quantity": "3",
+        "unit_price": "7.23",
+        "total_price": "21.69"
+      }
+    ],
+    "subtotal": "58.07",
+    "tax": "4.79",
+    "service_charge": null,
+    "discount": "2.90",
+    "total": "59.96",
+    "payment_method": "mobile"
+  },
+  "raw_samples": [
+    {
+      "store_name": "BLUE OAK GROCERY",
+      "total": "59.96",
+      "store_address": "1420 Magnolia Ave",
+      "store_phone": "(612) 382-6444",
+      "date": "2024-09-14",
+      "time": "16:37",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Sparkling Water 6pk",
+          "quantity": "1",
+          "unit_price": "6.57",
+          "total_price": "6.57"
+        },
+        {
+          "name": "Cold Brew 16oz",
+          "quantity": "1",
+          "unit_price": "4.04",
+          "total_price": "4.04"
+        },
+        {
+          "name": "Cheddar 8oz",
+          "quantity": "1",
+          "unit_price": "3.39",
+          "total_price": "3.39"
+        },
+        {
+          "name": "Paper Towels",
+          "quantity": "2",
+          "unit_price": "7.48",
+          "total_price": "14.96"
+        },
+        {
+          "name": "Cheddar 8oz",
+          "quantity": "2",
+          "unit_price": "3.71",
+          "total_price": "7.42"
+        },
+        {
+          "name": "Turkey Sandwich",
+          "quantity": "3",
+          "unit_price": "7.23",
+          "total_price": "21.69"
+        }
+      ],
+      "subtotal": "58.07",
+      "tax": "4.79",
+      "discount": "2.90",
+      "payment_method": "mobile"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"BLUE OAK GROCERY\",\n  \"total\": \"59.96\",\n  \"store_address\": \"1420 Magnolia Ave\",\n  \"store_phone\": \"(612) 382-6444\",\n  \"date\": \"2024-09-14\",\n  \"time\": \"16:37\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Sparkling Water 6pk\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"6.57\",\n      \"total_price\": \"6.57\"\n    },\n    {\n      \"name\": \"Cold Brew 16oz\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"4.04\",\n      \"total_price\": \"4.04\"\n    },\n    {\n      \"name\": \"Cheddar 8oz\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"3.39\",\n      \"total_price\": \"3.39\"\n    },\n    {\n      \"name\": \"Paper Towels\",\n      \"quantity\": \"2\",\n      \"unit_price\": \"7.48\",\n      \"total_price\": \"14.96\"\n    },\n    {\n      \"name\": \"Cheddar 8oz\",\n      \"quantity\": \"2\",\n      \"unit_price\": \"3.71\",\n      \"total_price\": \"7.42\"\n    },\n    {\n      \"name\": \"Turkey Sandwich\",\n      \"quantity\": \"3\",\n      \"unit_price\": \"7.23\",\n      \"total_price\": \"21.69\"\n    }\n  ],\n  \"subtotal\": \"58.07\",\n  \"tax\": \"4.79\",\n  \"discount\": \"2.90\",\n  \"payment_method\": \"mobile\"\n}"
+}

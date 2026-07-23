@@ -1,0 +1,76 @@
+{
+  "doc_id": "cord_test_0040",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Snack Lestari All",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Snack Lestari All",
+        "quantity": "2",
+        "unit_price": "27000",
+        "total_price": "54000"
+      },
+      {
+        "name": "Bakery Aneka Sisir banana,Pizza,yoko,Marmer,Daging,abon,keju,cokelat,dll",
+        "quantity": "2",
+        "unit_price": "7000",
+        "total_price": "14000"
+      }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "service_charge": null,
+    "discount": null,
+    "total": "68000",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Snack Lestari All",
+      "total": "68000",
+      "currency": "IDR",
+      "items": [
+        {
+          "quantity": 2,
+          "unit_price": "27000",
+          "total_price": "54000"
+        },
+        {
+          "name": "Bakery Aneka Sisir banana,Pizza,yoko,Marmer,Daging,abon,keju,cokelat,dll",
+          "quantity": 2,
+          "unit_price": "7000",
+          "total_price": "14000"
+        }
+      ],
+      "payment_method": "cash"
+    },
+    {
+      "store_name": "Snack Lestari All",
+      "total": "68000",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Snack Lestari All",
+          "quantity": 2,
+          "unit_price": "27000",
+          "total_price": "54000"
+        },
+        {
+          "name": "Bakery Aneka Sisir banana,Pizza,yoko,Marmer,Daging,abon,keju,cokelat,dll",
+          "quantity": 2,
+          "unit_price": "7000",
+          "total_price": "14000"
+        }
+      ],
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 1,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Snack Lestari All\",\n  \"total\": \"68000\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Snack Lestari All\",\n      \"quantity\": 2,\n      \"unit_price\": \"27000\",\n      \"total_price\": \"54000\"\n    },\n    {\n      \"name\": \"Bakery Aneka Sisir banana,Pizza,yoko,Marmer,Daging,abon,keju,cokelat,dll\",\n      \"quantity\": 2,\n      \"unit_price\": \"7000\",\n      \"total_price\": \"14000\"\n    }\n  ],\n  \"payment_method\": \"cash\"\n}"
+}

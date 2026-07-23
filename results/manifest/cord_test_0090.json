@@ -1,0 +1,45 @@
+{
+  "doc_id": "cord_test_0090",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "CIRENG PANDAWA",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "USD",
+    "items": [
+      {
+        "name": "CIRENG PANDAWA",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "26818"
+      }
+    ],
+    "subtotal": "26818",
+    "tax": "2681",
+    "service_charge": null,
+    "discount": null,
+    "total": "29500",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "CIRENG PANDAWA",
+      "total": "29500",
+      "items": [
+        {
+          "name": "CIRENG PANDAWA",
+          "quantity": "1",
+          "total_price": "26818"
+        }
+      ],
+      "subtotal": "26818",
+      "tax": "2681",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"CIRENG PANDAWA\",\n  \"total\": \"29500\",\n  \"items\": [\n    {\n      \"name\": \"CIRENG PANDAWA\",\n      \"quantity\": \"1\",\n      \"total_price\": \"26818\"\n    }\n  ],\n  \"subtotal\": \"26818\",\n  \"tax\": \"2681\",\n  \"payment_method\": \"cash\"\n}"
+}

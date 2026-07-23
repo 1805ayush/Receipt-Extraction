@@ -1,0 +1,111 @@
+{
+  "doc_id": "synth_us_d1_1652563013",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Harbor Fuel & Go",
+    "store_address": "701 Lakeview Blvd",
+    "store_phone": "(237) 638-8117",
+    "date": "2024-12-09",
+    "time": "16:11:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "AA Batteries 4pk",
+        "quantity": "2",
+        "unit_price": "5.35",
+        "total_price": "10.70"
+      },
+      {
+        "name": "Whole Milk 1gal",
+        "quantity": "2",
+        "unit_price": "4.72",
+        "total_price": "9.44"
+      },
+      {
+        "name": "Trail Mix",
+        "quantity": "3",
+        "unit_price": "7.35",
+        "total_price": "22.05"
+      },
+      {
+        "name": "Trail Mix",
+        "quantity": "2",
+        "unit_price": "5.26",
+        "total_price": "10.52"
+      },
+      {
+        "name": "Whole Milk 1gal",
+        "quantity": "1",
+        "unit_price": "4.19",
+        "total_price": "4.19"
+      },
+      {
+        "name": "Paper Towels",
+        "quantity": "1",
+        "unit_price": "5.79",
+        "total_price": "5.79"
+      }
+    ],
+    "subtotal": "62.69",
+    "tax": "5.17",
+    "service_charge": null,
+    "discount": null,
+    "total": "67.86",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Harbor Fuel & Go",
+      "total": "67.86",
+      "store_address": "701 Lakeview Blvd",
+      "store_phone": "(237) 638-8117",
+      "date": "2024-12-09",
+      "time": "16:11",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "AA Batteries 4pk",
+          "quantity": "2",
+          "unit_price": "5.35",
+          "total_price": "10.70"
+        },
+        {
+          "name": "Whole Milk 1gal",
+          "quantity": "2",
+          "unit_price": "4.72",
+          "total_price": "9.44"
+        },
+        {
+          "name": "Trail Mix",
+          "quantity": "3",
+          "unit_price": "7.35",
+          "total_price": "22.05"
+        },
+        {
+          "name": "Trail Mix",
+          "quantity": "2",
+          "unit_price": "5.26",
+          "total_price": "10.52"
+        },
+        {
+          "name": "Whole Milk 1gal",
+          "quantity": "1",
+          "unit_price": "4.19",
+          "total_price": "4.19"
+        },
+        {
+          "name": "Paper Towels",
+          "quantity": "1",
+          "unit_price": "5.79",
+          "total_price": "5.79"
+        }
+      ],
+      "subtotal": "62.69",
+      "tax": "5.17",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Harbor Fuel & Go\",\n  \"total\": \"67.86\",\n  \"store_address\": \"701 Lakeview Blvd\",\n  \"store_phone\": \"(237) 638-8117\",\n  \"date\": \"2024-12-09\",\n  \"time\": \"16:11\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"AA Batteries 4pk\",\n      \"quantity\": \"2\",\n      \"unit_price\": \"5.35\",\n      \"total_price\": \"10.70\"\n    },\n    {\n      \"name\": \"Whole Milk 1gal\",\n      \"quantity\": \"2\",\n      \"unit_price\": \"4.72\",\n      \"total_price\": \"9.44\"\n    },\n    {\n      \"name\": \"Trail Mix\",\n      \"quantity\": \"3\",\n      \"unit_price\": \"7.35\",\n      \"total_price\": \"22.05\"\n    },\n    {\n      \"name\": \"Trail Mix\",\n      \"quantity\": \"2\",\n      \"unit_price\": \"5.26\",\n      \"total_price\": \"10.52\"\n    },\n    {\n      \"name\": \"Whole Milk 1gal\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"4.19\",\n      \"total_price\": \"4.19\"\n    },\n    {\n      \"name\": \"Paper Towels\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"5.79\",\n      \"total_price\": \"5.79\"\n    }\n  ],\n  \"subtotal\": \"62.69\",\n  \"tax\": \"5.17\",\n  \"payment_method\": \"card\"\n}"
+}

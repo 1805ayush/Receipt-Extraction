@@ -1,0 +1,63 @@
+{
+  "doc_id": "synth_us_d0_1259191105",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "BLUE OAK GROCERY",
+    "store_address": "88 Harbor St",
+    "store_phone": "(221) 654-5038",
+    "date": "2025-05-17",
+    "time": "09:45:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Sparkling Water 6pk",
+        "quantity": "1",
+        "unit_price": "4.29",
+        "total_price": "4.29"
+      },
+      {
+        "name": "Sourdough Loaf",
+        "quantity": "1",
+        "unit_price": "5.52",
+        "total_price": "5.52"
+      }
+    ],
+    "subtotal": "9.81",
+    "tax": "0.81",
+    "service_charge": null,
+    "discount": null,
+    "total": "10.62",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "BLUE OAK GROCERY",
+      "total": "10.62",
+      "store_address": "88 Harbor St",
+      "store_phone": "(221) 654-5038",
+      "date": "2025-05-17",
+      "time": "09:45",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Sparkling Water 6pk",
+          "quantity": "1",
+          "unit_price": "4.29",
+          "total_price": "4.29"
+        },
+        {
+          "name": "Sourdough Loaf",
+          "quantity": "1",
+          "unit_price": "5.52",
+          "total_price": "5.52"
+        }
+      ],
+      "subtotal": "9.81",
+      "tax": "0.81",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"BLUE OAK GROCERY\",\n  \"total\": \"10.62\",\n  \"store_address\": \"88 Harbor St\",\n  \"store_phone\": \"(221) 654-5038\",\n  \"date\": \"2025-05-17\",\n  \"time\": \"09:45\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Sparkling Water 6pk\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"4.29\",\n      \"total_price\": \"4.29\"\n    },\n    {\n      \"name\": \"Sourdough Loaf\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"5.52\",\n      \"total_price\": \"5.52\"\n    }\n  ],\n  \"subtotal\": \"9.81\",\n  \"tax\": \"0.81\",\n  \"payment_method\": \"card\"\n}"
+}

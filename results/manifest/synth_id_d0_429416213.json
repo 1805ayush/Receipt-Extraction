@@ -1,0 +1,52 @@
+{
+  "doc_id": "synth_id_d0_429416213",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "WARUNG BALI SARI",
+    "store_address": "Jl. Sudirman Kav.5",
+    "store_phone": "06677130360",
+    "date": "2025-08-10",
+    "time": "10:26:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Sate Ayam 10",
+        "quantity": "1",
+        "unit_price": "57324",
+        "total_price": "57324"
+      }
+    ],
+    "subtotal": "57324",
+    "tax": "5732",
+    "service_charge": "2866",
+    "discount": null,
+    "total": "65922",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "WARUNG BALI SARI",
+      "total": "65922",
+      "store_address": "Jl. Sudirman Kav.5",
+      "store_phone": "06677130360",
+      "date": "2025-08-10",
+      "time": "10:26",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Sate Ayam 10",
+          "quantity": "1",
+          "unit_price": "57324",
+          "total_price": "57324"
+        }
+      ],
+      "subtotal": "57324",
+      "tax": "5732",
+      "service_charge": "2866",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"WARUNG BALI SARI\",\n  \"total\": \"65922\",\n  \"store_address\": \"Jl. Sudirman Kav.5\",\n  \"store_phone\": \"06677130360\",\n  \"date\": \"2025-08-10\",\n  \"time\": \"10:26\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Sate Ayam 10\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"57324\",\n      \"total_price\": \"57324\"\n    }\n  ],\n  \"subtotal\": \"57324\",\n  \"tax\": \"5732\",\n  \"service_charge\": \"2866\",\n  \"payment_method\": \"card\"\n}"
+}

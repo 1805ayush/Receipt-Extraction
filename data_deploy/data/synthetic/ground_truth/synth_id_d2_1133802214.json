@@ -1,0 +1,28 @@
+{
+  "store_name": "Toko Sembako Makmur",
+  "store_address": "Jl. Sudirman Kav.5",
+  "store_phone": "09006328704",
+  "date": "2025-02-09",
+  "time": "15:40",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Jus Alpukat",
+      "quantity": "1",
+      "unit_price": "21288",
+      "total_price": "21288"
+    },
+    {
+      "name": "Es Teh Manis",
+      "quantity": "1",
+      "unit_price": "11535",
+      "total_price": "11535"
+    }
+  ],
+  "subtotal": "32823",
+  "tax": "3282",
+  "service_charge": "1641",
+  "discount": null,
+  "total": "37746",
+  "payment_method": "cash"
+}

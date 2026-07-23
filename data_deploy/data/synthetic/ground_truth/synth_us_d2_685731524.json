@@ -1,0 +1,64 @@
+{
+  "store_name": "BLUE OAK GROCERY",
+  "store_address": "701 Lakeview Blvd",
+  "store_phone": "(394) 503-4516",
+  "date": "2024-12-10",
+  "time": "19:16",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Whole Milk 1gal",
+      "quantity": "2",
+      "unit_price": "4.89",
+      "total_price": "9.78"
+    },
+    {
+      "name": "Bananas /lb",
+      "quantity": "1",
+      "unit_price": "0.78",
+      "total_price": "0.78"
+    },
+    {
+      "name": "Cold Brew 16oz",
+      "quantity": "3",
+      "unit_price": "5.09",
+      "total_price": "15.27"
+    },
+    {
+      "name": "Bananas /lb",
+      "quantity": "1",
+      "unit_price": "0.78",
+      "total_price": "0.78"
+    },
+    {
+      "name": "AA Batteries 4pk",
+      "quantity": "1",
+      "unit_price": "8.04",
+      "total_price": "8.04"
+    },
+    {
+      "name": "Sparkling Water 6pk",
+      "quantity": "1",
+      "unit_price": "4.68",
+      "total_price": "4.68"
+    },
+    {
+      "name": "Ground Coffee 12oz",
+      "quantity": "2",
+      "unit_price": "9.18",
+      "total_price": "18.36"
+    },
+    {
+      "name": "Cheddar 8oz",
+      "quantity": "1",
+      "unit_price": "3.56",
+      "total_price": "3.56"
+    }
+  ],
+  "subtotal": "61.25",
+  "tax": "5.05",
+  "service_charge": null,
+  "discount": null,
+  "total": "66.30",
+  "payment_method": "cash"
+}

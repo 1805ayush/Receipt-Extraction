@@ -1,0 +1,64 @@
+{
+  "store_name": "Nasi Padang Sederhana",
+  "store_address": "Jl. Raya Ubud No.44",
+  "store_phone": "05933936450",
+  "date": "2024-05-23",
+  "time": "22:13",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Nasi Putih",
+      "quantity": "1",
+      "unit_price": "9708",
+      "total_price": "9708"
+    },
+    {
+      "name": "Nasi Campur",
+      "quantity": "3",
+      "unit_price": "44624",
+      "total_price": "133872"
+    },
+    {
+      "name": "Kerupuk",
+      "quantity": "1",
+      "unit_price": "7498",
+      "total_price": "7498"
+    },
+    {
+      "name": "Mie Goreng",
+      "quantity": "1",
+      "unit_price": "31166",
+      "total_price": "31166"
+    },
+    {
+      "name": "Kopi Susu",
+      "quantity": "1",
+      "unit_price": "26113",
+      "total_price": "26113"
+    },
+    {
+      "name": "Jus Alpukat",
+      "quantity": "3",
+      "unit_price": "23848",
+      "total_price": "71544"
+    },
+    {
+      "name": "Nasi Campur",
+      "quantity": "2",
+      "unit_price": "66447",
+      "total_price": "132894"
+    },
+    {
+      "name": "Mie Goreng",
+      "quantity": "1",
+      "unit_price": "28782",
+      "total_price": "28782"
+    }
+  ],
+  "subtotal": "441577",
+  "tax": "44158",
+  "service_charge": "22079",
+  "discount": null,
+  "total": "507814",
+  "payment_method": "card"
+}

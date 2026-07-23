@@ -1,0 +1,72 @@
+{
+  "doc_id": "cord_test_0005",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "TRAD KY",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "USD",
+    "items": [
+      {
+        "name": "TRAD KY TOAST CARTE",
+        "quantity": "1.0",
+        "unit_price": null,
+        "total_price": "28182"
+      }
+    ],
+    "subtotal": "28182",
+    "tax": "2818",
+    "service_charge": null,
+    "discount": null,
+    "total": "31000",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "total": "31000",
+      "items": [
+        {
+          "name": "TRAD KY TOAST CARTE",
+          "quantity": 1.0,
+          "total_price": "28182"
+        }
+      ],
+      "subtotal": "28182",
+      "tax": "2818",
+      "payment_method": "cash"
+    },
+    {
+      "store_name": null,
+      "total": "31000",
+      "items": [
+        {
+          "name": "TRAD KY TOAST CARTE",
+          "quantity": 1.0,
+          "total_price": "28182"
+        }
+      ],
+      "subtotal": "28182",
+      "tax": "2818",
+      "payment_method": "cash"
+    },
+    {
+      "store_name": "TRAD KY",
+      "total": "31000",
+      "items": [
+        {
+          "name": "TRAD KY TOAST CARTE",
+          "quantity": 1.0,
+          "total_price": "28182"
+        }
+      ],
+      "subtotal": "28182",
+      "tax": "2818",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 2,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"TRAD KY\",\n  \"total\": \"31000\",\n  \"items\": [\n    {\n      \"name\": \"TRAD KY TOAST CARTE\",\n      \"quantity\": 1.0,\n      \"total_price\": \"28182\"\n    }\n  ],\n  \"subtotal\": \"28182\",\n  \"tax\": \"2818\",\n  \"payment_method\": \"cash\"\n}"
+}

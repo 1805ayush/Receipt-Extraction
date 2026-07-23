@@ -1,0 +1,135 @@
+{
+  "doc_id": "synth_us_d1_904647469",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Harbor Fuel & Go",
+    "store_address": "3305 Twin Oaks Rd",
+    "store_phone": "(427) 332-9162",
+    "date": "2025-05-17",
+    "time": "11:05:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "AA Batteries 4pk",
+        "quantity": "1",
+        "unit_price": "6.29",
+        "total_price": "6.29"
+      },
+      {
+        "name": "Sourdough Loaf",
+        "quantity": "1",
+        "unit_price": "6.50",
+        "total_price": "6.50"
+      },
+      {
+        "name": "Paper Towels",
+        "quantity": "2",
+        "unit_price": "6.34",
+        "total_price": "12.68"
+      },
+      {
+        "name": "Whole Milk 1gal",
+        "quantity": "1",
+        "unit_price": "4.06",
+        "total_price": "4.06"
+      },
+      {
+        "name": "Cheddar 8oz",
+        "quantity": "3",
+        "unit_price": "4.55",
+        "total_price": "13.65"
+      },
+      {
+        "name": "Turkey Sandwich",
+        "quantity": "1",
+        "unit_price": "9.30",
+        "total_price": "9.30"
+      },
+      {
+        "name": "AA Batteries 4pk",
+        "quantity": "2",
+        "unit_price": "5.95",
+        "total_price": "11.90"
+      },
+      {
+        "name": "Bananas /lb",
+        "quantity": "3",
+        "unit_price": "0.57",
+        "total_price": "1.71"
+      }
+    ],
+    "subtotal": "66.09",
+    "tax": "5.45",
+    "service_charge": null,
+    "discount": null,
+    "total": "71.54",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Harbor Fuel & Go",
+      "total": "71.54",
+      "store_address": "3305 Twin Oaks Rd",
+      "store_phone": "(427) 332-9162",
+      "date": "2025-05-17",
+      "time": "11:05",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "AA Batteries 4pk",
+          "quantity": 1,
+          "unit_price": "6.29",
+          "total_price": "6.29"
+        },
+        {
+          "name": "Sourdough Loaf",
+          "quantity": 1,
+          "unit_price": "6.50",
+          "total_price": "6.50"
+        },
+        {
+          "name": "Paper Towels",
+          "quantity": 2,
+          "unit_price": "6.34",
+          "total_price": "12.68"
+        },
+        {
+          "name": "Whole Milk 1gal",
+          "quantity": 1,
+          "unit_price": "4.06",
+          "total_price": "4.06"
+        },
+        {
+          "name": "Cheddar 8oz",
+          "quantity": 3,
+          "unit_price": "4.55",
+          "total_price": "13.65"
+        },
+        {
+          "name": "Turkey Sandwich",
+          "quantity": 1,
+          "unit_price": "9.30",
+          "total_price": "9.30"
+        },
+        {
+          "name": "AA Batteries 4pk",
+          "quantity": 2,
+          "unit_price": "5.95",
+          "total_price": "11.90"
+        },
+        {
+          "name": "Bananas /lb",
+          "quantity": 3,
+          "unit_price": "0.57",
+          "total_price": "1.71"
+        }
+      ],
+      "subtotal": "66.09",
+      "tax": "5.45",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Harbor Fuel & Go\",\n  \"total\": \"71.54\",\n  \"store_address\": \"3305 Twin Oaks Rd\",\n  \"store_phone\": \"(427) 332-9162\",\n  \"date\": \"2025-05-17\",\n  \"time\": \"11:05\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"AA Batteries 4pk\",\n      \"quantity\": 1,\n      \"unit_price\": \"6.29\",\n      \"total_price\": \"6.29\"\n    },\n    {\n      \"name\": \"Sourdough Loaf\",\n      \"quantity\": 1,\n      \"unit_price\": \"6.50\",\n      \"total_price\": \"6.50\"\n    },\n    {\n      \"name\": \"Paper Towels\",\n      \"quantity\": 2,\n      \"unit_price\": \"6.34\",\n      \"total_price\": \"12.68\"\n    },\n    {\n      \"name\": \"Whole Milk 1gal\",\n      \"quantity\": 1,\n      \"unit_price\": \"4.06\",\n      \"total_price\": \"4.06\"\n    },\n    {\n      \"name\": \"Cheddar 8oz\",\n      \"quantity\": 3,\n      \"unit_price\": \"4.55\",\n      \"total_price\": \"13.65\"\n    },\n    {\n      \"name\": \"Turkey Sandwich\",\n      \"quantity\": 1,\n      \"unit_price\": \"9.30\",\n      \"total_price\": \"9.30\"\n    },\n    {\n      \"name\": \"AA Batteries 4pk\",\n      \"quantity\": 2,\n      \"unit_price\": \"5.95\",\n      \"total_price\": \"11.90\"\n    },\n    {\n      \"name\": \"Bananas /lb\",\n      \"quantity\": 3,\n      \"unit_price\": \"0.57\",\n      \"total_price\": \"1.71\"\n    }\n  ],\n  \"subtotal\": \"66.09\",\n  \"tax\": \"5.45\",\n  \"payment_method\": \"card\"\n}"
+}

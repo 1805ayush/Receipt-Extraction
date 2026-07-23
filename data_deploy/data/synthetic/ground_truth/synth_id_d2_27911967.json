@@ -1,0 +1,22 @@
+{
+  "store_name": "Sate Khas Senayan",
+  "store_address": "Jl. Raya Ubud No.44",
+  "store_phone": "00655218446",
+  "date": "2024-12-20",
+  "time": "15:12",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Kerupuk",
+      "quantity": "1",
+      "unit_price": "6780",
+      "total_price": "6780"
+    }
+  ],
+  "subtotal": "6780",
+  "tax": "678",
+  "service_charge": "339",
+  "discount": null,
+  "total": "7797",
+  "payment_method": "mobile"
+}

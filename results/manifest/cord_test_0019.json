@@ -1,0 +1,55 @@
+{
+  "doc_id": "cord_test_0019",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "AMBUSH",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "USD",
+    "items": [
+      {
+        "name": "AMBUSH DBL CHS",
+        "quantity": "4",
+        "unit_price": null,
+        "total_price": "60000"
+      },
+      {
+        "name": "AMBUSH CHS BUR",
+        "quantity": "10",
+        "unit_price": null,
+        "total_price": "100000"
+      }
+    ],
+    "subtotal": "160000",
+    "tax": "16000",
+    "service_charge": null,
+    "discount": null,
+    "total": "176000",
+    "payment_method": "unknown"
+  },
+  "raw_samples": [
+    {
+      "store_name": "AMBUSH",
+      "total": "176000",
+      "items": [
+        {
+          "name": "AMBUSH DBL CHS",
+          "quantity": "4",
+          "total_price": "60000"
+        },
+        {
+          "name": "AMBUSH CHS BUR",
+          "quantity": "10",
+          "total_price": "100000"
+        }
+      ],
+      "subtotal": "160000",
+      "tax": "16000"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"AMBUSH\",\n  \"total\": \"176000\",\n  \"items\": [\n    {\n      \"name\": \"AMBUSH DBL CHS\",\n      \"quantity\": \"4\",\n      \"total_price\": \"60000\"\n    },\n    {\n      \"name\": \"AMBUSH CHS BUR\",\n      \"quantity\": \"10\",\n      \"total_price\": \"100000\"\n    }\n  ],\n  \"subtotal\": \"160000\",\n  \"tax\": \"16000\"\n}"
+}

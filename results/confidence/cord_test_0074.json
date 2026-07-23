@@ -1,0 +1,207 @@
+{
+  "doc_id": "cord_test_0074",
+  "doc_coverage": 1.0,
+  "doc_arith_ok": true,
+  "fields": [
+    {
+      "field": "store_name",
+      "value": "FISH & CO.",
+      "confidence": 0.5,
+      "signals": {
+        "arithmetic": null,
+        "omission": null,
+        "currency": null,
+        "doc_penalty": 0.0,
+        "combined_raw": null
+      },
+      "needs_review": false
+    },
+    {
+      "field": "store_address",
+      "value": null,
+      "confidence": 1.0,
+      "signals": {
+        "arithmetic": null,
+        "omission": 1.0,
+        "currency": null,
+        "doc_penalty": 0.0,
+        "combined_raw": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "field": "store_phone",
+      "value": null,
+      "confidence": 1.0,
+      "signals": {
+        "arithmetic": null,
+        "omission": 1.0,
+        "currency": null,
+        "doc_penalty": 0.0,
+        "combined_raw": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "field": "date",
+      "value": null,
+      "confidence": 1.0,
+      "signals": {
+        "arithmetic": null,
+        "omission": 1.0,
+        "currency": null,
+        "doc_penalty": 0.0,
+        "combined_raw": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "field": "time",
+      "value": null,
+      "confidence": 1.0,
+      "signals": {
+        "arithmetic": null,
+        "omission": 1.0,
+        "currency": null,
+        "doc_penalty": 0.0,
+        "combined_raw": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "field": "currency",
+      "value": "USD",
+      "confidence": 0.0030278807257224523,
+      "signals": {
+        "arithmetic": null,
+        "omission": null,
+        "currency": 0.0030278807257224523,
+        "doc_penalty": 0.0,
+        "combined_raw": 0.0030278807257224523
+      },
+      "needs_review": true
+    },
+    {
+      "field": "payment_method",
+      "value": "unknown",
+      "confidence": 0.5,
+      "signals": {
+        "arithmetic": null,
+        "omission": null,
+        "currency": null,
+        "doc_penalty": 0.0,
+        "combined_raw": null
+      },
+      "needs_review": false
+    },
+    {
+      "field": "subtotal",
+      "value": "278000",
+      "confidence": 1.0,
+      "signals": {
+        "arithmetic": 1.0,
+        "omission": null,
+        "currency": null,
+        "doc_penalty": 0.0,
+        "combined_raw": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "field": "tax",
+      "value": "30024",
+      "confidence": 1.0,
+      "signals": {
+        "arithmetic": 1.0,
+        "omission": null,
+        "currency": null,
+        "doc_penalty": 0.0,
+        "combined_raw": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "field": "service_charge",
+      "value": "22240",
+      "confidence": 1.0,
+      "signals": {
+        "arithmetic": 1.0,
+        "omission": null,
+        "currency": null,
+        "doc_penalty": 0.0,
+        "combined_raw": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "field": "discount",
+      "value": null,
+      "confidence": 0.97,
+      "signals": {
+        "arithmetic": 1.0,
+        "omission": 0.94,
+        "currency": null,
+        "doc_penalty": 0.0,
+        "combined_raw": 0.97
+      },
+      "needs_review": false
+    },
+    {
+      "field": "total",
+      "value": "330264",
+      "confidence": 1.0,
+      "signals": {
+        "arithmetic": 1.0,
+        "omission": null,
+        "currency": null,
+        "doc_penalty": 0.0,
+        "combined_raw": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "field": "items[0].total_price",
+      "value": "32000",
+      "confidence": 0.5,
+      "signals": {
+        "arithmetic": null,
+        "doc_penalty": 0.0,
+        "combined_raw": null
+      },
+      "needs_review": false
+    },
+    {
+      "field": "items[1].total_price",
+      "value": "32000",
+      "confidence": 0.5,
+      "signals": {
+        "arithmetic": null,
+        "doc_penalty": 0.0,
+        "combined_raw": null
+      },
+      "needs_review": false
+    },
+    {
+      "field": "items[2].total_price",
+      "value": "85000",
+      "confidence": 0.5,
+      "signals": {
+        "arithmetic": null,
+        "doc_penalty": 0.0,
+        "combined_raw": null
+      },
+      "needs_review": false
+    },
+    {
+      "field": "items[3].total_price",
+      "value": "129000",
+      "confidence": 0.5,
+      "signals": {
+        "arithmetic": null,
+        "doc_penalty": 0.0,
+        "combined_raw": null
+      },
+      "needs_review": false
+    }
+  ]
+}

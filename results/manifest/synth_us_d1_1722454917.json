@@ -1,0 +1,75 @@
+{
+  "doc_id": "synth_us_d1_1722454917",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "BLUE OAK GROCERY",
+    "store_address": "12 Market Square",
+    "store_phone": "(561) 604-3666",
+    "date": "2024-06-27",
+    "time": "09:41:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "AA Batteries 4pk",
+        "quantity": "1",
+        "unit_price": "6.78",
+        "total_price": "6.78"
+      },
+      {
+        "name": "Bananas /lb",
+        "quantity": "2",
+        "unit_price": "0.74",
+        "total_price": "1.48"
+      },
+      {
+        "name": "Ground Coffee 12oz",
+        "quantity": "3",
+        "unit_price": "11.69",
+        "total_price": "35.07"
+      }
+    ],
+    "subtotal": "43.33",
+    "tax": "3.57",
+    "service_charge": null,
+    "discount": null,
+    "total": "46.90",
+    "payment_method": "mobile"
+  },
+  "raw_samples": [
+    {
+      "store_name": "BLUE OAK GROCERY",
+      "total": "46.90",
+      "store_address": "12 Market Square",
+      "store_phone": "(561) 604-3666",
+      "date": "2024-06-27",
+      "time": "09:41",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "AA Batteries 4pk",
+          "quantity": 1,
+          "unit_price": "6.78",
+          "total_price": "6.78"
+        },
+        {
+          "name": "Bananas /lb",
+          "quantity": 2,
+          "unit_price": "0.74",
+          "total_price": "1.48"
+        },
+        {
+          "name": "Ground Coffee 12oz",
+          "quantity": 3,
+          "unit_price": "11.69",
+          "total_price": "35.07"
+        }
+      ],
+      "subtotal": "43.33",
+      "tax": "3.57",
+      "payment_method": "mobile"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"BLUE OAK GROCERY\",\n  \"total\": \"46.90\",\n  \"store_address\": \"12 Market Square\",\n  \"store_phone\": \"(561) 604-3666\",\n  \"date\": \"2024-06-27\",\n  \"time\": \"09:41\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"AA Batteries 4pk\",\n      \"quantity\": 1,\n      \"unit_price\": \"6.78\",\n      \"total_price\": \"6.78\"\n    },\n    {\n      \"name\": \"Bananas /lb\",\n      \"quantity\": 2,\n      \"unit_price\": \"0.74\",\n      \"total_price\": \"1.48\"\n    },\n    {\n      \"name\": \"Ground Coffee 12oz\",\n      \"quantity\": 3,\n      \"unit_price\": \"11.69\",\n      \"total_price\": \"35.07\"\n    }\n  ],\n  \"subtotal\": \"43.33\",\n  \"tax\": \"3.57\",\n  \"payment_method\": \"mobile\"\n}"
+}

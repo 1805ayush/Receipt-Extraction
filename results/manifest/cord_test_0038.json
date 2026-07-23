@@ -1,0 +1,186 @@
+{
+  "doc_id": "cord_test_0038",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Paradise Dynasty",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "USD",
+    "items": [
+      {
+        "name": "XLB Org Pork 10x",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "78000"
+      },
+      {
+        "name": "Sicito Babi",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "65000"
+      },
+      {
+        "name": "Hotplate Tahu",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "58000"
+      },
+      {
+        "name": "DF Fish Fillet Garlc",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "108000"
+      },
+      {
+        "name": "LM Pork Belly",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "88000"
+      },
+      {
+        "name": "Siew Mai",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "38800"
+      },
+      {
+        "name": "Kwan Yin Cup",
+        "quantity": "5",
+        "unit_price": null,
+        "total_price": "50000"
+      },
+      {
+        "name": "Herbal Jelly",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "38000"
+      },
+      {
+        "name": "Onde-Onde",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "38000"
+      }
+    ],
+    "subtotal": "561800",
+    "tax": "60394",
+    "service_charge": "42135",
+    "discount": null,
+    "total": "664329",
+    "payment_method": "unknown"
+  },
+  "raw_samples": [
+    {
+      "total": "664329",
+      "items": [
+        {
+          "name": "XLB Org Pork 10x",
+          "quantity": 1,
+          "total_price": "78000"
+        },
+        {
+          "name": "Sicito Babi",
+          "quantity": 1,
+          "total_price": "65000"
+        },
+        {
+          "name": "Hotplate Tahu",
+          "quantity": 1,
+          "total_price": "58000"
+        },
+        {
+          "name": "DF Fish Fillet Garlc",
+          "quantity": 1,
+          "total_price": "108000"
+        },
+        {
+          "name": "LM Pork Belly",
+          "quantity": 1,
+          "total_price": "88000"
+        },
+        {
+          "name": "Siew Mai",
+          "quantity": 1,
+          "total_price": "38800"
+        },
+        {
+          "name": "Kwan Yin Cup",
+          "quantity": 5,
+          "total_price": "50000"
+        },
+        {
+          "name": "Herbal Jelly",
+          "quantity": 1,
+          "total_price": "38000"
+        },
+        {
+          "name": "Onde-Onde",
+          "quantity": 1,
+          "total_price": "38000"
+        }
+      ],
+      "subtotal": "561800",
+      "service_charge": "42135",
+      "tax": "60394"
+    },
+    {
+      "store_name": "Paradise Dynasty",
+      "total": "664329",
+      "items": [
+        {
+          "name": "XLB Org Pork 10x",
+          "quantity": 1,
+          "total_price": "78000"
+        },
+        {
+          "name": "Sicito Babi",
+          "quantity": 1,
+          "total_price": "65000"
+        },
+        {
+          "name": "Hotplate Tahu",
+          "quantity": 1,
+          "total_price": "58000"
+        },
+        {
+          "name": "DF Fish Fillet Garlc",
+          "quantity": 1,
+          "total_price": "108000"
+        },
+        {
+          "name": "LM Pork Belly",
+          "quantity": 1,
+          "total_price": "88000"
+        },
+        {
+          "name": "Siew Mai",
+          "quantity": 1,
+          "total_price": "38800"
+        },
+        {
+          "name": "Kwan Yin Cup",
+          "quantity": 5,
+          "total_price": "50000"
+        },
+        {
+          "name": "Herbal Jelly",
+          "quantity": 1,
+          "total_price": "38000"
+        },
+        {
+          "name": "Onde-Onde",
+          "quantity": 1,
+          "total_price": "38000"
+        }
+      ],
+      "subtotal": "561800",
+      "service_charge": "42135",
+      "tax": "60394"
+    }
+  ],
+  "attempts": 1,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Paradise Dynasty\",\n  \"total\": \"664329\",\n  \"items\": [\n    {\n      \"name\": \"XLB Org Pork 10x\",\n      \"quantity\": 1,\n      \"total_price\": \"78000\"\n    },\n    {\n      \"name\": \"Sicito Babi\",\n      \"quantity\": 1,\n      \"total_price\": \"65000\"\n    },\n    {\n      \"name\": \"Hotplate Tahu\",\n      \"quantity\": 1,\n      \"total_price\": \"58000\"\n    },\n    {\n      \"name\": \"DF Fish Fillet Garlc\",\n      \"quantity\": 1,\n      \"total_price\": \"108000\"\n    },\n    {\n      \"name\": \"LM Pork Belly\",\n      \"quantity\": 1,\n      \"total_price\": \"88000\"\n    },\n    {\n      \"name\": \"Siew Mai\",\n      \"quantity\": 1,\n      \"total_price\": \"38800\"\n    },\n    {\n      \"name\": \"Kwan Yin Cup\",\n      \"quantity\": 5,\n      \"total_price\": \"50000\"\n    },\n    {\n      \"name\": \"Herbal Jelly\",\n      \"quantity\": 1,\n      \"total_price\": \"38000\"\n    },\n    {\n      \"name\": \"Onde-Onde\",\n      \"quantity\": 1,\n      \"total_price\": \"38000\"\n    }\n  ],\n  \"subtotal\": \"561800\",\n  \"service_charge\": \"42135\",\n  \"tax\": \"60394\"\n}"
+}

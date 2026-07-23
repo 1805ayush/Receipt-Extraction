@@ -1,0 +1,52 @@
+{
+  "store_name": "The Daily Grind",
+  "store_address": "1420 Magnolia Ave",
+  "store_phone": "(354) 617-6386",
+  "date": "2024-12-22",
+  "time": "20:54",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Cold Brew 16oz",
+      "quantity": "1",
+      "unit_price": "5.15",
+      "total_price": "5.15"
+    },
+    {
+      "name": "Bananas /lb",
+      "quantity": "2",
+      "unit_price": "0.72",
+      "total_price": "1.44"
+    },
+    {
+      "name": "Sourdough Loaf",
+      "quantity": "1",
+      "unit_price": "6.19",
+      "total_price": "6.19"
+    },
+    {
+      "name": "Cheddar 8oz",
+      "quantity": "1",
+      "unit_price": "5.39",
+      "total_price": "5.39"
+    },
+    {
+      "name": "Whole Milk 1gal",
+      "quantity": "2",
+      "unit_price": "4.45",
+      "total_price": "8.90"
+    },
+    {
+      "name": "Whole Milk 1gal",
+      "quantity": "1",
+      "unit_price": "3.88",
+      "total_price": "3.88"
+    }
+  ],
+  "subtotal": "30.95",
+  "tax": "2.55",
+  "service_charge": null,
+  "discount": null,
+  "total": "33.50",
+  "payment_method": "card"
+}

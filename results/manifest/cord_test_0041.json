@@ -1,0 +1,180 @@
+{
+  "doc_id": "cord_test_0041",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "The Garden",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Chicken Maryland",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "47619.00"
+      },
+      {
+        "name": "Cappucino (Hot/Iced)",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "30303.00"
+      },
+      {
+        "name": "Naga Lychee Juice",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "34632.00"
+      },
+      {
+        "name": "Cafe Latte",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "30303.00"
+      },
+      {
+        "name": "Hot Chocolate Marshmallo",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "30303.00"
+      },
+      {
+        "name": "Chicken Cesar Salad",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "43290.00"
+      },
+      {
+        "name": "Mineral Water",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "12987.00"
+      },
+      {
+        "name": "Mineral Water",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "12987.00"
+      },
+      {
+        "name": "Lychee/Peach/Lemon/Mango",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "25974.00"
+      },
+      {
+        "name": "Chicken Maryland",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "47619.00"
+      }
+    ],
+    "subtotal": "316017.00",
+    "tax": null,
+    "service_charge": "48982.68",
+    "discount": null,
+    "total": "365000.00",
+    "payment_method": "unknown"
+  },
+  "raw_samples": [
+    {
+      "total": "365000.00",
+      "items": [
+        {
+          "name": "Chicken Maryland",
+          "total_price": "47619.00"
+        },
+        {
+          "name": "Cappucino (Hot/Iced)",
+          "total_price": "30303.00"
+        },
+        {
+          "name": "Naga Lychee Juice",
+          "total_price": "34632.00"
+        },
+        {
+          "name": "Cafe Latte",
+          "total_price": "30303.00"
+        },
+        {
+          "name": "Hot Chocolate Marshmallo",
+          "total_price": "30303.00"
+        },
+        {
+          "name": "Chicken Cesar Salad",
+          "total_price": "43290.00"
+        },
+        {
+          "name": "Mineral Water",
+          "total_price": "12987.00"
+        },
+        {
+          "name": "Mineral Water",
+          "total_price": "12987.00"
+        },
+        {
+          "name": "Lychee/Peach/Lemon/Mango",
+          "total_price": "25974.00"
+        },
+        {
+          "name": "Chicken Maryland",
+          "total_price": "47619.00"
+        }
+      ],
+      "subtotal": "316017.00",
+      "service_charge": "48982.68"
+    },
+    {
+      "store_name": "The Garden",
+      "total": "365000.00",
+      "items": [
+        {
+          "name": "Chicken Maryland",
+          "total_price": "47619.00"
+        },
+        {
+          "name": "Cappucino (Hot/Iced)",
+          "total_price": "30303.00"
+        },
+        {
+          "name": "Naga Lychee Juice",
+          "total_price": "34632.00"
+        },
+        {
+          "name": "Cafe Latte",
+          "total_price": "30303.00"
+        },
+        {
+          "name": "Hot Chocolate Marshmallo",
+          "total_price": "30303.00"
+        },
+        {
+          "name": "Chicken Cesar Salad",
+          "total_price": "43290.00"
+        },
+        {
+          "name": "Mineral Water",
+          "total_price": "12987.00"
+        },
+        {
+          "name": "Mineral Water",
+          "total_price": "12987.00"
+        },
+        {
+          "name": "Lychee/Peach/Lemon/Mango",
+          "total_price": "25974.00"
+        },
+        {
+          "name": "Chicken Maryland",
+          "total_price": "47619.00"
+        }
+      ],
+      "subtotal": "316017.00",
+      "service_charge": "48982.68"
+    }
+  ],
+  "attempts": 1,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"The Garden\",\n  \"total\": \"365000.00\",\n  \"items\": [\n    {\n      \"name\": \"Chicken Maryland\",\n      \"total_price\": \"47619.00\"\n    },\n    {\n      \"name\": \"Cappucino (Hot/Iced)\",\n      \"total_price\": \"30303.00\"\n    },\n    {\n      \"name\": \"Naga Lychee Juice\",\n      \"total_price\": \"34632.00\"\n    },\n    {\n      \"name\": \"Cafe Latte\",\n      \"total_price\": \"30303.00\"\n    },\n    {\n      \"name\": \"Hot Chocolate Marshmallo\",\n      \"total_price\": \"30303.00\"\n    },\n    {\n      \"name\": \"Chicken Cesar Salad\",\n      \"total_price\": \"43290.00\"\n    },\n    {\n      \"name\": \"Mineral Water\",\n      \"total_price\": \"12987.00\"\n    },\n    {\n      \"name\": \"Mineral Water\",\n      \"total_price\": \"12987.00\"\n    },\n    {\n      \"name\": \"Lychee/Peach/Lemon/Mango\",\n      \"total_price\": \"25974.00\"\n    },\n    {\n      \"name\": \"Chicken Maryland\",\n      \"total_price\": \"47619.00\"\n    }\n  ],\n  \"subtotal\": \"316017.00\",\n  \"service_charge\": \"48982.68\"\n}"
+}

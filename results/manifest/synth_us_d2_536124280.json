@@ -1,0 +1,76 @@
+{
+  "doc_id": "synth_us_d2_536124280",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "PORT CITY HARDWARE",
+    "store_address": "3305 Twin Oaks Rd",
+    "store_phone": "(956) 619-8053",
+    "date": "2024-02-21",
+    "time": "11:56:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Sourdough Loaf",
+        "quantity": "1",
+        "unit_price": "6.02",
+        "total_price": "6.02"
+      },
+      {
+        "name": "Ground Coffee 12oz",
+        "quantity": "2",
+        "unit_price": "11.29",
+        "total_price": "22.58"
+      },
+      {
+        "name": "Sourdough Loaf",
+        "quantity": "2",
+        "unit_price": "5.71",
+        "total_price": "11.42"
+      }
+    ],
+    "subtotal": "40.02",
+    "tax": "3.30",
+    "service_charge": null,
+    "discount": "4.00",
+    "total": "39.32",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "PORT CITY HARDWARE",
+      "total": "39.32",
+      "store_address": "3305 Twin Oaks Rd",
+      "store_phone": "(956) 619-8053",
+      "date": "2024-02-21",
+      "time": "11:56",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Sourdough Loaf",
+          "quantity": 1,
+          "unit_price": "6.02",
+          "total_price": "6.02"
+        },
+        {
+          "name": "Ground Coffee 12oz",
+          "quantity": 2,
+          "unit_price": "11.29",
+          "total_price": "22.58"
+        },
+        {
+          "name": "Sourdough Loaf",
+          "quantity": 2,
+          "unit_price": "5.71",
+          "total_price": "11.42"
+        }
+      ],
+      "subtotal": "40.02",
+      "tax": "3.30",
+      "discount": "4.00",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"PORT CITY HARDWARE\",\n  \"total\": \"39.32\",\n  \"store_address\": \"3305 Twin Oaks Rd\",\n  \"store_phone\": \"(956) 619-8053\",\n  \"date\": \"2024-02-21\",\n  \"time\": \"11:56\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Sourdough Loaf\",\n      \"quantity\": 1,\n      \"unit_price\": \"6.02\",\n      \"total_price\": \"6.02\"\n    },\n    {\n      \"name\": \"Ground Coffee 12oz\",\n      \"quantity\": 2,\n      \"unit_price\": \"11.29\",\n      \"total_price\": \"22.58\"\n    },\n    {\n      \"name\": \"Sourdough Loaf\",\n      \"quantity\": 2,\n      \"unit_price\": \"5.71\",\n      \"total_price\": \"11.42\"\n    }\n  ],\n  \"subtotal\": \"40.02\",\n  \"tax\": \"3.30\",\n  \"discount\": \"4.00\",\n  \"payment_method\": \"card\"\n}"
+}

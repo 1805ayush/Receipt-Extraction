@@ -1,0 +1,58 @@
+{
+  "store_name": "PORT CITY HARDWARE",
+  "store_address": "88 Harbor St",
+  "store_phone": "(368) 360-8521",
+  "date": "2024-02-29",
+  "time": "12:41",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Turkey Sandwich",
+      "quantity": "1",
+      "unit_price": "9.53",
+      "total_price": "9.53"
+    },
+    {
+      "name": "Sourdough Loaf",
+      "quantity": "2",
+      "unit_price": "4.01",
+      "total_price": "8.02"
+    },
+    {
+      "name": "AA Batteries 4pk",
+      "quantity": "1",
+      "unit_price": "5.60",
+      "total_price": "5.60"
+    },
+    {
+      "name": "Paper Towels",
+      "quantity": "1",
+      "unit_price": "8.07",
+      "total_price": "8.07"
+    },
+    {
+      "name": "Turkey Sandwich",
+      "quantity": "1",
+      "unit_price": "8.81",
+      "total_price": "8.81"
+    },
+    {
+      "name": "Whole Milk 1gal",
+      "quantity": "1",
+      "unit_price": "4.29",
+      "total_price": "4.29"
+    },
+    {
+      "name": "Sparkling Water 6pk",
+      "quantity": "1",
+      "unit_price": "5.77",
+      "total_price": "5.77"
+    }
+  ],
+  "subtotal": "50.09",
+  "tax": "4.13",
+  "service_charge": null,
+  "discount": null,
+  "total": "54.22",
+  "payment_method": "cash"
+}

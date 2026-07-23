@@ -1,0 +1,100 @@
+{
+  "doc_id": "synth_id_d1_2090237817",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Toko Sembako Makmur",
+    "store_address": "Jl. Gajah Mada No.20",
+    "store_phone": "03025297686",
+    "date": "2024-06-19",
+    "time": "14:39:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Kerupuk",
+        "quantity": "3",
+        "unit_price": "3455",
+        "total_price": "10365"
+      },
+      {
+        "name": "Ayam Bakar",
+        "quantity": "1",
+        "unit_price": "54578",
+        "total_price": "54578"
+      },
+      {
+        "name": "Gado-Gado",
+        "quantity": "1",
+        "unit_price": "22356",
+        "total_price": "22356"
+      },
+      {
+        "name": "Kerupuk",
+        "quantity": "2",
+        "unit_price": "5223",
+        "total_price": "10446"
+      },
+      {
+        "name": "Kopi Susu",
+        "quantity": "3",
+        "unit_price": "22071",
+        "total_price": "66213"
+      }
+    ],
+    "subtotal": "163958",
+    "tax": "16396",
+    "service_charge": "8198",
+    "discount": null,
+    "total": "188552",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Toko Sembako Makmur",
+      "total": "188552",
+      "store_address": "Jl. Gajah Mada No.20",
+      "store_phone": "03025297686",
+      "date": "2024-06-19",
+      "time": "14:39",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Kerupuk",
+          "quantity": 3,
+          "unit_price": "3455",
+          "total_price": "10365"
+        },
+        {
+          "name": "Ayam Bakar",
+          "quantity": 1,
+          "unit_price": "54578",
+          "total_price": "54578"
+        },
+        {
+          "name": "Gado-Gado",
+          "quantity": 1,
+          "unit_price": "22356",
+          "total_price": "22356"
+        },
+        {
+          "name": "Kerupuk",
+          "quantity": 2,
+          "unit_price": "5223",
+          "total_price": "10446"
+        },
+        {
+          "name": "Kopi Susu",
+          "quantity": 3,
+          "unit_price": "22071",
+          "total_price": "66213"
+        }
+      ],
+      "subtotal": "163958",
+      "tax": "16396",
+      "service_charge": "8198",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Toko Sembako Makmur\",\n  \"total\": \"188552\",\n  \"store_address\": \"Jl. Gajah Mada No.20\",\n  \"store_phone\": \"03025297686\",\n  \"date\": \"2024-06-19\",\n  \"time\": \"14:39\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Kerupuk\",\n      \"quantity\": 3,\n      \"unit_price\": \"3455\",\n      \"total_price\": \"10365\"\n    },\n    {\n      \"name\": \"Ayam Bakar\",\n      \"quantity\": 1,\n      \"unit_price\": \"54578\",\n      \"total_price\": \"54578\"\n    },\n    {\n      \"name\": \"Gado-Gado\",\n      \"quantity\": 1,\n      \"unit_price\": \"22356\",\n      \"total_price\": \"22356\"\n    },\n    {\n      \"name\": \"Kerupuk\",\n      \"quantity\": 2,\n      \"unit_price\": \"5223\",\n      \"total_price\": \"10446\"\n    },\n    {\n      \"name\": \"Kopi Susu\",\n      \"quantity\": 3,\n      \"unit_price\": \"22071\",\n      \"total_price\": \"66213\"\n    }\n  ],\n  \"subtotal\": \"163958\",\n  \"tax\": \"16396\",\n  \"service_charge\": \"8198\",\n  \"payment_method\": \"card\"\n}"
+}

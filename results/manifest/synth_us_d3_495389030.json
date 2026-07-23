@@ -1,0 +1,88 @@
+{
+  "doc_id": "synth_us_d3_495389030",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Corner Market",
+    "store_address": "12 Market Square",
+    "store_phone": "(524) 400-6732",
+    "date": "2025-02-05",
+    "time": "10:13:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Sparkling Water 6pk",
+        "quantity": "3",
+        "unit_price": "4.83",
+        "total_price": "14.49"
+      },
+      {
+        "name": "Paper Towels",
+        "quantity": "3",
+        "unit_price": "9.64",
+        "total_price": "28.92"
+      },
+      {
+        "name": "AA Batteries 4pk",
+        "quantity": "3",
+        "unit_price": "6.50",
+        "total_price": "19.50"
+      },
+      {
+        "name": "Dish Soap",
+        "quantity": "1",
+        "unit_price": "4.03",
+        "total_price": "4.03"
+      }
+    ],
+    "subtotal": "66.94",
+    "tax": "5.52",
+    "service_charge": null,
+    "discount": "3.35",
+    "total": "69.11",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Corner Market",
+      "store_address": "12 Market Square",
+      "store_phone": "(524) 400-6732",
+      "date": "2025-02-05",
+      "time": "10:13",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Sparkling Water 6pk",
+          "quantity": 3,
+          "unit_price": "4.83",
+          "total_price": "14.49"
+        },
+        {
+          "name": "Paper Towels",
+          "quantity": 3,
+          "unit_price": "9.64",
+          "total_price": "28.92"
+        },
+        {
+          "name": "AA Batteries 4pk",
+          "quantity": 3,
+          "unit_price": "6.50",
+          "total_price": "19.50"
+        },
+        {
+          "name": "Dish Soap",
+          "quantity": 1,
+          "unit_price": "4.03",
+          "total_price": "4.03"
+        }
+      ],
+      "subtotal": "66.94",
+      "tax": "5.52",
+      "discount": "3.35",
+      "total": "69.11",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Corner Market\",\n  \"store_address\": \"12 Market Square\",\n  \"store_phone\": \"(524) 400-6732\",\n  \"date\": \"2025-02-05\",\n  \"time\": \"10:13\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Sparkling Water 6pk\",\n      \"quantity\": 3,\n      \"unit_price\": \"4.83\",\n      \"total_price\": \"14.49\"\n    },\n    {\n      \"name\": \"Paper Towels\",\n      \"quantity\": 3,\n      \"unit_price\": \"9.64\",\n      \"total_price\": \"28.92\"\n    },\n    {\n      \"name\": \"AA Batteries 4pk\",\n      \"quantity\": 3,\n      \"unit_price\": \"6.50\",\n      \"total_price\": \"19.50\"\n    },\n    {\n      \"name\": \"Dish Soap\",\n      \"quantity\": 1,\n      \"unit_price\": \"4.03\",\n      \"total_price\": \"4.03\"\n    }\n  ],\n  \"subtotal\": \"66.94\",\n  \"tax\": \"5.52\",\n  \"discount\": \"3.35\",\n  \"total\": \"69.11\",\n  \"payment_method\": \"card\"\n}"
+}

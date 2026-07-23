@@ -1,0 +1,46 @@
+{
+  "doc_id": "cord_test_0010",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Auntie Anne's",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "CINNAMON SUGAR",
+        "quantity": "1",
+        "unit_price": "17000",
+        "total_price": "17000"
+      }
+    ],
+    "subtotal": "17000",
+    "tax": null,
+    "service_charge": null,
+    "discount": null,
+    "total": "17000",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Auntie Anne's",
+      "total": "17000",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "CINNAMON SUGAR",
+          "quantity": 1,
+          "unit_price": "17000",
+          "total_price": "17000"
+        }
+      ],
+      "subtotal": "17000",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Auntie Anne's\",\n  \"total\": \"17000\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"CINNAMON SUGAR\",\n      \"quantity\": 1,\n      \"unit_price\": \"17000\",\n      \"total_price\": \"17000\"\n    }\n  ],\n  \"subtotal\": \"17000\",\n  \"payment_method\": \"cash\"\n}"
+}

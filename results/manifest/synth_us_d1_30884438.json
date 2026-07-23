@@ -1,0 +1,51 @@
+{
+  "doc_id": "synth_us_d1_30884438",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "PORT CITY HARDWARE",
+    "store_address": "1420 Magnolia Ave",
+    "store_phone": "(266) 589-4700",
+    "date": "2024-12-05",
+    "time": "11:20:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Trail Mix",
+        "quantity": "1",
+        "unit_price": "6.13",
+        "total_price": "6.13"
+      }
+    ],
+    "subtotal": "6.13",
+    "tax": "0.51",
+    "service_charge": null,
+    "discount": null,
+    "total": "6.64",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "PORT CITY HARDWARE",
+      "total": "6.64",
+      "store_address": "1420 Magnolia Ave",
+      "store_phone": "(266) 589-4700",
+      "date": "2024-12-05",
+      "time": "11:20",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Trail Mix",
+          "quantity": 1,
+          "unit_price": "6.13",
+          "total_price": "6.13"
+        }
+      ],
+      "subtotal": "6.13",
+      "tax": "0.51",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"PORT CITY HARDWARE\",\n  \"total\": \"6.64\",\n  \"store_address\": \"1420 Magnolia Ave\",\n  \"store_phone\": \"(266) 589-4700\",\n  \"date\": \"2024-12-05\",\n  \"time\": \"11:20\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Trail Mix\",\n      \"quantity\": 1,\n      \"unit_price\": \"6.13\",\n      \"total_price\": \"6.13\"\n    }\n  ],\n  \"subtotal\": \"6.13\",\n  \"tax\": \"0.51\",\n  \"payment_method\": \"card\"\n}"
+}

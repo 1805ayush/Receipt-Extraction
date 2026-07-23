@@ -1,0 +1,56 @@
+{
+  "doc_id": "cord_test_0089",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Shihlin Taiwan Street Snacks",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "USD",
+    "items": [
+      {
+        "name": "XXL Crispy Chicken",
+        "quantity": "1",
+        "unit_price": "40000",
+        "total_price": "40000"
+      },
+      {
+        "name": "-Pedas sedikit",
+        "quantity": "1",
+        "unit_price": "0",
+        "total_price": "0"
+      }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "service_charge": null,
+    "discount": null,
+    "total": "40000",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Shihlin Taiwan Street Snacks",
+      "total": "40000",
+      "items": [
+        {
+          "name": "XXL Crispy Chicken",
+          "quantity": 1,
+          "unit_price": "40000",
+          "total_price": "40000"
+        },
+        {
+          "name": "-Pedas sedikit",
+          "quantity": 1,
+          "unit_price": "0",
+          "total_price": "0"
+        }
+      ],
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Shihlin Taiwan Street Snacks\",\n  \"total\": \"40000\",\n  \"items\": [\n    {\n      \"name\": \"XXL Crispy Chicken\",\n      \"quantity\": 1,\n      \"unit_price\": \"40000\",\n      \"total_price\": \"40000\"\n    },\n    {\n      \"name\": \"-Pedas sedikit\",\n      \"quantity\": 1,\n      \"unit_price\": \"0\",\n      \"total_price\": \"0\"\n    }\n  ],\n  \"payment_method\": \"cash\"\n}"
+}

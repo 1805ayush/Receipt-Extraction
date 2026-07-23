@@ -1,0 +1,22 @@
+{
+  "store_name": "WARUNG BALI SARI",
+  "store_address": "Jl. Sudirman Kav.5",
+  "store_phone": "07095924477",
+  "date": "2024-02-01",
+  "time": "10:37",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Es Teh Manis",
+      "quantity": "1",
+      "unit_price": "9496",
+      "total_price": "9496"
+    }
+  ],
+  "subtotal": "9496",
+  "tax": "950",
+  "service_charge": "475",
+  "discount": null,
+  "total": "10921",
+  "payment_method": "card"
+}

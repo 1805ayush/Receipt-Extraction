@@ -1,0 +1,112 @@
+{
+  "doc_id": "synth_id_d1_1525876051",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "BAKMI GADJAH MADA",
+    "store_address": "Jl. Legian No.112",
+    "store_phone": "03527646698",
+    "date": "2024-12-15",
+    "time": "11:09:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Nasi Campur",
+        "quantity": "3",
+        "unit_price": "36234",
+        "total_price": "108702"
+      },
+      {
+        "name": "Nasi Campur",
+        "quantity": "2",
+        "unit_price": "36270",
+        "total_price": "72540"
+      },
+      {
+        "name": "Es Teh Manis",
+        "quantity": "2",
+        "unit_price": "12726",
+        "total_price": "25452"
+      },
+      {
+        "name": "Sate Ayam 10",
+        "quantity": "3",
+        "unit_price": "32459",
+        "total_price": "97377"
+      },
+      {
+        "name": "Es Teh Manis",
+        "quantity": "2",
+        "unit_price": "17247",
+        "total_price": "34494"
+      },
+      {
+        "name": "Ayam Bakar",
+        "quantity": "1",
+        "unit_price": "42883",
+        "total_price": "42883"
+      }
+    ],
+    "subtotal": "381448",
+    "tax": "38145",
+    "service_charge": "19072",
+    "discount": null,
+    "total": "438665",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "BAKMI GADJAH MADA",
+      "store_address": "Jl. Legian No.112",
+      "store_phone": "03527646698",
+      "date": "2024-12-15",
+      "time": "11:09",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Nasi Campur",
+          "quantity": 3,
+          "unit_price": "36234",
+          "total_price": "108702"
+        },
+        {
+          "name": "Nasi Campur",
+          "quantity": 2,
+          "unit_price": "36270",
+          "total_price": "72540"
+        },
+        {
+          "name": "Es Teh Manis",
+          "quantity": 2,
+          "unit_price": "12726",
+          "total_price": "25452"
+        },
+        {
+          "name": "Sate Ayam 10",
+          "quantity": 3,
+          "unit_price": "32459",
+          "total_price": "97377"
+        },
+        {
+          "name": "Es Teh Manis",
+          "quantity": 2,
+          "unit_price": "17247",
+          "total_price": "34494"
+        },
+        {
+          "name": "Ayam Bakar",
+          "quantity": 1,
+          "unit_price": "42883",
+          "total_price": "42883"
+        }
+      ],
+      "subtotal": "381448",
+      "tax": "38145",
+      "service_charge": "19072",
+      "total": "438665",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"BAKMI GADJAH MADA\",\n  \"store_address\": \"Jl. Legian No.112\",\n  \"store_phone\": \"03527646698\",\n  \"date\": \"2024-12-15\",\n  \"time\": \"11:09\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Nasi Campur\",\n      \"quantity\": 3,\n      \"unit_price\": \"36234\",\n      \"total_price\": \"108702\"\n    },\n    {\n      \"name\": \"Nasi Campur\",\n      \"quantity\": 2,\n      \"unit_price\": \"36270\",\n      \"total_price\": \"72540\"\n    },\n    {\n      \"name\": \"Es Teh Manis\",\n      \"quantity\": 2,\n      \"unit_price\": \"12726\",\n      \"total_price\": \"25452\"\n    },\n    {\n      \"name\": \"Sate Ayam 10\",\n      \"quantity\": 3,\n      \"unit_price\": \"32459\",\n      \"total_price\": \"97377\"\n    },\n    {\n      \"name\": \"Es Teh Manis\",\n      \"quantity\": 2,\n      \"unit_price\": \"17247\",\n      \"total_price\": \"34494\"\n    },\n    {\n      \"name\": \"Ayam Bakar\",\n      \"quantity\": 1,\n      \"unit_price\": \"42883\",\n      \"total_price\": \"42883\"\n    }\n  ],\n  \"subtotal\": \"381448\",\n  \"tax\": \"38145\",\n  \"service_charge\": \"19072\",\n  \"total\": \"438665\",\n  \"payment_method\": \"cash\"\n}"
+}

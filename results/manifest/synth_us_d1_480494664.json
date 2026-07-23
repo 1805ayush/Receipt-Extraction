@@ -1,0 +1,51 @@
+{
+  "doc_id": "synth_us_d1_480494664",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "RIVERSIDE DELI",
+    "store_address": "1420 Magnolia Ave",
+    "store_phone": "(404) 454-4673",
+    "date": "2024-03-10",
+    "time": "16:31:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Dish Soap",
+        "quantity": "1",
+        "unit_price": "2.97",
+        "total_price": "2.97"
+      }
+    ],
+    "subtotal": "2.97",
+    "tax": "0.25",
+    "service_charge": null,
+    "discount": null,
+    "total": "3.22",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "RIVERSIDE DELI",
+      "total": "3.22",
+      "store_address": "1420 Magnolia Ave",
+      "store_phone": "(404) 454-4673",
+      "date": "2024-03-10",
+      "time": "16:31",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Dish Soap",
+          "quantity": 1,
+          "unit_price": "2.97",
+          "total_price": "2.97"
+        }
+      ],
+      "subtotal": "2.97",
+      "tax": "0.25",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"RIVERSIDE DELI\",\n  \"total\": \"3.22\",\n  \"store_address\": \"1420 Magnolia Ave\",\n  \"store_phone\": \"(404) 454-4673\",\n  \"date\": \"2024-03-10\",\n  \"time\": \"16:31\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Dish Soap\",\n      \"quantity\": 1,\n      \"unit_price\": \"2.97\",\n      \"total_price\": \"2.97\"\n    }\n  ],\n  \"subtotal\": \"2.97\",\n  \"tax\": \"0.25\",\n  \"payment_method\": \"cash\"\n}"
+}

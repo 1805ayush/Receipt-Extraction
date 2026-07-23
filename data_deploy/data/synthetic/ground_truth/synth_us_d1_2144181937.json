@@ -1,0 +1,64 @@
+{
+  "store_name": "MAPLE & MAIN BOOKS",
+  "store_address": "88 Harbor St",
+  "store_phone": "(353) 909-1994",
+  "date": "2025-02-05",
+  "time": "21:49",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Cheddar 8oz",
+      "quantity": "1",
+      "unit_price": "3.68",
+      "total_price": "3.68"
+    },
+    {
+      "name": "Dish Soap",
+      "quantity": "1",
+      "unit_price": "3.05",
+      "total_price": "3.05"
+    },
+    {
+      "name": "Trail Mix",
+      "quantity": "1",
+      "unit_price": "6.25",
+      "total_price": "6.25"
+    },
+    {
+      "name": "Ground Coffee 12oz",
+      "quantity": "3",
+      "unit_price": "8.05",
+      "total_price": "24.15"
+    },
+    {
+      "name": "Sparkling Water 6pk",
+      "quantity": "1",
+      "unit_price": "5.62",
+      "total_price": "5.62"
+    },
+    {
+      "name": "Cold Brew 16oz",
+      "quantity": "1",
+      "unit_price": "4.81",
+      "total_price": "4.81"
+    },
+    {
+      "name": "Dish Soap",
+      "quantity": "2",
+      "unit_price": "3.64",
+      "total_price": "7.28"
+    },
+    {
+      "name": "Paper Towels",
+      "quantity": "2",
+      "unit_price": "6.39",
+      "total_price": "12.78"
+    }
+  ],
+  "subtotal": "67.62",
+  "tax": "5.58",
+  "service_charge": null,
+  "discount": null,
+  "total": "73.20",
+  "payment_method": "mobile"
+}

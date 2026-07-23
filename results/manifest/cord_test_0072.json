@@ -1,0 +1,46 @@
+{
+  "doc_id": "cord_test_0072",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "D'crepes",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Choco Devil",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "15909"
+      }
+    ],
+    "subtotal": "15909",
+    "tax": "1591",
+    "service_charge": null,
+    "discount": null,
+    "total": "17500",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "D'crepes",
+      "total": "17500",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Choco Devil",
+          "quantity": 1,
+          "total_price": "15909"
+        }
+      ],
+      "subtotal": "15909",
+      "tax": "1591",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"D'crepes\",\n  \"total\": \"17500\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Choco Devil\",\n      \"quantity\": 1,\n      \"total_price\": \"15909\"\n    }\n  ],\n  \"subtotal\": \"15909\",\n  \"tax\": \"1591\",\n  \"payment_method\": \"cash\"\n}"
+}

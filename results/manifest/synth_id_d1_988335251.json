@@ -1,0 +1,112 @@
+{
+  "doc_id": "synth_id_d1_988335251",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Sate Khas Senayan",
+    "store_address": "Jl. Raya Ubud No.44",
+    "store_phone": "04251742824",
+    "date": "2025-02-11",
+    "time": "12:35:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Mie Goreng",
+        "quantity": "2",
+        "unit_price": "27931",
+        "total_price": "55862"
+      },
+      {
+        "name": "Nasi Campur",
+        "quantity": "1",
+        "unit_price": "67382",
+        "total_price": "67382"
+      },
+      {
+        "name": "Kopi Susu",
+        "quantity": "1",
+        "unit_price": "23470",
+        "total_price": "23470"
+      },
+      {
+        "name": "Nasi Campur",
+        "quantity": "2",
+        "unit_price": "50084",
+        "total_price": "100168"
+      },
+      {
+        "name": "Gado-Gado",
+        "quantity": "3",
+        "unit_price": "27741",
+        "total_price": "83223"
+      },
+      {
+        "name": "Jus Alpukat",
+        "quantity": "2",
+        "unit_price": "25053",
+        "total_price": "50106"
+      }
+    ],
+    "subtotal": "380211",
+    "tax": "38021",
+    "service_charge": "19011",
+    "discount": null,
+    "total": "437243",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Sate Khas Senayan",
+      "total": "437243",
+      "store_address": "Jl. Raya Ubud No.44",
+      "store_phone": "04251742824",
+      "date": "2025-02-11",
+      "time": "12:35",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Mie Goreng",
+          "quantity": 2,
+          "unit_price": "27931",
+          "total_price": "55862"
+        },
+        {
+          "name": "Nasi Campur",
+          "quantity": 1,
+          "unit_price": "67382",
+          "total_price": "67382"
+        },
+        {
+          "name": "Kopi Susu",
+          "quantity": 1,
+          "unit_price": "23470",
+          "total_price": "23470"
+        },
+        {
+          "name": "Nasi Campur",
+          "quantity": 2,
+          "unit_price": "50084",
+          "total_price": "100168"
+        },
+        {
+          "name": "Gado-Gado",
+          "quantity": 3,
+          "unit_price": "27741",
+          "total_price": "83223"
+        },
+        {
+          "name": "Jus Alpukat",
+          "quantity": 2,
+          "unit_price": "25053",
+          "total_price": "50106"
+        }
+      ],
+      "subtotal": "380211",
+      "tax": "38021",
+      "service_charge": "19011",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Sate Khas Senayan\",\n  \"total\": \"437243\",\n  \"store_address\": \"Jl. Raya Ubud No.44\",\n  \"store_phone\": \"04251742824\",\n  \"date\": \"2025-02-11\",\n  \"time\": \"12:35\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Mie Goreng\",\n      \"quantity\": 2,\n      \"unit_price\": \"27931\",\n      \"total_price\": \"55862\"\n    },\n    {\n      \"name\": \"Nasi Campur\",\n      \"quantity\": 1,\n      \"unit_price\": \"67382\",\n      \"total_price\": \"67382\"\n    },\n    {\n      \"name\": \"Kopi Susu\",\n      \"quantity\": 1,\n      \"unit_price\": \"23470\",\n      \"total_price\": \"23470\"\n    },\n    {\n      \"name\": \"Nasi Campur\",\n      \"quantity\": 2,\n      \"unit_price\": \"50084\",\n      \"total_price\": \"100168\"\n    },\n    {\n      \"name\": \"Gado-Gado\",\n      \"quantity\": 3,\n      \"unit_price\": \"27741\",\n      \"total_price\": \"83223\"\n    },\n    {\n      \"name\": \"Jus Alpukat\",\n      \"quantity\": 2,\n      \"unit_price\": \"25053\",\n      \"total_price\": \"50106\"\n    }\n  ],\n  \"subtotal\": \"380211\",\n  \"tax\": \"38021\",\n  \"service_charge\": \"19011\",\n  \"payment_method\": \"cash\"\n}"
+}

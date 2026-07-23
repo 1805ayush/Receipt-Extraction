@@ -1,0 +1,56 @@
+{
+  "doc_id": "cord_test_0046",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "koi",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "USD",
+    "items": [
+      {
+        "name": "S-Bubble Milk Tea",
+        "quantity": "1",
+        "unit_price": "20000",
+        "total_price": "20000"
+      },
+      {
+        "name": "S-Caramel Milk Tea",
+        "quantity": "1",
+        "unit_price": "20000",
+        "total_price": "20000"
+      }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "service_charge": null,
+    "discount": null,
+    "total": "40000",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "koi",
+      "total": "40000",
+      "items": [
+        {
+          "name": "S-Bubble Milk Tea",
+          "quantity": 1,
+          "unit_price": "20000",
+          "total_price": "20000"
+        },
+        {
+          "name": "S-Caramel Milk Tea",
+          "quantity": 1,
+          "unit_price": "20000",
+          "total_price": "20000"
+        }
+      ],
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"koi\",\n  \"total\": \"40000\",\n  \"items\": [\n    {\n      \"name\": \"S-Bubble Milk Tea\",\n      \"quantity\": 1,\n      \"unit_price\": \"20000\",\n      \"total_price\": \"20000\"\n    },\n    {\n      \"name\": \"S-Caramel Milk Tea\",\n      \"quantity\": 1,\n      \"unit_price\": \"20000\",\n      \"total_price\": \"20000\"\n    }\n  ],\n  \"payment_method\": \"cash\"\n}"
+}

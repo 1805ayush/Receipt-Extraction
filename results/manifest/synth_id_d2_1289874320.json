@@ -1,0 +1,88 @@
+{
+  "doc_id": "synth_id_d2_1289874320",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "WARUNG BALI SARI",
+    "store_address": "Jl. Sudirman Kav.5",
+    "store_phone": "01949512227",
+    "date": "2024-03-29",
+    "time": "12:25:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Jus Alpukat",
+        "quantity": "3",
+        "unit_price": "23483",
+        "total_price": "70449"
+      },
+      {
+        "name": "Gado-Gado",
+        "quantity": "2",
+        "unit_price": "29133",
+        "total_price": "58266"
+      },
+      {
+        "name": "Nasi Campur",
+        "quantity": "1",
+        "unit_price": "57373",
+        "total_price": "57373"
+      },
+      {
+        "name": "Mie Goreng",
+        "quantity": "1",
+        "unit_price": "30239",
+        "total_price": "30239"
+      }
+    ],
+    "subtotal": "216327",
+    "tax": "21633",
+    "service_charge": "10816",
+    "discount": null,
+    "total": "248776",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "WARUNG BALI SARI",
+      "total": "248776",
+      "store_address": "Jl. Sudirman Kav.5",
+      "store_phone": "01949512227",
+      "date": "2024-03-29",
+      "time": "12:25",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Jus Alpukat",
+          "quantity": 3,
+          "unit_price": "23483",
+          "total_price": "70449"
+        },
+        {
+          "name": "Gado-Gado",
+          "quantity": 2,
+          "unit_price": "29133",
+          "total_price": "58266"
+        },
+        {
+          "name": "Nasi Campur",
+          "quantity": 1,
+          "unit_price": "57373",
+          "total_price": "57373"
+        },
+        {
+          "name": "Mie Goreng",
+          "quantity": 1,
+          "unit_price": "30239",
+          "total_price": "30239"
+        }
+      ],
+      "subtotal": "216327",
+      "tax": "21633",
+      "service_charge": "10816",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"WARUNG BALI SARI\",\n  \"total\": \"248776\",\n  \"store_address\": \"Jl. Sudirman Kav.5\",\n  \"store_phone\": \"01949512227\",\n  \"date\": \"2024-03-29\",\n  \"time\": \"12:25\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Jus Alpukat\",\n      \"quantity\": 3,\n      \"unit_price\": \"23483\",\n      \"total_price\": \"70449\"\n    },\n    {\n      \"name\": \"Gado-Gado\",\n      \"quantity\": 2,\n      \"unit_price\": \"29133\",\n      \"total_price\": \"58266\"\n    },\n    {\n      \"name\": \"Nasi Campur\",\n      \"quantity\": 1,\n      \"unit_price\": \"57373\",\n      \"total_price\": \"57373\"\n    },\n    {\n      \"name\": \"Mie Goreng\",\n      \"quantity\": 1,\n      \"unit_price\": \"30239\",\n      \"total_price\": \"30239\"\n    }\n  ],\n  \"subtotal\": \"216327\",\n  \"tax\": \"21633\",\n  \"service_charge\": \"10816\",\n  \"payment_method\": \"cash\"\n}"
+}

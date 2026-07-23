@@ -1,0 +1,186 @@
+{
+  "doc_id": "cord_test_0014",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Unknown",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "RedVelvet Cheese Slc",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "38000"
+      },
+      {
+        "name": "Chicken Baked Rice",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "55000"
+      },
+      {
+        "name": "Fish n Chips",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "65000"
+      },
+      {
+        "name": "Mushroom Soup",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "35000"
+      },
+      {
+        "name": "Chamomile",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "25000"
+      },
+      {
+        "name": "Iced Tea",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "20000"
+      }
+    ],
+    "subtotal": "238000",
+    "tax": "25585",
+    "service_charge": "17850",
+    "discount": "100000",
+    "total": "281435",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "total": "281435",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "RedVelvet Cheese Slc",
+          "quantity": 1,
+          "total_price": "38000"
+        },
+        {
+          "name": "Chicken Baked Rice",
+          "quantity": 1,
+          "total_price": "55000"
+        },
+        {
+          "name": "Fish n Chips",
+          "quantity": 1,
+          "total_price": "65000"
+        },
+        {
+          "name": "Mushroom Soup",
+          "quantity": 1,
+          "total_price": "35000"
+        },
+        {
+          "name": "Chamomile",
+          "quantity": 1,
+          "total_price": "25000"
+        },
+        {
+          "name": "Iced Tea",
+          "quantity": 1,
+          "total_price": "20000"
+        }
+      ],
+      "subtotal": "238000",
+      "service_charge": "17850",
+      "tax": "25585",
+      "discount": "100000",
+      "payment_method": "cash"
+    },
+    {
+      "store_name": null,
+      "total": "281435",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "RedVelvet Cheese Slc",
+          "quantity": 1,
+          "total_price": "38000"
+        },
+        {
+          "name": "Chicken Baked Rice",
+          "quantity": 1,
+          "total_price": "55000"
+        },
+        {
+          "name": "Fish n Chips",
+          "quantity": 1,
+          "total_price": "65000"
+        },
+        {
+          "name": "Mushroom Soup",
+          "quantity": 1,
+          "total_price": "35000"
+        },
+        {
+          "name": "Chamomile",
+          "quantity": 1,
+          "total_price": "25000"
+        },
+        {
+          "name": "Iced Tea",
+          "quantity": 1,
+          "total_price": "20000"
+        }
+      ],
+      "subtotal": "238000",
+      "service_charge": "17850",
+      "tax": "25585",
+      "discount": "100000",
+      "payment_method": "cash"
+    },
+    {
+      "store_name": "Unknown",
+      "total": "281435",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "RedVelvet Cheese Slc",
+          "quantity": 1,
+          "total_price": "38000"
+        },
+        {
+          "name": "Chicken Baked Rice",
+          "quantity": 1,
+          "total_price": "55000"
+        },
+        {
+          "name": "Fish n Chips",
+          "quantity": 1,
+          "total_price": "65000"
+        },
+        {
+          "name": "Mushroom Soup",
+          "quantity": 1,
+          "total_price": "35000"
+        },
+        {
+          "name": "Chamomile",
+          "quantity": 1,
+          "total_price": "25000"
+        },
+        {
+          "name": "Iced Tea",
+          "quantity": 1,
+          "total_price": "20000"
+        }
+      ],
+      "subtotal": "238000",
+      "service_charge": "17850",
+      "tax": "25585",
+      "discount": "100000",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 2,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Unknown\",\n  \"total\": \"281435\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"RedVelvet Cheese Slc\",\n      \"quantity\": 1,\n      \"total_price\": \"38000\"\n    },\n    {\n      \"name\": \"Chicken Baked Rice\",\n      \"quantity\": 1,\n      \"total_price\": \"55000\"\n    },\n    {\n      \"name\": \"Fish n Chips\",\n      \"quantity\": 1,\n      \"total_price\": \"65000\"\n    },\n    {\n      \"name\": \"Mushroom Soup\",\n      \"quantity\": 1,\n      \"total_price\": \"35000\"\n    },\n    {\n      \"name\": \"Chamomile\",\n      \"quantity\": 1,\n      \"total_price\": \"25000\"\n    },\n    {\n      \"name\": \"Iced Tea\",\n      \"quantity\": 1,\n      \"total_price\": \"20000\"\n    }\n  ],\n  \"subtotal\": \"238000\",\n  \"service_charge\": \"17850\",\n  \"tax\": \"25585\",\n  \"discount\": \"100000\",\n  \"payment_method\": \"cash\"\n}"
+}

@@ -1,0 +1,87 @@
+{
+  "doc_id": "synth_us_d3_218179599",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "RIVERSIDE DELI",
+    "store_address": "3305 Twin Oaks Rd",
+    "store_phone": "(707) 350-1771",
+    "date": "2025-05-31",
+    "time": "17:13:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "AA Batteries 4pk",
+        "quantity": "1",
+        "unit_price": "6.55",
+        "total_price": "6.55"
+      },
+      {
+        "name": "Ground Coffee 12oz",
+        "quantity": "1",
+        "unit_price": "10.54",
+        "total_price": "10.54"
+      },
+      {
+        "name": "AA Batteries 4pk",
+        "quantity": "1",
+        "unit_price": "7.94",
+        "total_price": "7.94"
+      },
+      {
+        "name": "Cold Brew 16oz",
+        "quantity": "1",
+        "unit_price": "3.79",
+        "total_price": "3.79"
+      }
+    ],
+    "subtotal": "28.82",
+    "tax": "2.38",
+    "service_charge": null,
+    "discount": null,
+    "total": "31.20",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "RIVERSIDE DELI",
+      "total": "31.20",
+      "store_address": "3305 Twin Oaks Rd",
+      "store_phone": "(707) 350-1771",
+      "date": "2025-05-31",
+      "time": "17:13",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "AA Batteries 4pk",
+          "quantity": 1,
+          "unit_price": "6.55",
+          "total_price": "6.55"
+        },
+        {
+          "name": "Ground Coffee 12oz",
+          "quantity": 1,
+          "unit_price": "10.54",
+          "total_price": "10.54"
+        },
+        {
+          "name": "AA Batteries 4pk",
+          "quantity": 1,
+          "unit_price": "7.94",
+          "total_price": "7.94"
+        },
+        {
+          "name": "Cold Brew 16oz",
+          "quantity": 1,
+          "unit_price": "3.79",
+          "total_price": "3.79"
+        }
+      ],
+      "subtotal": "28.82",
+      "tax": "2.38",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"RIVERSIDE DELI\",\n  \"total\": \"31.20\",\n  \"store_address\": \"3305 Twin Oaks Rd\",\n  \"store_phone\": \"(707) 350-1771\",\n  \"date\": \"2025-05-31\",\n  \"time\": \"17:13\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"AA Batteries 4pk\",\n      \"quantity\": 1,\n      \"unit_price\": \"6.55\",\n      \"total_price\": \"6.55\"\n    },\n    {\n      \"name\": \"Ground Coffee 12oz\",\n      \"quantity\": 1,\n      \"unit_price\": \"10.54\",\n      \"total_price\": \"10.54\"\n    },\n    {\n      \"name\": \"AA Batteries 4pk\",\n      \"quantity\": 1,\n      \"unit_price\": \"7.94\",\n      \"total_price\": \"7.94\"\n    },\n    {\n      \"name\": \"Cold Brew 16oz\",\n      \"quantity\": 1,\n      \"unit_price\": \"3.79\",\n      \"total_price\": \"3.79\"\n    }\n  ],\n  \"subtotal\": \"28.82\",\n  \"tax\": \"2.38\",\n  \"payment_method\": \"cash\"\n}"
+}

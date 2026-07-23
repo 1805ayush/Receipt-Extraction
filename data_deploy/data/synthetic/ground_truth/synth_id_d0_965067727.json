@@ -1,0 +1,58 @@
+{
+  "store_name": "AYAM GEPREK JOSS",
+  "store_address": "Jl. Legian No.112",
+  "store_phone": "08534924927",
+  "date": "2025-02-07",
+  "time": "14:55",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Ayam Bakar",
+      "quantity": "1",
+      "unit_price": "46906",
+      "total_price": "46906"
+    },
+    {
+      "name": "Kerupuk",
+      "quantity": "1",
+      "unit_price": "4418",
+      "total_price": "4418"
+    },
+    {
+      "name": "Sate Ayam 10",
+      "quantity": "3",
+      "unit_price": "30964",
+      "total_price": "92892"
+    },
+    {
+      "name": "Sate Ayam 10",
+      "quantity": "2",
+      "unit_price": "30595",
+      "total_price": "61190"
+    },
+    {
+      "name": "Kerupuk",
+      "quantity": "2",
+      "unit_price": "5295",
+      "total_price": "10590"
+    },
+    {
+      "name": "Jus Alpukat",
+      "quantity": "1",
+      "unit_price": "15938",
+      "total_price": "15938"
+    },
+    {
+      "name": "Jus Alpukat",
+      "quantity": "1",
+      "unit_price": "22026",
+      "total_price": "22026"
+    }
+  ],
+  "subtotal": "253960",
+  "tax": "25396",
+  "service_charge": "12698",
+  "discount": "25396",
+  "total": "266658",
+  "payment_method": "cash"
+}

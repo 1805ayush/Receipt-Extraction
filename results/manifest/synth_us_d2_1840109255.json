@@ -1,0 +1,75 @@
+{
+  "doc_id": "synth_us_d2_1840109255",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Greenleaf Pharmacy",
+    "store_address": "12 Market Square",
+    "store_phone": "(896) 371-7341",
+    "date": "2024-07-28",
+    "time": "20:40:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Ground Coffee 12oz",
+        "quantity": "2",
+        "unit_price": "8.20",
+        "total_price": "16.40"
+      },
+      {
+        "name": "Trail Mix",
+        "quantity": "1",
+        "unit_price": "6.47",
+        "total_price": "6.47"
+      },
+      {
+        "name": "Cold Brew 16oz",
+        "quantity": "2",
+        "unit_price": "3.92",
+        "total_price": "7.84"
+      }
+    ],
+    "subtotal": "30.91",
+    "tax": "2.55",
+    "service_charge": null,
+    "discount": null,
+    "total": "33.46",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Greenleaf Pharmacy",
+      "store_address": "12 Market Square",
+      "store_phone": "(896) 371-7341",
+      "date": "2024-07-28",
+      "time": "20:40",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Ground Coffee 12oz",
+          "quantity": 2,
+          "unit_price": "8.20",
+          "total_price": "16.40"
+        },
+        {
+          "name": "Trail Mix",
+          "quantity": 1,
+          "unit_price": "6.47",
+          "total_price": "6.47"
+        },
+        {
+          "name": "Cold Brew 16oz",
+          "quantity": 2,
+          "unit_price": "3.92",
+          "total_price": "7.84"
+        }
+      ],
+      "subtotal": "30.91",
+      "tax": "2.55",
+      "total": "33.46",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Greenleaf Pharmacy\",\n  \"store_address\": \"12 Market Square\",\n  \"store_phone\": \"(896) 371-7341\",\n  \"date\": \"2024-07-28\",\n  \"time\": \"20:40\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Ground Coffee 12oz\",\n      \"quantity\": 2,\n      \"unit_price\": \"8.20\",\n      \"total_price\": \"16.40\"\n    },\n    {\n      \"name\": \"Trail Mix\",\n      \"quantity\": 1,\n      \"unit_price\": \"6.47\",\n      \"total_price\": \"6.47\"\n    },\n    {\n      \"name\": \"Cold Brew 16oz\",\n      \"quantity\": 2,\n      \"unit_price\": \"3.92\",\n      \"total_price\": \"7.84\"\n    }\n  ],\n  \"subtotal\": \"30.91\",\n  \"tax\": \"2.55\",\n  \"total\": \"33.46\",\n  \"payment_method\": \"cash\"\n}"
+}

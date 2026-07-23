@@ -1,0 +1,22 @@
+{
+  "store_name": "RIVERSIDE DELI",
+  "store_address": "1420 Magnolia Ave",
+  "store_phone": "(404) 454-4673",
+  "date": "2024-03-10",
+  "time": "16:31",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Dish Soap",
+      "quantity": "1",
+      "unit_price": "2.97",
+      "total_price": "2.97"
+    }
+  ],
+  "subtotal": "2.97",
+  "tax": "0.25",
+  "service_charge": null,
+  "discount": null,
+  "total": "3.22",
+  "payment_method": "cash"
+}

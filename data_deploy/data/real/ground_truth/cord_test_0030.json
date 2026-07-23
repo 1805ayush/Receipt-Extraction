@@ -1,0 +1,22 @@
+{
+  "store_name": "CORD receipt",
+  "store_address": null,
+  "store_phone": null,
+  "date": null,
+  "time": null,
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Kupon 3",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "28636"
+    }
+  ],
+  "subtotal": "28636",
+  "tax": "2864",
+  "service_charge": null,
+  "discount": null,
+  "total": "31500",
+  "payment_method": "unknown"
+}

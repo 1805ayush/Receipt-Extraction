@@ -1,0 +1,70 @@
+{
+  "doc_id": "cord_test_0023",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Paris Baguette",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "USD",
+    "items": [
+      {
+        "name": "TWIST DONUT",
+        "quantity": "6",
+        "unit_price": null,
+        "total_price": "54000"
+      },
+      {
+        "name": "REDBEAN BREAD",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "9000"
+      }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "service_charge": null,
+    "discount": null,
+    "total": "63000",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "total": "63000",
+      "items": [
+        {
+          "name": "TWIST DONUT",
+          "quantity": "6",
+          "total_price": "54000"
+        },
+        {
+          "name": "REDBEAN BREAD",
+          "quantity": "1",
+          "total_price": "9000"
+        }
+      ],
+      "payment_method": "cash"
+    },
+    {
+      "store_name": "Paris Baguette",
+      "total": "63000",
+      "items": [
+        {
+          "name": "TWIST DONUT",
+          "quantity": "6",
+          "total_price": "54000"
+        },
+        {
+          "name": "REDBEAN BREAD",
+          "quantity": "1",
+          "total_price": "9000"
+        }
+      ],
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 1,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Paris Baguette\",\n  \"total\": \"63000\",\n  \"items\": [\n    {\n      \"name\": \"TWIST DONUT\",\n      \"quantity\": \"6\",\n      \"total_price\": \"54000\"\n    },\n    {\n      \"name\": \"REDBEAN BREAD\",\n      \"quantity\": \"1\",\n      \"total_price\": \"9000\"\n    }\n  ],\n  \"payment_method\": \"cash\"\n}"
+}

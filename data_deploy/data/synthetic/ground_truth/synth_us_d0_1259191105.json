@@ -1,0 +1,28 @@
+{
+  "store_name": "BLUE OAK GROCERY",
+  "store_address": "88 Harbor St",
+  "store_phone": "(221) 654-5038",
+  "date": "2025-05-17",
+  "time": "09:45",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Sparkling Water 6pk",
+      "quantity": "1",
+      "unit_price": "4.29",
+      "total_price": "4.29"
+    },
+    {
+      "name": "Sourdough Loaf",
+      "quantity": "1",
+      "unit_price": "5.52",
+      "total_price": "5.52"
+    }
+  ],
+  "subtotal": "9.81",
+  "tax": "0.81",
+  "service_charge": null,
+  "discount": null,
+  "total": "10.62",
+  "payment_method": "card"
+}

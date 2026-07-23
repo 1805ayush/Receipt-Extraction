@@ -1,0 +1,87 @@
+{
+  "doc_id": "synth_us_d1_420514789",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Corner Market",
+    "store_address": "1420 Magnolia Ave",
+    "store_phone": "(404) 933-4360",
+    "date": "2025-04-27",
+    "time": "15:28:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Cold Brew 16oz",
+        "quantity": "1",
+        "unit_price": "4.03",
+        "total_price": "4.03"
+      },
+      {
+        "name": "Sourdough Loaf",
+        "quantity": "1",
+        "unit_price": "4.08",
+        "total_price": "4.08"
+      },
+      {
+        "name": "Cold Brew 16oz",
+        "quantity": "3",
+        "unit_price": "4.02",
+        "total_price": "12.06"
+      },
+      {
+        "name": "Cold Brew 16oz",
+        "quantity": "1",
+        "unit_price": "4.78",
+        "total_price": "4.78"
+      }
+    ],
+    "subtotal": "24.95",
+    "tax": "2.06",
+    "service_charge": null,
+    "discount": null,
+    "total": "27.01",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Corner Market",
+      "total": "27.01",
+      "store_address": "1420 Magnolia Ave",
+      "store_phone": "(404) 933-4360",
+      "date": "2025-04-27",
+      "time": "15:28",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Cold Brew 16oz",
+          "quantity": "1",
+          "unit_price": "4.03",
+          "total_price": "4.03"
+        },
+        {
+          "name": "Sourdough Loaf",
+          "quantity": "1",
+          "unit_price": "4.08",
+          "total_price": "4.08"
+        },
+        {
+          "name": "Cold Brew 16oz",
+          "quantity": "3",
+          "unit_price": "4.02",
+          "total_price": "12.06"
+        },
+        {
+          "name": "Cold Brew 16oz",
+          "quantity": "1",
+          "unit_price": "4.78",
+          "total_price": "4.78"
+        }
+      ],
+      "subtotal": "24.95",
+      "tax": "2.06",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Corner Market\",\n  \"total\": \"27.01\",\n  \"store_address\": \"1420 Magnolia Ave\",\n  \"store_phone\": \"(404) 933-4360\",\n  \"date\": \"2025-04-27\",\n  \"time\": \"15:28\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Cold Brew 16oz\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"4.03\",\n      \"total_price\": \"4.03\"\n    },\n    {\n      \"name\": \"Sourdough Loaf\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"4.08\",\n      \"total_price\": \"4.08\"\n    },\n    {\n      \"name\": \"Cold Brew 16oz\",\n      \"quantity\": \"3\",\n      \"unit_price\": \"4.02\",\n      \"total_price\": \"12.06\"\n    },\n    {\n      \"name\": \"Cold Brew 16oz\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"4.78\",\n      \"total_price\": \"4.78\"\n    }\n  ],\n  \"subtotal\": \"24.95\",\n  \"tax\": \"2.06\",\n  \"payment_method\": \"card\"\n}"
+}

@@ -1,0 +1,40 @@
+{
+  "store_name": "CORD receipt",
+  "store_address": null,
+  "store_phone": null,
+  "date": null,
+  "time": null,
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Lemon Tea (L).",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "25000"
+    },
+    {
+      "name": "Mike & Ike Original",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "28000"
+    },
+    {
+      "name": "Mike & Berry",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "28000"
+    },
+    {
+      "name": "Roti Keju Manis.",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "7000"
+    }
+  ],
+  "subtotal": null,
+  "tax": null,
+  "service_charge": null,
+  "discount": null,
+  "total": "88000",
+  "payment_method": "unknown"
+}

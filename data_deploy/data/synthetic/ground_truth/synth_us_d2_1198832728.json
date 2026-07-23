@@ -1,0 +1,34 @@
+{
+  "store_name": "MAPLE & MAIN BOOKS",
+  "store_address": "12 Market Square",
+  "store_phone": "(489) 911-3114",
+  "date": "2025-09-21",
+  "time": "19:11",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Dish Soap",
+      "quantity": "2",
+      "unit_price": "2.79",
+      "total_price": "5.58"
+    },
+    {
+      "name": "Bananas /lb",
+      "quantity": "2",
+      "unit_price": "0.76",
+      "total_price": "1.52"
+    },
+    {
+      "name": "AA Batteries 4pk",
+      "quantity": "1",
+      "unit_price": "7.47",
+      "total_price": "7.47"
+    }
+  ],
+  "subtotal": "14.57",
+  "tax": "1.20",
+  "service_charge": null,
+  "discount": null,
+  "total": "15.77",
+  "payment_method": "card"
+}

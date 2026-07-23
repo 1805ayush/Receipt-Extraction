@@ -1,0 +1,34 @@
+{
+  "store_name": "AYAM GEPREK JOSS",
+  "store_address": "Jl. Legian No.112",
+  "store_phone": "09943451857",
+  "date": "2024-03-02",
+  "time": "22:59",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Mie Goreng",
+      "quantity": "1",
+      "unit_price": "33666",
+      "total_price": "33666"
+    },
+    {
+      "name": "Nasi Putih",
+      "quantity": "2",
+      "unit_price": "7205",
+      "total_price": "14410"
+    },
+    {
+      "name": "Jus Alpukat",
+      "quantity": "2",
+      "unit_price": "17196",
+      "total_price": "34392"
+    }
+  ],
+  "subtotal": "82468",
+  "tax": "8247",
+  "service_charge": "4123",
+  "discount": null,
+  "total": "94838",
+  "payment_method": "card"
+}

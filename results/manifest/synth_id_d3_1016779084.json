@@ -1,0 +1,76 @@
+{
+  "doc_id": "synth_id_d3_1016779084",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "AYAM GEPREK JOSS",
+    "store_address": "Jl. Raya Ubud No.44",
+    "store_phone": "04892529012",
+    "date": "2024-05-05",
+    "time": "16:06:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Es Teh Manis",
+        "quantity": "1",
+        "unit_price": "15523",
+        "total_price": "15523"
+      },
+      {
+        "name": "Gado-Gado",
+        "quantity": "1",
+        "unit_price": "36239",
+        "total_price": "36239"
+      },
+      {
+        "name": "Nasi Putih",
+        "quantity": "1",
+        "unit_price": "7102",
+        "total_price": "7102"
+      }
+    ],
+    "subtotal": "58864",
+    "tax": "5886",
+    "service_charge": "2943",
+    "discount": null,
+    "total": "67693",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "AYAM GEPREK JOSS",
+      "total": "67693",
+      "store_address": "Jl. Raya Ubud No.44",
+      "store_phone": "04892529012",
+      "date": "2024-05-05",
+      "time": "16:06",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Es Teh Manis",
+          "quantity": 1,
+          "unit_price": "15523",
+          "total_price": "15523"
+        },
+        {
+          "name": "Gado-Gado",
+          "quantity": 1,
+          "unit_price": "36239",
+          "total_price": "36239"
+        },
+        {
+          "name": "Nasi Putih",
+          "quantity": 1,
+          "unit_price": "7102",
+          "total_price": "7102"
+        }
+      ],
+      "subtotal": "58864",
+      "tax": "5886",
+      "service_charge": "2943",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"AYAM GEPREK JOSS\",\n  \"total\": \"67693\",\n  \"store_address\": \"Jl. Raya Ubud No.44\",\n  \"store_phone\": \"04892529012\",\n  \"date\": \"2024-05-05\",\n  \"time\": \"16:06\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Es Teh Manis\",\n      \"quantity\": 1,\n      \"unit_price\": \"15523\",\n      \"total_price\": \"15523\"\n    },\n    {\n      \"name\": \"Gado-Gado\",\n      \"quantity\": 1,\n      \"unit_price\": \"36239\",\n      \"total_price\": \"36239\"\n    },\n    {\n      \"name\": \"Nasi Putih\",\n      \"quantity\": 1,\n      \"unit_price\": \"7102\",\n      \"total_price\": \"7102\"\n    }\n  ],\n  \"subtotal\": \"58864\",\n  \"tax\": \"5886\",\n  \"service_charge\": \"2943\",\n  \"payment_method\": \"card\"\n}"
+}

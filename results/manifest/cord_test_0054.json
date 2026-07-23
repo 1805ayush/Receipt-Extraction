@@ -1,0 +1,43 @@
+{
+  "doc_id": "cord_test_0054",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Dynamic",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "USD",
+    "items": [
+      {
+        "name": "KACANG MERAH",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "10000"
+      }
+    ],
+    "subtotal": "10000",
+    "tax": null,
+    "service_charge": null,
+    "discount": null,
+    "total": "10000",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Dynamic",
+      "total": "10000",
+      "items": [
+        {
+          "name": "KACANG MERAH",
+          "total_price": "10000"
+        }
+      ],
+      "subtotal": "10000",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Dynamic\",\n  \"total\": \"10000\",\n  \"items\": [\n    {\n      \"name\": \"KACANG MERAH\",\n      \"total_price\": \"10000\"\n    }\n  ],\n  \"subtotal\": \"10000\",\n  \"payment_method\": \"cash\"\n}"
+}

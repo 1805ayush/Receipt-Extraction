@@ -1,0 +1,22 @@
+{
+  "store_name": "CORD receipt",
+  "store_address": null,
+  "store_phone": null,
+  "date": null,
+  "time": null,
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "THAI ICED TEA (L)",
+      "quantity": "1",
+      "unit_price": "16363",
+      "total_price": "16363"
+    }
+  ],
+  "subtotal": "16363",
+  "tax": "1636",
+  "service_charge": null,
+  "discount": null,
+  "total": "17999",
+  "payment_method": "unknown"
+}

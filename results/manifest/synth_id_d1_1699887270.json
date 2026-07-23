@@ -1,0 +1,100 @@
+{
+  "doc_id": "synth_id_d1_1699887270",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "AYAM GEPREK JOSS",
+    "store_address": "Jl. Gajah Mada No.20",
+    "store_phone": "04196215494",
+    "date": "2024-09-01",
+    "time": "20:23:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Kopi Susu",
+        "quantity": "1",
+        "unit_price": "19940",
+        "total_price": "19940"
+      },
+      {
+        "name": "Es Teh Manis",
+        "quantity": "1",
+        "unit_price": "16773",
+        "total_price": "16773"
+      },
+      {
+        "name": "Gado-Gado",
+        "quantity": "1",
+        "unit_price": "30337",
+        "total_price": "30337"
+      },
+      {
+        "name": "Mie Goreng",
+        "quantity": "1",
+        "unit_price": "31239",
+        "total_price": "31239"
+      },
+      {
+        "name": "Jus Alpukat",
+        "quantity": "1",
+        "unit_price": "23381",
+        "total_price": "23381"
+      }
+    ],
+    "subtotal": "121670",
+    "tax": "12167",
+    "service_charge": "6084",
+    "discount": null,
+    "total": "139921",
+    "payment_method": "mobile"
+  },
+  "raw_samples": [
+    {
+      "store_name": "AYAM GEPREK JOSS",
+      "total": "139921",
+      "store_address": "Jl. Gajah Mada No.20",
+      "store_phone": "04196215494",
+      "date": "2024-09-01",
+      "time": "20:23",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Kopi Susu",
+          "quantity": 1,
+          "unit_price": "19940",
+          "total_price": "19940"
+        },
+        {
+          "name": "Es Teh Manis",
+          "quantity": 1,
+          "unit_price": "16773",
+          "total_price": "16773"
+        },
+        {
+          "name": "Gado-Gado",
+          "quantity": 1,
+          "unit_price": "30337",
+          "total_price": "30337"
+        },
+        {
+          "name": "Mie Goreng",
+          "quantity": 1,
+          "unit_price": "31239",
+          "total_price": "31239"
+        },
+        {
+          "name": "Jus Alpukat",
+          "quantity": 1,
+          "unit_price": "23381",
+          "total_price": "23381"
+        }
+      ],
+      "subtotal": "121670",
+      "tax": "12167",
+      "service_charge": "6084",
+      "payment_method": "mobile"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"AYAM GEPREK JOSS\",\n  \"total\": \"139921\",\n  \"store_address\": \"Jl. Gajah Mada No.20\",\n  \"store_phone\": \"04196215494\",\n  \"date\": \"2024-09-01\",\n  \"time\": \"20:23\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Kopi Susu\",\n      \"quantity\": 1,\n      \"unit_price\": \"19940\",\n      \"total_price\": \"19940\"\n    },\n    {\n      \"name\": \"Es Teh Manis\",\n      \"quantity\": 1,\n      \"unit_price\": \"16773\",\n      \"total_price\": \"16773\"\n    },\n    {\n      \"name\": \"Gado-Gado\",\n      \"quantity\": 1,\n      \"unit_price\": \"30337\",\n      \"total_price\": \"30337\"\n    },\n    {\n      \"name\": \"Mie Goreng\",\n      \"quantity\": 1,\n      \"unit_price\": \"31239\",\n      \"total_price\": \"31239\"\n    },\n    {\n      \"name\": \"Jus Alpukat\",\n      \"quantity\": 1,\n      \"unit_price\": \"23381\",\n      \"total_price\": \"23381\"\n    }\n  ],\n  \"subtotal\": \"121670\",\n  \"tax\": \"12167\",\n  \"service_charge\": \"6084\",\n  \"payment_method\": \"mobile\"\n}"
+}

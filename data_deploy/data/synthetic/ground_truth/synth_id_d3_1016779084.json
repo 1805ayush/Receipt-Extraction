@@ -1,0 +1,34 @@
+{
+  "store_name": "AYAM GEPREK JOSS",
+  "store_address": "Jl. Raya Ubud No.44",
+  "store_phone": "04892529012",
+  "date": "2024-05-05",
+  "time": "16:06",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Es Teh Manis",
+      "quantity": "1",
+      "unit_price": "15523",
+      "total_price": "15523"
+    },
+    {
+      "name": "Gado-Gado",
+      "quantity": "1",
+      "unit_price": "36239",
+      "total_price": "36239"
+    },
+    {
+      "name": "Nasi Putih",
+      "quantity": "1",
+      "unit_price": "7102",
+      "total_price": "7102"
+    }
+  ],
+  "subtotal": "58864",
+  "tax": "5886",
+  "service_charge": "2943",
+  "discount": null,
+  "total": "67693",
+  "payment_method": "card"
+}

@@ -1,0 +1,58 @@
+{
+  "store_name": "AYAM GEPREK JOSS",
+  "store_address": "Jl. Raya Ubud No.44",
+  "store_phone": "02321915410",
+  "date": "2025-06-30",
+  "time": "21:24",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Nasi Putih",
+      "quantity": "2",
+      "unit_price": "7602",
+      "total_price": "15204"
+    },
+    {
+      "name": "Nasi Putih",
+      "quantity": "3",
+      "unit_price": "5977",
+      "total_price": "17931"
+    },
+    {
+      "name": "Nasi Campur",
+      "quantity": "2",
+      "unit_price": "50747",
+      "total_price": "101494"
+    },
+    {
+      "name": "Kopi Susu",
+      "quantity": "1",
+      "unit_price": "26012",
+      "total_price": "26012"
+    },
+    {
+      "name": "Sate Ayam 10",
+      "quantity": "1",
+      "unit_price": "44164",
+      "total_price": "44164"
+    },
+    {
+      "name": "Mie Goreng",
+      "quantity": "2",
+      "unit_price": "29509",
+      "total_price": "59018"
+    },
+    {
+      "name": "Kopi Susu",
+      "quantity": "2",
+      "unit_price": "20546",
+      "total_price": "41092"
+    }
+  ],
+  "subtotal": "304915",
+  "tax": "30492",
+  "service_charge": "15246",
+  "discount": null,
+  "total": "350653",
+  "payment_method": "mobile"
+}

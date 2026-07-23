@@ -1,0 +1,34 @@
+{
+  "store_name": "CORD receipt",
+  "store_address": null,
+  "store_phone": null,
+  "date": null,
+  "time": null,
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "J.STB PROMO",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "17500"
+    },
+    {
+      "name": "Y.B.BAT",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "46000"
+    },
+    {
+      "name": "Y.BASO PROM",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "27500"
+    }
+  ],
+  "subtotal": null,
+  "tax": null,
+  "service_charge": null,
+  "discount": null,
+  "total": "91000",
+  "payment_method": "unknown"
+}

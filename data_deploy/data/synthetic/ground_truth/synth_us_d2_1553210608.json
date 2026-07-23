@@ -1,0 +1,52 @@
+{
+  "store_name": "SUNRISE CAFE",
+  "store_address": "1420 Magnolia Ave",
+  "store_phone": "(216) 837-3911",
+  "date": "2024-04-09",
+  "time": "10:09",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Cold Brew 16oz",
+      "quantity": "1",
+      "unit_price": "4.70",
+      "total_price": "4.70"
+    },
+    {
+      "name": "Paper Towels",
+      "quantity": "3",
+      "unit_price": "9.26",
+      "total_price": "27.78"
+    },
+    {
+      "name": "AA Batteries 4pk",
+      "quantity": "3",
+      "unit_price": "5.72",
+      "total_price": "17.16"
+    },
+    {
+      "name": "Dish Soap",
+      "quantity": "1",
+      "unit_price": "3.76",
+      "total_price": "3.76"
+    },
+    {
+      "name": "Sparkling Water 6pk",
+      "quantity": "2",
+      "unit_price": "5.13",
+      "total_price": "10.26"
+    },
+    {
+      "name": "Ground Coffee 12oz",
+      "quantity": "1",
+      "unit_price": "11.77",
+      "total_price": "11.77"
+    }
+  ],
+  "subtotal": "75.43",
+  "tax": "6.22",
+  "service_charge": null,
+  "discount": "7.54",
+  "total": "74.11",
+  "payment_method": "card"
+}

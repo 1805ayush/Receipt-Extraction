@@ -1,0 +1,186 @@
+{
+  "doc_id": "cord_test_0059",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Kepiting Cak Gundul",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Tahu Isi",
+        "quantity": "2",
+        "unit_price": null,
+        "total_price": "78000"
+      },
+      {
+        "name": "Tea",
+        "quantity": "5",
+        "unit_price": null,
+        "total_price": "30000"
+      },
+      {
+        "name": "Kepiting 7-8.4ons - Chilly",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "297490"
+      },
+      {
+        "name": "Udang Telur Asin - Regular",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "47500"
+      },
+      {
+        "name": "Kailan 2 Rasa",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "45000"
+      },
+      {
+        "name": "Mantau - 2 pcs",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "25000"
+      },
+      {
+        "name": "Sweet Tea",
+        "quantity": "2",
+        "unit_price": null,
+        "total_price": "16000"
+      },
+      {
+        "name": "Nasi Putih",
+        "quantity": "7",
+        "unit_price": null,
+        "total_price": "42000"
+      },
+      {
+        "name": "Mantau - 3 pcs",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "37500"
+      }
+    ],
+    "subtotal": "618490",
+    "tax": "61849",
+    "service_charge": null,
+    "discount": null,
+    "total": "680500",
+    "payment_method": "unknown"
+  },
+  "raw_samples": [
+    {
+      "total": "680500",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Tahu Isi",
+          "quantity": 2,
+          "total_price": "78000"
+        },
+        {
+          "name": "Tea",
+          "quantity": 5,
+          "total_price": "30000"
+        },
+        {
+          "name": "Kepiting 7-8.4ons - Chilly",
+          "quantity": 1,
+          "total_price": "297490"
+        },
+        {
+          "name": "Udang Telur Asin - Regular",
+          "quantity": 1,
+          "total_price": "47500"
+        },
+        {
+          "name": "Kailan 2 Rasa",
+          "quantity": 1,
+          "total_price": "45000"
+        },
+        {
+          "name": "Mantau - 2 pcs",
+          "quantity": 1,
+          "total_price": "25000"
+        },
+        {
+          "name": "Sweet Tea",
+          "quantity": 2,
+          "total_price": "16000"
+        },
+        {
+          "name": "Nasi Putih",
+          "quantity": 7,
+          "total_price": "42000"
+        },
+        {
+          "name": "Mantau - 3 pcs",
+          "quantity": 1,
+          "total_price": "37500"
+        }
+      ],
+      "subtotal": "618490",
+      "tax": "61849"
+    },
+    {
+      "store_name": "Kepiting Cak Gundul",
+      "total": "680500",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Tahu Isi",
+          "quantity": 2,
+          "total_price": "78000"
+        },
+        {
+          "name": "Tea",
+          "quantity": 5,
+          "total_price": "30000"
+        },
+        {
+          "name": "Kepiting 7-8.4ons - Chilly",
+          "quantity": 1,
+          "total_price": "297490"
+        },
+        {
+          "name": "Udang Telur Asin - Regular",
+          "quantity": 1,
+          "total_price": "47500"
+        },
+        {
+          "name": "Kailan 2 Rasa",
+          "quantity": 1,
+          "total_price": "45000"
+        },
+        {
+          "name": "Mantau - 2 pcs",
+          "quantity": 1,
+          "total_price": "25000"
+        },
+        {
+          "name": "Sweet Tea",
+          "quantity": 2,
+          "total_price": "16000"
+        },
+        {
+          "name": "Nasi Putih",
+          "quantity": 7,
+          "total_price": "42000"
+        },
+        {
+          "name": "Mantau - 3 pcs",
+          "quantity": 1,
+          "total_price": "37500"
+        }
+      ],
+      "subtotal": "618490",
+      "tax": "61849"
+    }
+  ],
+  "attempts": 1,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Kepiting Cak Gundul\",\n  \"total\": \"680500\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Tahu Isi\",\n      \"quantity\": 2,\n      \"total_price\": \"78000\"\n    },\n    {\n      \"name\": \"Tea\",\n      \"quantity\": 5,\n      \"total_price\": \"30000\"\n    },\n    {\n      \"name\": \"Kepiting 7-8.4ons - Chilly\",\n      \"quantity\": 1,\n      \"total_price\": \"297490\"\n    },\n    {\n      \"name\": \"Udang Telur Asin - Regular\",\n      \"quantity\": 1,\n      \"total_price\": \"47500\"\n    },\n    {\n      \"name\": \"Kailan 2 Rasa\",\n      \"quantity\": 1,\n      \"total_price\": \"45000\"\n    },\n    {\n      \"name\": \"Mantau - 2 pcs\",\n      \"quantity\": 1,\n      \"total_price\": \"25000\"\n    },\n    {\n      \"name\": \"Sweet Tea\",\n      \"quantity\": 2,\n      \"total_price\": \"16000\"\n    },\n    {\n      \"name\": \"Nasi Putih\",\n      \"quantity\": 7,\n      \"total_price\": \"42000\"\n    },\n    {\n      \"name\": \"Mantau - 3 pcs\",\n      \"quantity\": 1,\n      \"total_price\": \"37500\"\n    }\n  ],\n  \"subtotal\": \"618490\",\n  \"tax\": \"61849\"\n}"
+}

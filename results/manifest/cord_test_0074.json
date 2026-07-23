@@ -1,0 +1,106 @@
+{
+  "doc_id": "cord_test_0074",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "FISH & CO.",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "USD",
+    "items": [
+      {
+        "name": "BLACKCURRANT",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "32000"
+      },
+      {
+        "name": "SPRITE",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "32000"
+      },
+      {
+        "name": "GRILLED CALAMARI",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "85000"
+      },
+      {
+        "name": "DINE FOR 2",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "129000"
+      }
+    ],
+    "subtotal": "278000",
+    "tax": "30024",
+    "service_charge": "22240",
+    "discount": null,
+    "total": "330264",
+    "payment_method": "unknown"
+  },
+  "raw_samples": [
+    {
+      "total": "330264",
+      "items": [
+        {
+          "name": "BLACKCURRANT",
+          "quantity": 1,
+          "total_price": "32000"
+        },
+        {
+          "name": "SPRITE",
+          "quantity": 1,
+          "total_price": "32000"
+        },
+        {
+          "name": "GRILLED CALAMARI",
+          "quantity": 1,
+          "total_price": "85000"
+        },
+        {
+          "name": "DINE FOR 2",
+          "quantity": 1,
+          "total_price": "129000"
+        }
+      ],
+      "subtotal": "278000",
+      "service_charge": "22240",
+      "tax": "30024"
+    },
+    {
+      "store_name": "FISH & CO.",
+      "total": "330264",
+      "items": [
+        {
+          "name": "BLACKCURRANT",
+          "quantity": 1,
+          "total_price": "32000"
+        },
+        {
+          "name": "SPRITE",
+          "quantity": 1,
+          "total_price": "32000"
+        },
+        {
+          "name": "GRILLED CALAMARI",
+          "quantity": 1,
+          "total_price": "85000"
+        },
+        {
+          "name": "DINE FOR 2",
+          "quantity": 1,
+          "total_price": "129000"
+        }
+      ],
+      "subtotal": "278000",
+      "service_charge": "22240",
+      "tax": "30024"
+    }
+  ],
+  "attempts": 1,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"FISH & CO.\",\n  \"total\": \"330264\",\n  \"items\": [\n    {\n      \"name\": \"BLACKCURRANT\",\n      \"quantity\": 1,\n      \"total_price\": \"32000\"\n    },\n    {\n      \"name\": \"SPRITE\",\n      \"quantity\": 1,\n      \"total_price\": \"32000\"\n    },\n    {\n      \"name\": \"GRILLED CALAMARI\",\n      \"quantity\": 1,\n      \"total_price\": \"85000\"\n    },\n    {\n      \"name\": \"DINE FOR 2\",\n      \"quantity\": 1,\n      \"total_price\": \"129000\"\n    }\n  ],\n  \"subtotal\": \"278000\",\n  \"service_charge\": \"22240\",\n  \"tax\": \"30024\"\n}"
+}

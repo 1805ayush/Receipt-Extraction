@@ -1,0 +1,55 @@
+{
+  "doc_id": "cord_test_0066",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "PILLOW DURIA",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "PILLOW DURIA",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "36364"
+      },
+      {
+        "name": "PLASTIK 25",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "0"
+      }
+    ],
+    "subtotal": "36364",
+    "tax": "3636",
+    "service_charge": null,
+    "discount": null,
+    "total": "40000",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "PILLOW DURIA",
+      "total": "40000",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "PILLOW DURIA",
+          "total_price": "36364"
+        },
+        {
+          "name": "PLASTIK 25",
+          "total_price": "0"
+        }
+      ],
+      "subtotal": "36364",
+      "tax": "3636",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"PILLOW DURIA\",\n  \"total\": \"40000\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"PILLOW DURIA\",\n      \"total_price\": \"36364\"\n    },\n    {\n      \"name\": \"PLASTIK 25\",\n      \"total_price\": \"0\"\n    }\n  ],\n  \"subtotal\": \"36364\",\n  \"tax\": \"3636\",\n  \"payment_method\": \"cash\"\n}"
+}

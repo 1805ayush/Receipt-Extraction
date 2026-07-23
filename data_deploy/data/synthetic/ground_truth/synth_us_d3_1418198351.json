@@ -1,0 +1,46 @@
+{
+  "store_name": "BLUE OAK GROCERY",
+  "store_address": "1420 Magnolia Ave",
+  "store_phone": "(203) 917-5833",
+  "date": "2025-04-13",
+  "time": "17:53",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Cheddar 8oz",
+      "quantity": "3",
+      "unit_price": "4.49",
+      "total_price": "13.47"
+    },
+    {
+      "name": "Paper Towels",
+      "quantity": "2",
+      "unit_price": "9.61",
+      "total_price": "19.22"
+    },
+    {
+      "name": "Trail Mix",
+      "quantity": "2",
+      "unit_price": "5.17",
+      "total_price": "10.34"
+    },
+    {
+      "name": "Paper Towels",
+      "quantity": "2",
+      "unit_price": "8.49",
+      "total_price": "16.98"
+    },
+    {
+      "name": "Sourdough Loaf",
+      "quantity": "1",
+      "unit_price": "4.92",
+      "total_price": "4.92"
+    }
+  ],
+  "subtotal": "64.93",
+  "tax": "5.36",
+  "service_charge": null,
+  "discount": null,
+  "total": "70.29",
+  "payment_method": "mobile"
+}

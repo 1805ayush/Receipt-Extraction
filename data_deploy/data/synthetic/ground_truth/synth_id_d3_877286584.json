@@ -1,0 +1,46 @@
+{
+  "store_name": "Sate Khas Senayan",
+  "store_address": "Jl. Raya Ubud No.44",
+  "store_phone": "05026466580",
+  "date": "2025-01-06",
+  "time": "16:28",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Jus Alpukat",
+      "quantity": "3",
+      "unit_price": "25720",
+      "total_price": "77160"
+    },
+    {
+      "name": "Ayam Bakar",
+      "quantity": "1",
+      "unit_price": "48882",
+      "total_price": "48882"
+    },
+    {
+      "name": "Kopi Susu",
+      "quantity": "2",
+      "unit_price": "30813",
+      "total_price": "61626"
+    },
+    {
+      "name": "Es Teh Manis",
+      "quantity": "1",
+      "unit_price": "12559",
+      "total_price": "12559"
+    },
+    {
+      "name": "Es Teh Manis",
+      "quantity": "1",
+      "unit_price": "11342",
+      "total_price": "11342"
+    }
+  ],
+  "subtotal": "211569",
+  "tax": "21157",
+  "service_charge": "10578",
+  "discount": null,
+  "total": "243304",
+  "payment_method": "cash"
+}

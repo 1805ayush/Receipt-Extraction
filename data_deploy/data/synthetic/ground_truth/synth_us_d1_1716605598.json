@@ -1,0 +1,46 @@
+{
+  "store_name": "MAPLE & MAIN BOOKS",
+  "store_address": "12 Market Square",
+  "store_phone": "(777) 604-8130",
+  "date": "2025-02-02",
+  "time": "07:31",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Ground Coffee 12oz",
+      "quantity": "3",
+      "unit_price": "12.21",
+      "total_price": "36.63"
+    },
+    {
+      "name": "AA Batteries 4pk",
+      "quantity": "2",
+      "unit_price": "6.03",
+      "total_price": "12.06"
+    },
+    {
+      "name": "Paper Towels",
+      "quantity": "2",
+      "unit_price": "6.29",
+      "total_price": "12.58"
+    },
+    {
+      "name": "Dish Soap",
+      "quantity": "2",
+      "unit_price": "2.59",
+      "total_price": "5.18"
+    },
+    {
+      "name": "Paper Towels",
+      "quantity": "1",
+      "unit_price": "6.07",
+      "total_price": "6.07"
+    }
+  ],
+  "subtotal": "72.52",
+  "tax": "5.98",
+  "service_charge": null,
+  "discount": null,
+  "total": "78.50",
+  "payment_method": "cash"
+}

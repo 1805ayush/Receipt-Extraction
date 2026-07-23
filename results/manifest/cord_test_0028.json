@@ -1,0 +1,117 @@
+{
+  "doc_id": "cord_test_0028",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Unknown",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "USD",
+    "items": [
+      {
+        "name": "SAMGYOPSAL",
+        "quantity": "2",
+        "unit_price": null,
+        "total_price": "194000"
+      },
+      {
+        "name": "SUL LUNG TANG",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "75000"
+      },
+      {
+        "name": "MAKOLI",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "100000"
+      }
+    ],
+    "subtotal": "369000",
+    "tax": "38745",
+    "service_charge": "18450",
+    "discount": "0",
+    "total": "426195",
+    "payment_method": "unknown"
+  },
+  "raw_samples": [
+    {
+      "total": "426195",
+      "items": [
+        {
+          "name": "SAMGYOPSAL",
+          "quantity": 2,
+          "total_price": "194000"
+        },
+        {
+          "name": "SUL LUNG TANG",
+          "quantity": 1,
+          "total_price": "75000"
+        },
+        {
+          "name": "MAKOLI",
+          "quantity": 1,
+          "total_price": "100000"
+        }
+      ],
+      "subtotal": "369000",
+      "service_charge": "18450",
+      "tax": "38745",
+      "discount": "0"
+    },
+    {
+      "store_name": null,
+      "total": "426195",
+      "items": [
+        {
+          "name": "SAMGYOPSAL",
+          "quantity": 2,
+          "total_price": "194000"
+        },
+        {
+          "name": "SUL LUNG TANG",
+          "quantity": 1,
+          "total_price": "75000"
+        },
+        {
+          "name": "MAKOLI",
+          "quantity": 1,
+          "total_price": "100000"
+        }
+      ],
+      "subtotal": "369000",
+      "service_charge": "18450",
+      "tax": "38745",
+      "discount": "0"
+    },
+    {
+      "store_name": "Unknown",
+      "total": "426195",
+      "items": [
+        {
+          "name": "SAMGYOPSAL",
+          "quantity": 2,
+          "total_price": "194000"
+        },
+        {
+          "name": "SUL LUNG TANG",
+          "quantity": 1,
+          "total_price": "75000"
+        },
+        {
+          "name": "MAKOLI",
+          "quantity": 1,
+          "total_price": "100000"
+        }
+      ],
+      "subtotal": "369000",
+      "service_charge": "18450",
+      "tax": "38745",
+      "discount": "0"
+    }
+  ],
+  "attempts": 2,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Unknown\",\n  \"total\": \"426195\",\n  \"items\": [\n    {\n      \"name\": \"SAMGYOPSAL\",\n      \"quantity\": 2,\n      \"total_price\": \"194000\"\n    },\n    {\n      \"name\": \"SUL LUNG TANG\",\n      \"quantity\": 1,\n      \"total_price\": \"75000\"\n    },\n    {\n      \"name\": \"MAKOLI\",\n      \"quantity\": 1,\n      \"total_price\": \"100000\"\n    }\n  ],\n  \"subtotal\": \"369000\",\n  \"service_charge\": \"18450\",\n  \"tax\": \"38745\",\n  \"discount\": \"0\"\n}"
+}

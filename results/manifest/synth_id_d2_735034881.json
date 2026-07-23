@@ -1,0 +1,52 @@
+{
+  "doc_id": "synth_id_d2_735034881",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "AYAM GEPREK JOSS",
+    "store_address": "Jl. Legian No.112",
+    "store_phone": "01017768446",
+    "date": "2024-07-09",
+    "time": "14:06:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Es Teh Manis",
+        "quantity": "2",
+        "unit_price": "12176",
+        "total_price": "24352"
+      }
+    ],
+    "subtotal": "24352",
+    "tax": "2435",
+    "service_charge": "1218",
+    "discount": null,
+    "total": "28005",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "AYAM GEPREK JOSS",
+      "total": "28005",
+      "store_address": "Jl. Legian No.112",
+      "store_phone": "01017768446",
+      "date": "2024-07-09",
+      "time": "14:06",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Es Teh Manis",
+          "quantity": "2",
+          "unit_price": "12176",
+          "total_price": "24352"
+        }
+      ],
+      "subtotal": "24352",
+      "tax": "2435",
+      "service_charge": "1218",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"AYAM GEPREK JOSS\",\n  \"total\": \"28005\",\n  \"store_address\": \"Jl. Legian No.112\",\n  \"store_phone\": \"01017768446\",\n  \"date\": \"2024-07-09\",\n  \"time\": \"14:06\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Es Teh Manis\",\n      \"quantity\": \"2\",\n      \"unit_price\": \"12176\",\n      \"total_price\": \"24352\"\n    }\n  ],\n  \"subtotal\": \"24352\",\n  \"tax\": \"2435\",\n  \"service_charge\": \"1218\",\n  \"payment_method\": \"card\"\n}"
+}

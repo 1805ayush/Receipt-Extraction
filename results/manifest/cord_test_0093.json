@@ -1,0 +1,58 @@
+{
+  "doc_id": "cord_test_0093",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "KOI TEA",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "USD",
+    "items": [
+      {
+        "name": "THAI ICED TEA (L)",
+        "quantity": "1",
+        "unit_price": "16363",
+        "total_price": "16363"
+      }
+    ],
+    "subtotal": "16363",
+    "tax": "1636",
+    "service_charge": null,
+    "discount": null,
+    "total": "17999",
+    "payment_method": "unknown"
+  },
+  "raw_samples": [
+    {
+      "total": "17999",
+      "items": [
+        {
+          "name": "THAI ICED TEA (L)",
+          "quantity": 1,
+          "unit_price": "16363",
+          "total_price": "16363"
+        }
+      ],
+      "subtotal": "16363",
+      "tax": "1636"
+    },
+    {
+      "store_name": "KOI TEA",
+      "total": "17999",
+      "items": [
+        {
+          "name": "THAI ICED TEA (L)",
+          "quantity": 1,
+          "unit_price": "16363",
+          "total_price": "16363"
+        }
+      ],
+      "subtotal": "16363",
+      "tax": "1636"
+    }
+  ],
+  "attempts": 1,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"KOI TEA\",\n  \"total\": \"17999\",\n  \"items\": [\n    {\n      \"name\": \"THAI ICED TEA (L)\",\n      \"quantity\": 1,\n      \"unit_price\": \"16363\",\n      \"total_price\": \"16363\"\n    }\n  ],\n  \"subtotal\": \"16363\",\n  \"tax\": \"1636\"\n}"
+}

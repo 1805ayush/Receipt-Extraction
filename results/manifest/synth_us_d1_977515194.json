@@ -1,0 +1,123 @@
+{
+  "doc_id": "synth_us_d1_977515194",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "SUNRISE CAFE",
+    "store_address": "701 Lakeview Blvd",
+    "store_phone": "(481) 776-4942",
+    "date": "2024-04-12",
+    "time": "10:18:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Cheddar 8oz",
+        "quantity": "2",
+        "unit_price": "4.53",
+        "total_price": "9.06"
+      },
+      {
+        "name": "Sparkling Water 6pk",
+        "quantity": "3",
+        "unit_price": "6.74",
+        "total_price": "20.22"
+      },
+      {
+        "name": "Cold Brew 16oz",
+        "quantity": "1",
+        "unit_price": "4.45",
+        "total_price": "4.45"
+      },
+      {
+        "name": "Sparkling Water 6pk",
+        "quantity": "1",
+        "unit_price": "5.71",
+        "total_price": "5.71"
+      },
+      {
+        "name": "Ground Coffee 12oz",
+        "quantity": "1",
+        "unit_price": "10.85",
+        "total_price": "10.85"
+      },
+      {
+        "name": "Sparkling Water 6pk",
+        "quantity": "2",
+        "unit_price": "6.96",
+        "total_price": "13.92"
+      },
+      {
+        "name": "Sourdough Loaf",
+        "quantity": "1",
+        "unit_price": "4.33",
+        "total_price": "4.33"
+      }
+    ],
+    "subtotal": "68.54",
+    "tax": "5.65",
+    "service_charge": null,
+    "discount": null,
+    "total": "74.19",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "SUNRISE CAFE",
+      "total": "74.19",
+      "store_address": "701 Lakeview Blvd",
+      "store_phone": "(481) 776-4942",
+      "date": "2024-04-12",
+      "time": "10:18",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Cheddar 8oz",
+          "quantity": 2,
+          "unit_price": "4.53",
+          "total_price": "9.06"
+        },
+        {
+          "name": "Sparkling Water 6pk",
+          "quantity": 3,
+          "unit_price": "6.74",
+          "total_price": "20.22"
+        },
+        {
+          "name": "Cold Brew 16oz",
+          "quantity": 1,
+          "unit_price": "4.45",
+          "total_price": "4.45"
+        },
+        {
+          "name": "Sparkling Water 6pk",
+          "quantity": 1,
+          "unit_price": "5.71",
+          "total_price": "5.71"
+        },
+        {
+          "name": "Ground Coffee 12oz",
+          "quantity": 1,
+          "unit_price": "10.85",
+          "total_price": "10.85"
+        },
+        {
+          "name": "Sparkling Water 6pk",
+          "quantity": 2,
+          "unit_price": "6.96",
+          "total_price": "13.92"
+        },
+        {
+          "name": "Sourdough Loaf",
+          "quantity": 1,
+          "unit_price": "4.33",
+          "total_price": "4.33"
+        }
+      ],
+      "subtotal": "68.54",
+      "tax": "5.65",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"SUNRISE CAFE\",\n  \"total\": \"74.19\",\n  \"store_address\": \"701 Lakeview Blvd\",\n  \"store_phone\": \"(481) 776-4942\",\n  \"date\": \"2024-04-12\",\n  \"time\": \"10:18\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Cheddar 8oz\",\n      \"quantity\": 2,\n      \"unit_price\": \"4.53\",\n      \"total_price\": \"9.06\"\n    },\n    {\n      \"name\": \"Sparkling Water 6pk\",\n      \"quantity\": 3,\n      \"unit_price\": \"6.74\",\n      \"total_price\": \"20.22\"\n    },\n    {\n      \"name\": \"Cold Brew 16oz\",\n      \"quantity\": 1,\n      \"unit_price\": \"4.45\",\n      \"total_price\": \"4.45\"\n    },\n    {\n      \"name\": \"Sparkling Water 6pk\",\n      \"quantity\": 1,\n      \"unit_price\": \"5.71\",\n      \"total_price\": \"5.71\"\n    },\n    {\n      \"name\": \"Ground Coffee 12oz\",\n      \"quantity\": 1,\n      \"unit_price\": \"10.85\",\n      \"total_price\": \"10.85\"\n    },\n    {\n      \"name\": \"Sparkling Water 6pk\",\n      \"quantity\": 2,\n      \"unit_price\": \"6.96\",\n      \"total_price\": \"13.92\"\n    },\n    {\n      \"name\": \"Sourdough Loaf\",\n      \"quantity\": 1,\n      \"unit_price\": \"4.33\",\n      \"total_price\": \"4.33\"\n    }\n  ],\n  \"subtotal\": \"68.54\",\n  \"tax\": \"5.65\",\n  \"payment_method\": \"cash\"\n}"
+}

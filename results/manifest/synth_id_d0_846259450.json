@@ -1,0 +1,76 @@
+{
+  "doc_id": "synth_id_d0_846259450",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "MIE ACEH TITI",
+    "store_address": "Jl. Sudirman Kav.5",
+    "store_phone": "02783540269",
+    "date": "2024-08-06",
+    "time": "16:02:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Gado-Gado",
+        "quantity": "3",
+        "unit_price": "29840",
+        "total_price": "89520"
+      },
+      {
+        "name": "Kerupuk",
+        "quantity": "2",
+        "unit_price": "4344",
+        "total_price": "8688"
+      },
+      {
+        "name": "Gado-Gado",
+        "quantity": "1",
+        "unit_price": "38120",
+        "total_price": "38120"
+      }
+    ],
+    "subtotal": "136328",
+    "tax": "13633",
+    "service_charge": "6816",
+    "discount": null,
+    "total": "156777",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "MIE ACEH TITI",
+      "total": "156777",
+      "store_address": "Jl. Sudirman Kav.5",
+      "store_phone": "02783540269",
+      "date": "2024-08-06",
+      "time": "16:02",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Gado-Gado",
+          "quantity": 3,
+          "unit_price": "29840",
+          "total_price": "89520"
+        },
+        {
+          "name": "Kerupuk",
+          "quantity": 2,
+          "unit_price": "4344",
+          "total_price": "8688"
+        },
+        {
+          "name": "Gado-Gado",
+          "quantity": 1,
+          "unit_price": "38120",
+          "total_price": "38120"
+        }
+      ],
+      "subtotal": "136328",
+      "tax": "13633",
+      "service_charge": "6816",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"MIE ACEH TITI\",\n  \"total\": \"156777\",\n  \"store_address\": \"Jl. Sudirman Kav.5\",\n  \"store_phone\": \"02783540269\",\n  \"date\": \"2024-08-06\",\n  \"time\": \"16:02\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Gado-Gado\",\n      \"quantity\": 3,\n      \"unit_price\": \"29840\",\n      \"total_price\": \"89520\"\n    },\n    {\n      \"name\": \"Kerupuk\",\n      \"quantity\": 2,\n      \"unit_price\": \"4344\",\n      \"total_price\": \"8688\"\n    },\n    {\n      \"name\": \"Gado-Gado\",\n      \"quantity\": 1,\n      \"unit_price\": \"38120\",\n      \"total_price\": \"38120\"\n    }\n  ],\n  \"subtotal\": \"136328\",\n  \"tax\": \"13633\",\n  \"service_charge\": \"6816\",\n  \"payment_method\": \"cash\"\n}"
+}

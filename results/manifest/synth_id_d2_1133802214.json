@@ -1,0 +1,64 @@
+{
+  "doc_id": "synth_id_d2_1133802214",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Toko Sembako Makmur",
+    "store_address": "Jl. Sudirman Kav.5",
+    "store_phone": "09006328704",
+    "date": "2025-02-09",
+    "time": "15:40:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Jus Alpukat",
+        "quantity": "1",
+        "unit_price": "21288",
+        "total_price": "21288"
+      },
+      {
+        "name": "Es Teh Manis",
+        "quantity": "1",
+        "unit_price": "11535",
+        "total_price": "11535"
+      }
+    ],
+    "subtotal": "32823",
+    "tax": "3282",
+    "service_charge": "1641",
+    "discount": null,
+    "total": "37746",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Toko Sembako Makmur",
+      "total": "37746",
+      "store_address": "Jl. Sudirman Kav.5",
+      "store_phone": "09006328704",
+      "date": "2025-02-09",
+      "time": "15:40",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Jus Alpukat",
+          "quantity": 1,
+          "unit_price": "21288",
+          "total_price": "21288"
+        },
+        {
+          "name": "Es Teh Manis",
+          "quantity": 1,
+          "unit_price": "11535",
+          "total_price": "11535"
+        }
+      ],
+      "subtotal": "32823",
+      "tax": "3282",
+      "service_charge": "1641",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Toko Sembako Makmur\",\n  \"total\": \"37746\",\n  \"store_address\": \"Jl. Sudirman Kav.5\",\n  \"store_phone\": \"09006328704\",\n  \"date\": \"2025-02-09\",\n  \"time\": \"15:40\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Jus Alpukat\",\n      \"quantity\": 1,\n      \"unit_price\": \"21288\",\n      \"total_price\": \"21288\"\n    },\n    {\n      \"name\": \"Es Teh Manis\",\n      \"quantity\": 1,\n      \"unit_price\": \"11535\",\n      \"total_price\": \"11535\"\n    }\n  ],\n  \"subtotal\": \"32823\",\n  \"tax\": \"3282\",\n  \"service_charge\": \"1641\",\n  \"payment_method\": \"cash\"\n}"
+}

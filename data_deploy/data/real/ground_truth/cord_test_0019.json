@@ -1,0 +1,28 @@
+{
+  "store_name": "CORD receipt",
+  "store_address": null,
+  "store_phone": null,
+  "date": null,
+  "time": null,
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "AMBUSH DBL CHS",
+      "quantity": "4",
+      "unit_price": null,
+      "total_price": "60000"
+    },
+    {
+      "name": "AMBUSH CHS BUR",
+      "quantity": "10",
+      "unit_price": null,
+      "total_price": "100000"
+    }
+  ],
+  "subtotal": "160000",
+  "tax": "16000",
+  "service_charge": null,
+  "discount": null,
+  "total": "176000",
+  "payment_method": "unknown"
+}

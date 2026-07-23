@@ -1,0 +1,51 @@
+{
+  "doc_id": "synth_us_d0_1558990517",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "SUNRISE CAFE",
+    "store_address": "88 Harbor St",
+    "store_phone": "(739) 316-5261",
+    "date": "2024-12-23",
+    "time": "08:10:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Bananas /lb",
+        "quantity": "3",
+        "unit_price": "0.65",
+        "total_price": "1.95"
+      }
+    ],
+    "subtotal": "1.95",
+    "tax": "0.16",
+    "service_charge": null,
+    "discount": null,
+    "total": "2.11",
+    "payment_method": "mobile"
+  },
+  "raw_samples": [
+    {
+      "store_name": "SUNRISE CAFE",
+      "total": "2.11",
+      "store_address": "88 Harbor St",
+      "store_phone": "(739) 316-5261",
+      "date": "2024-12-23",
+      "time": "08:10",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Bananas /lb",
+          "quantity": "3",
+          "unit_price": "0.65",
+          "total_price": "1.95"
+        }
+      ],
+      "subtotal": "1.95",
+      "tax": "0.16",
+      "payment_method": "mobile"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"SUNRISE CAFE\",\n  \"total\": \"2.11\",\n  \"store_address\": \"88 Harbor St\",\n  \"store_phone\": \"(739) 316-5261\",\n  \"date\": \"2024-12-23\",\n  \"time\": \"08:10\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Bananas /lb\",\n      \"quantity\": \"3\",\n      \"unit_price\": \"0.65\",\n      \"total_price\": \"1.95\"\n    }\n  ],\n  \"subtotal\": \"1.95\",\n  \"tax\": \"0.16\",\n  \"payment_method\": \"mobile\"\n}"
+}

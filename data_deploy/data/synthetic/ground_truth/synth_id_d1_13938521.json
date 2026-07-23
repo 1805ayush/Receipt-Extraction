@@ -1,0 +1,40 @@
+{
+  "store_name": "Toko Sembako Makmur",
+  "store_address": "Jl. Gajah Mada No.20",
+  "store_phone": "01350197172",
+  "date": "2025-01-08",
+  "time": "22:48",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Mie Goreng",
+      "quantity": "2",
+      "unit_price": "34946",
+      "total_price": "69892"
+    },
+    {
+      "name": "Sate Ayam 10",
+      "quantity": "1",
+      "unit_price": "44986",
+      "total_price": "44986"
+    },
+    {
+      "name": "Kerupuk",
+      "quantity": "1",
+      "unit_price": "6184",
+      "total_price": "6184"
+    },
+    {
+      "name": "Nasi Campur",
+      "quantity": "2",
+      "unit_price": "46461",
+      "total_price": "92922"
+    }
+  ],
+  "subtotal": "213984",
+  "tax": "21398",
+  "service_charge": "10699",
+  "discount": null,
+  "total": "246081",
+  "payment_method": "mobile"
+}

@@ -1,0 +1,65 @@
+{
+  "doc_id": "synth_id_d1_464267175",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Nasi Padang Sederhana",
+    "store_address": "Jl. Malioboro No.7",
+    "store_phone": "03345655726",
+    "date": "2024-11-24",
+    "time": "07:48:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Ayam Bakar",
+        "quantity": "1",
+        "unit_price": "30651",
+        "total_price": "30651"
+      },
+      {
+        "name": "Nasi Campur",
+        "quantity": "1",
+        "unit_price": "41194",
+        "total_price": "41194"
+      }
+    ],
+    "subtotal": "71845",
+    "tax": "7185",
+    "service_charge": "3592",
+    "discount": "7185",
+    "total": "75437",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Nasi Padang Sederhana",
+      "total": "75437",
+      "store_address": "Jl. Malioboro No.7",
+      "store_phone": "03345655726",
+      "date": "2024-11-24",
+      "time": "07:48",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Ayam Bakar",
+          "quantity": 1,
+          "unit_price": "30651",
+          "total_price": "30651"
+        },
+        {
+          "name": "Nasi Campur",
+          "quantity": 1,
+          "unit_price": "41194",
+          "total_price": "41194"
+        }
+      ],
+      "subtotal": "71845",
+      "tax": "7185",
+      "service_charge": "3592",
+      "discount": "7185",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Nasi Padang Sederhana\",\n  \"total\": \"75437\",\n  \"store_address\": \"Jl. Malioboro No.7\",\n  \"store_phone\": \"03345655726\",\n  \"date\": \"2024-11-24\",\n  \"time\": \"07:48\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Ayam Bakar\",\n      \"quantity\": 1,\n      \"unit_price\": \"30651\",\n      \"total_price\": \"30651\"\n    },\n    {\n      \"name\": \"Nasi Campur\",\n      \"quantity\": 1,\n      \"unit_price\": \"41194\",\n      \"total_price\": \"41194\"\n    }\n  ],\n  \"subtotal\": \"71845\",\n  \"tax\": \"7185\",\n  \"service_charge\": \"3592\",\n  \"discount\": \"7185\",\n  \"payment_method\": \"cash\"\n}"
+}

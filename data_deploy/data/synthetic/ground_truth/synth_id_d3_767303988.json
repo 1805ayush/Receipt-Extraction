@@ -1,0 +1,52 @@
+{
+  "store_name": "Toko Sembako Makmur",
+  "store_address": "Jl. Raya Ubud No.44",
+  "store_phone": "07720587984",
+  "date": "2025-08-19",
+  "time": "17:37",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Jus Alpukat",
+      "quantity": "1",
+      "unit_price": "20789",
+      "total_price": "20789"
+    },
+    {
+      "name": "Nasi Putih",
+      "quantity": "1",
+      "unit_price": "6674",
+      "total_price": "6674"
+    },
+    {
+      "name": "Es Teh Manis",
+      "quantity": "1",
+      "unit_price": "9581",
+      "total_price": "9581"
+    },
+    {
+      "name": "Nasi Putih",
+      "quantity": "1",
+      "unit_price": "7942",
+      "total_price": "7942"
+    },
+    {
+      "name": "Sate Ayam 10",
+      "quantity": "1",
+      "unit_price": "44146",
+      "total_price": "44146"
+    },
+    {
+      "name": "Ayam Bakar",
+      "quantity": "2",
+      "unit_price": "35170",
+      "total_price": "70340"
+    }
+  ],
+  "subtotal": "159472",
+  "tax": "15947",
+  "service_charge": "7974",
+  "discount": null,
+  "total": "183393",
+  "payment_method": "card"
+}

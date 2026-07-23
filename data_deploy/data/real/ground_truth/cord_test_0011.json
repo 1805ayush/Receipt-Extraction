@@ -1,0 +1,22 @@
+{
+  "store_name": "CORD receipt",
+  "store_address": null,
+  "store_phone": null,
+  "date": null,
+  "time": null,
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "BANABERRY FRESH CREAM CAK",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "230000"
+    }
+  ],
+  "subtotal": null,
+  "tax": null,
+  "service_charge": null,
+  "discount": null,
+  "total": "230000",
+  "payment_method": "unknown"
+}

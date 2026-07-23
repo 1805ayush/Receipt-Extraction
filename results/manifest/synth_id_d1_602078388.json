@@ -1,0 +1,52 @@
+{
+  "doc_id": "synth_id_d1_602078388",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "WARUNG BALI SARI",
+    "store_address": "Jl. Gajah Mada No.20",
+    "store_phone": "05026025871",
+    "date": "2024-05-17",
+    "time": "21:34:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Ayam Bakar",
+        "quantity": "1",
+        "unit_price": "46128",
+        "total_price": "46128"
+      }
+    ],
+    "subtotal": "46128",
+    "tax": "4613",
+    "service_charge": "2306",
+    "discount": null,
+    "total": "53047",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "WARUNG BALI SARI",
+      "total": "53047",
+      "store_address": "Jl. Gajah Mada No.20",
+      "store_phone": "05026025871",
+      "date": "2024-05-17",
+      "time": "21:34",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Ayam Bakar",
+          "quantity": 1,
+          "unit_price": "46128",
+          "total_price": "46128"
+        }
+      ],
+      "subtotal": "46128",
+      "tax": "4613",
+      "service_charge": "2306",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"WARUNG BALI SARI\",\n  \"total\": \"53047\",\n  \"store_address\": \"Jl. Gajah Mada No.20\",\n  \"store_phone\": \"05026025871\",\n  \"date\": \"2024-05-17\",\n  \"time\": \"21:34\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Ayam Bakar\",\n      \"quantity\": 1,\n      \"unit_price\": \"46128\",\n      \"total_price\": \"46128\"\n    }\n  ],\n  \"subtotal\": \"46128\",\n  \"tax\": \"4613\",\n  \"service_charge\": \"2306\",\n  \"payment_method\": \"card\"\n}"
+}

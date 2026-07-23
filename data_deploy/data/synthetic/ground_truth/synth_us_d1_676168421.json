@@ -1,0 +1,28 @@
+{
+  "store_name": "SUNRISE CAFE",
+  "store_address": "701 Lakeview Blvd",
+  "store_phone": "(827) 588-5677",
+  "date": "2024-02-15",
+  "time": "17:24",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Trail Mix",
+      "quantity": "1",
+      "unit_price": "4.33",
+      "total_price": "4.33"
+    },
+    {
+      "name": "Trail Mix",
+      "quantity": "1",
+      "unit_price": "4.87",
+      "total_price": "4.87"
+    }
+  ],
+  "subtotal": "9.20",
+  "tax": "0.76",
+  "service_charge": null,
+  "discount": null,
+  "total": "9.96",
+  "payment_method": "card"
+}

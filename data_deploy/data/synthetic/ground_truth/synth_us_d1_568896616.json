@@ -1,0 +1,52 @@
+{
+  "store_name": "MAPLE & MAIN BOOKS",
+  "store_address": "12 Market Square",
+  "store_phone": "(276) 396-8389",
+  "date": "2025-08-21",
+  "time": "19:12",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Dish Soap",
+      "quantity": "3",
+      "unit_price": "3.87",
+      "total_price": "11.61"
+    },
+    {
+      "name": "Dish Soap",
+      "quantity": "1",
+      "unit_price": "3.03",
+      "total_price": "3.03"
+    },
+    {
+      "name": "Turkey Sandwich",
+      "quantity": "2",
+      "unit_price": "9.49",
+      "total_price": "18.98"
+    },
+    {
+      "name": "Sparkling Water 6pk",
+      "quantity": "1",
+      "unit_price": "5.07",
+      "total_price": "5.07"
+    },
+    {
+      "name": "AA Batteries 4pk",
+      "quantity": "1",
+      "unit_price": "8.60",
+      "total_price": "8.60"
+    },
+    {
+      "name": "Sourdough Loaf",
+      "quantity": "3",
+      "unit_price": "6.49",
+      "total_price": "19.47"
+    }
+  ],
+  "subtotal": "66.76",
+  "tax": "5.51",
+  "service_charge": null,
+  "discount": null,
+  "total": "72.27",
+  "payment_method": "card"
+}

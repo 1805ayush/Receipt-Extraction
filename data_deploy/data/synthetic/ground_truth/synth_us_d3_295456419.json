@@ -1,0 +1,28 @@
+{
+  "store_name": "PORT CITY HARDWARE",
+  "store_address": "88 Harbor St",
+  "store_phone": "(302) 556-4047",
+  "date": "2025-07-16",
+  "time": "10:38",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Cheddar 8oz",
+      "quantity": "3",
+      "unit_price": "3.58",
+      "total_price": "10.74"
+    },
+    {
+      "name": "Cold Brew 16oz",
+      "quantity": "2",
+      "unit_price": "4.30",
+      "total_price": "8.60"
+    }
+  ],
+  "subtotal": "19.34",
+  "tax": "1.60",
+  "service_charge": null,
+  "discount": null,
+  "total": "20.94",
+  "payment_method": "mobile"
+}

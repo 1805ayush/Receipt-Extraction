@@ -1,0 +1,52 @@
+{
+  "doc_id": "synth_id_d1_323775634",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "WARUNG BALI SARI",
+    "store_address": "Jl. Sudirman Kav.5",
+    "store_phone": "07095924477",
+    "date": "2024-02-01",
+    "time": "10:37:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Es Teh Manis",
+        "quantity": "1",
+        "unit_price": "9496",
+        "total_price": "9496"
+      }
+    ],
+    "subtotal": "9496",
+    "tax": "950",
+    "service_charge": "475",
+    "discount": null,
+    "total": "10921",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "WARUNG BALI SARI",
+      "total": "10921",
+      "store_address": "Jl. Sudirman Kav.5",
+      "store_phone": "07095924477",
+      "date": "2024-02-01",
+      "time": "10:37",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Es Teh Manis",
+          "quantity": 1,
+          "unit_price": "9496",
+          "total_price": "9496"
+        }
+      ],
+      "subtotal": "9496",
+      "tax": "950",
+      "service_charge": "475",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"WARUNG BALI SARI\",\n  \"total\": \"10921\",\n  \"store_address\": \"Jl. Sudirman Kav.5\",\n  \"store_phone\": \"07095924477\",\n  \"date\": \"2024-02-01\",\n  \"time\": \"10:37\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Es Teh Manis\",\n      \"quantity\": 1,\n      \"unit_price\": \"9496\",\n      \"total_price\": \"9496\"\n    }\n  ],\n  \"subtotal\": \"9496\",\n  \"tax\": \"950\",\n  \"service_charge\": \"475\",\n  \"payment_method\": \"card\"\n}"
+}

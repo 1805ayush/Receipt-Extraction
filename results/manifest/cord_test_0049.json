@@ -1,0 +1,72 @@
+{
+  "doc_id": "cord_test_0049",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "BreadLife",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Ptgs Eggtart",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "12000"
+      },
+      {
+        "name": "Choco Melt",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "11000"
+      }
+    ],
+    "subtotal": "23000",
+    "tax": null,
+    "service_charge": null,
+    "discount": null,
+    "total": "23000",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "total": "23000",
+      "items": [
+        {
+          "name": "Ptgs Eggtart",
+          "quantity": 1,
+          "total_price": "12000"
+        },
+        {
+          "name": "Choco Melt",
+          "quantity": 1,
+          "total_price": "11000"
+        }
+      ],
+      "subtotal": "23000",
+      "payment_method": "cash"
+    },
+    {
+      "store_name": "BreadLife",
+      "total": "23000",
+      "items": [
+        {
+          "name": "Ptgs Eggtart",
+          "quantity": 1,
+          "total_price": "12000"
+        },
+        {
+          "name": "Choco Melt",
+          "quantity": 1,
+          "total_price": "11000"
+        }
+      ],
+      "subtotal": "23000",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 1,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"BreadLife\",\n  \"total\": \"23000\",\n  \"items\": [\n    {\n      \"name\": \"Ptgs Eggtart\",\n      \"quantity\": 1,\n      \"total_price\": \"12000\"\n    },\n    {\n      \"name\": \"Choco Melt\",\n      \"quantity\": 1,\n      \"total_price\": \"11000\"\n    }\n  ],\n  \"subtotal\": \"23000\",\n  \"payment_method\": \"cash\"\n}"
+}

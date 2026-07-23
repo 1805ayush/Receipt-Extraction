@@ -1,0 +1,22 @@
+{
+  "store_name": "Toko Sembako Makmur",
+  "store_address": "Jl. Gajah Mada No.20",
+  "store_phone": "07165150295",
+  "date": "2024-05-23",
+  "time": "12:54",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Kopi Susu",
+      "quantity": "1",
+      "unit_price": "19982",
+      "total_price": "19982"
+    }
+  ],
+  "subtotal": "19982",
+  "tax": "1998",
+  "service_charge": "999",
+  "discount": null,
+  "total": "22979",
+  "payment_method": "cash"
+}

@@ -1,0 +1,58 @@
+{
+  "store_name": "Sate Khas Senayan",
+  "store_address": "Jl. Legian No.112",
+  "store_phone": "07664333068",
+  "date": "2025-01-18",
+  "time": "16:42",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Kopi Susu",
+      "quantity": "1",
+      "unit_price": "20693",
+      "total_price": "20693"
+    },
+    {
+      "name": "Kerupuk",
+      "quantity": "2",
+      "unit_price": "4126",
+      "total_price": "8252"
+    },
+    {
+      "name": "Es Teh Manis",
+      "quantity": "1",
+      "unit_price": "17217",
+      "total_price": "17217"
+    },
+    {
+      "name": "Mie Goreng",
+      "quantity": "3",
+      "unit_price": "27701",
+      "total_price": "83103"
+    },
+    {
+      "name": "Nasi Campur",
+      "quantity": "2",
+      "unit_price": "65304",
+      "total_price": "130608"
+    },
+    {
+      "name": "Nasi Campur",
+      "quantity": "2",
+      "unit_price": "44943",
+      "total_price": "89886"
+    },
+    {
+      "name": "Jus Alpukat",
+      "quantity": "1",
+      "unit_price": "24875",
+      "total_price": "24875"
+    }
+  ],
+  "subtotal": "374634",
+  "tax": "37463",
+  "service_charge": "18732",
+  "discount": null,
+  "total": "430829",
+  "payment_method": "mobile"
+}

@@ -1,0 +1,22 @@
+{
+  "store_name": "CORD receipt",
+  "store_address": null,
+  "store_phone": null,
+  "date": null,
+  "time": null,
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Choco Devil",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "15909"
+    }
+  ],
+  "subtotal": "15909",
+  "tax": "1591",
+  "service_charge": null,
+  "discount": null,
+  "total": "17500",
+  "payment_method": "unknown"
+}

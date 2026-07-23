@@ -1,0 +1,76 @@
+{
+  "doc_id": "synth_us_d2_338258951",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Harbor Fuel & Go",
+    "store_address": "12 Market Square",
+    "store_phone": "(733) 415-1754",
+    "date": "2024-06-12",
+    "time": "16:36:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Ground Coffee 12oz",
+        "quantity": "2",
+        "unit_price": "11.34",
+        "total_price": "22.68"
+      },
+      {
+        "name": "Dish Soap",
+        "quantity": "1",
+        "unit_price": "3.61",
+        "total_price": "3.61"
+      },
+      {
+        "name": "Sourdough Loaf",
+        "quantity": "2",
+        "unit_price": "5.33",
+        "total_price": "10.66"
+      }
+    ],
+    "subtotal": "36.95",
+    "tax": "3.05",
+    "service_charge": null,
+    "discount": "3.70",
+    "total": "36.30",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Harbor Fuel & Go",
+      "total": "36.30",
+      "store_address": "12 Market Square",
+      "store_phone": "(733) 415-1754",
+      "date": "2024-06-12",
+      "time": "16:36",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Ground Coffee 12oz",
+          "quantity": 2,
+          "unit_price": "11.34",
+          "total_price": "22.68"
+        },
+        {
+          "name": "Dish Soap",
+          "quantity": 1,
+          "unit_price": "3.61",
+          "total_price": "3.61"
+        },
+        {
+          "name": "Sourdough Loaf",
+          "quantity": 2,
+          "unit_price": "5.33",
+          "total_price": "10.66"
+        }
+      ],
+      "subtotal": "36.95",
+      "tax": "3.05",
+      "discount": "3.70",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Harbor Fuel & Go\",\n  \"total\": \"36.30\",\n  \"store_address\": \"12 Market Square\",\n  \"store_phone\": \"(733) 415-1754\",\n  \"date\": \"2024-06-12\",\n  \"time\": \"16:36\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Ground Coffee 12oz\",\n      \"quantity\": 2,\n      \"unit_price\": \"11.34\",\n      \"total_price\": \"22.68\"\n    },\n    {\n      \"name\": \"Dish Soap\",\n      \"quantity\": 1,\n      \"unit_price\": \"3.61\",\n      \"total_price\": \"3.61\"\n    },\n    {\n      \"name\": \"Sourdough Loaf\",\n      \"quantity\": 2,\n      \"unit_price\": \"5.33\",\n      \"total_price\": \"10.66\"\n    }\n  ],\n  \"subtotal\": \"36.95\",\n  \"tax\": \"3.05\",\n  \"discount\": \"3.70\",\n  \"payment_method\": \"cash\"\n}"
+}

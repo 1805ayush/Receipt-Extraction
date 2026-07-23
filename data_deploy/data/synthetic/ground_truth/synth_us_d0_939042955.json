@@ -1,0 +1,46 @@
+{
+  "store_name": "Greenleaf Pharmacy",
+  "store_address": "88 Harbor St",
+  "store_phone": "(453) 940-3867",
+  "date": "2025-04-22",
+  "time": "14:09",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Bananas /lb",
+      "quantity": "2",
+      "unit_price": "0.70",
+      "total_price": "1.40"
+    },
+    {
+      "name": "Whole Milk 1gal",
+      "quantity": "2",
+      "unit_price": "4.00",
+      "total_price": "8.00"
+    },
+    {
+      "name": "Whole Milk 1gal",
+      "quantity": "3",
+      "unit_price": "3.51",
+      "total_price": "10.53"
+    },
+    {
+      "name": "Dish Soap",
+      "quantity": "1",
+      "unit_price": "4.03",
+      "total_price": "4.03"
+    },
+    {
+      "name": "Cold Brew 16oz",
+      "quantity": "2",
+      "unit_price": "3.78",
+      "total_price": "7.56"
+    }
+  ],
+  "subtotal": "31.52",
+  "tax": "2.60",
+  "service_charge": null,
+  "discount": null,
+  "total": "34.12",
+  "payment_method": "card"
+}

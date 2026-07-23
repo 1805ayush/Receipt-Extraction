@@ -1,0 +1,46 @@
+{
+  "store_name": "MAPLE & MAIN BOOKS",
+  "store_address": "88 Harbor St",
+  "store_phone": "(240) 494-2994",
+  "date": "2024-02-15",
+  "time": "14:51",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Dish Soap",
+      "quantity": "2",
+      "unit_price": "3.23",
+      "total_price": "6.46"
+    },
+    {
+      "name": "Cold Brew 16oz",
+      "quantity": "2",
+      "unit_price": "3.81",
+      "total_price": "7.62"
+    },
+    {
+      "name": "Cold Brew 16oz",
+      "quantity": "1",
+      "unit_price": "4.85",
+      "total_price": "4.85"
+    },
+    {
+      "name": "Trail Mix",
+      "quantity": "3",
+      "unit_price": "6.95",
+      "total_price": "20.85"
+    },
+    {
+      "name": "Paper Towels",
+      "quantity": "3",
+      "unit_price": "5.97",
+      "total_price": "17.91"
+    }
+  ],
+  "subtotal": "57.69",
+  "tax": "4.76",
+  "service_charge": null,
+  "discount": null,
+  "total": "62.45",
+  "payment_method": "mobile"
+}

@@ -1,0 +1,112 @@
+{
+  "doc_id": "synth_id_d3_576775951",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Sate Khas Senayan",
+    "store_address": "Jl. Raya Ubud No.44",
+    "store_phone": "05134053466",
+    "date": "2024-02-18",
+    "time": "14:09:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Es Teh Manis",
+        "quantity": "1",
+        "unit_price": "15695",
+        "total_price": "15695"
+      },
+      {
+        "name": "Sate Ayam 10",
+        "quantity": "1",
+        "unit_price": "55745",
+        "total_price": "55745"
+      },
+      {
+        "name": "Mie Goreng",
+        "quantity": "1",
+        "unit_price": "29728",
+        "total_price": "29728"
+      },
+      {
+        "name": "Ayam Bakar",
+        "quantity": "3",
+        "unit_price": "28857",
+        "total_price": "86571"
+      },
+      {
+        "name": "Es Teh Manis",
+        "quantity": "2",
+        "unit_price": "14980",
+        "total_price": "29960"
+      },
+      {
+        "name": "Ayam Bakar",
+        "quantity": "2",
+        "unit_price": "40370",
+        "total_price": "80740"
+      }
+    ],
+    "subtotal": "298439",
+    "tax": "29844",
+    "service_charge": "14922",
+    "discount": null,
+    "total": "343205",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Sate Khas Senayan",
+      "store_address": "Jl. Raya Ubud No.44",
+      "store_phone": "05134053466",
+      "date": "2024-02-18",
+      "time": "14:09",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Es Teh Manis",
+          "quantity": 1,
+          "unit_price": "15695",
+          "total_price": "15695"
+        },
+        {
+          "name": "Sate Ayam 10",
+          "quantity": 1,
+          "unit_price": "55745",
+          "total_price": "55745"
+        },
+        {
+          "name": "Mie Goreng",
+          "quantity": 1,
+          "unit_price": "29728",
+          "total_price": "29728"
+        },
+        {
+          "name": "Ayam Bakar",
+          "quantity": 3,
+          "unit_price": "28857",
+          "total_price": "86571"
+        },
+        {
+          "name": "Es Teh Manis",
+          "quantity": 2,
+          "unit_price": "14980",
+          "total_price": "29960"
+        },
+        {
+          "name": "Ayam Bakar",
+          "quantity": 2,
+          "unit_price": "40370",
+          "total_price": "80740"
+        }
+      ],
+      "subtotal": "298439",
+      "tax": "29844",
+      "service_charge": "14922",
+      "total": "343205",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Sate Khas Senayan\",\n  \"store_address\": \"Jl. Raya Ubud No.44\",\n  \"store_phone\": \"05134053466\",\n  \"date\": \"2024-02-18\",\n  \"time\": \"14:09\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Es Teh Manis\",\n      \"quantity\": 1,\n      \"unit_price\": \"15695\",\n      \"total_price\": \"15695\"\n    },\n    {\n      \"name\": \"Sate Ayam 10\",\n      \"quantity\": 1,\n      \"unit_price\": \"55745\",\n      \"total_price\": \"55745\"\n    },\n    {\n      \"name\": \"Mie Goreng\",\n      \"quantity\": 1,\n      \"unit_price\": \"29728\",\n      \"total_price\": \"29728\"\n    },\n    {\n      \"name\": \"Ayam Bakar\",\n      \"quantity\": 3,\n      \"unit_price\": \"28857\",\n      \"total_price\": \"86571\"\n    },\n    {\n      \"name\": \"Es Teh Manis\",\n      \"quantity\": 2,\n      \"unit_price\": \"14980\",\n      \"total_price\": \"29960\"\n    },\n    {\n      \"name\": \"Ayam Bakar\",\n      \"quantity\": 2,\n      \"unit_price\": \"40370\",\n      \"total_price\": \"80740\"\n    }\n  ],\n  \"subtotal\": \"298439\",\n  \"tax\": \"29844\",\n  \"service_charge\": \"14922\",\n  \"total\": \"343205\",\n  \"payment_method\": \"card\"\n}"
+}

@@ -1,0 +1,22 @@
+{
+  "store_name": "BAKMI GADJAH MADA",
+  "store_address": "Jl. Legian No.112",
+  "store_phone": "07867247791",
+  "date": "2025-02-07",
+  "time": "20:12",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Kerupuk",
+      "quantity": "1",
+      "unit_price": "4589",
+      "total_price": "4589"
+    }
+  ],
+  "subtotal": "4589",
+  "tax": "459",
+  "service_charge": "229",
+  "discount": null,
+  "total": "5277",
+  "payment_method": "cash"
+}

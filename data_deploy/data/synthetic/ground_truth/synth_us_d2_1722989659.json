@@ -1,0 +1,58 @@
+{
+  "store_name": "RIVERSIDE DELI",
+  "store_address": "12 Market Square",
+  "store_phone": "(232) 753-2722",
+  "date": "2025-06-23",
+  "time": "15:22",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Trail Mix",
+      "quantity": "1",
+      "unit_price": "6.42",
+      "total_price": "6.42"
+    },
+    {
+      "name": "Paper Towels",
+      "quantity": "2",
+      "unit_price": "8.58",
+      "total_price": "17.16"
+    },
+    {
+      "name": "Sourdough Loaf",
+      "quantity": "2",
+      "unit_price": "6.24",
+      "total_price": "12.48"
+    },
+    {
+      "name": "Sparkling Water 6pk",
+      "quantity": "1",
+      "unit_price": "4.29",
+      "total_price": "4.29"
+    },
+    {
+      "name": "Sourdough Loaf",
+      "quantity": "2",
+      "unit_price": "5.34",
+      "total_price": "10.68"
+    },
+    {
+      "name": "Sourdough Loaf",
+      "quantity": "2",
+      "unit_price": "5.50",
+      "total_price": "11.00"
+    },
+    {
+      "name": "Cold Brew 16oz",
+      "quantity": "2",
+      "unit_price": "4.46",
+      "total_price": "8.92"
+    }
+  ],
+  "subtotal": "70.95",
+  "tax": "5.85",
+  "service_charge": null,
+  "discount": null,
+  "total": "76.80",
+  "payment_method": "card"
+}

@@ -1,0 +1,58 @@
+{
+  "store_name": "Greenleaf Pharmacy",
+  "store_address": "3305 Twin Oaks Rd",
+  "store_phone": "(309) 616-5858",
+  "date": "2024-03-04",
+  "time": "16:07",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Sparkling Water 6pk",
+      "quantity": "2",
+      "unit_price": "4.00",
+      "total_price": "8.00"
+    },
+    {
+      "name": "Cold Brew 16oz",
+      "quantity": "1",
+      "unit_price": "4.17",
+      "total_price": "4.17"
+    },
+    {
+      "name": "Paper Towels",
+      "quantity": "1",
+      "unit_price": "9.84",
+      "total_price": "9.84"
+    },
+    {
+      "name": "Whole Milk 1gal",
+      "quantity": "1",
+      "unit_price": "4.86",
+      "total_price": "4.86"
+    },
+    {
+      "name": "Dish Soap",
+      "quantity": "1",
+      "unit_price": "2.85",
+      "total_price": "2.85"
+    },
+    {
+      "name": "AA Batteries 4pk",
+      "quantity": "1",
+      "unit_price": "6.21",
+      "total_price": "6.21"
+    },
+    {
+      "name": "Dish Soap",
+      "quantity": "1",
+      "unit_price": "3.15",
+      "total_price": "3.15"
+    }
+  ],
+  "subtotal": "39.08",
+  "tax": "3.22",
+  "service_charge": null,
+  "discount": null,
+  "total": "42.30",
+  "payment_method": "cash"
+}

@@ -1,0 +1,113 @@
+{
+  "doc_id": "synth_id_d2_469306919",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Kopi Kenangan",
+    "store_address": "Jl. Sudirman Kav.5",
+    "store_phone": "05970269882",
+    "date": "2025-06-28",
+    "time": "18:39:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Jus Alpukat",
+        "quantity": "2",
+        "unit_price": "23671",
+        "total_price": "47342"
+      },
+      {
+        "name": "Sate Ayam 10",
+        "quantity": "1",
+        "unit_price": "48426",
+        "total_price": "48426"
+      },
+      {
+        "name": "Mie Goreng",
+        "quantity": "2",
+        "unit_price": "24997",
+        "total_price": "49994"
+      },
+      {
+        "name": "Es Teh Manis",
+        "quantity": "1",
+        "unit_price": "10812",
+        "total_price": "10812"
+      },
+      {
+        "name": "Kerupuk",
+        "quantity": "2",
+        "unit_price": "4670",
+        "total_price": "9340"
+      },
+      {
+        "name": "Es Teh Manis",
+        "quantity": "1",
+        "unit_price": "9080",
+        "total_price": "9080"
+      }
+    ],
+    "subtotal": "174994",
+    "tax": "17499",
+    "service_charge": "8750",
+    "discount": "17499",
+    "total": "183744",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Kopi Kenangan",
+      "total": "183744",
+      "store_address": "Jl. Sudirman Kav.5",
+      "store_phone": "05970269882",
+      "date": "2025-06-28",
+      "time": "18:39",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Jus Alpukat",
+          "quantity": 2,
+          "unit_price": "23671",
+          "total_price": "47342"
+        },
+        {
+          "name": "Sate Ayam 10",
+          "quantity": 1,
+          "unit_price": "48426",
+          "total_price": "48426"
+        },
+        {
+          "name": "Mie Goreng",
+          "quantity": 2,
+          "unit_price": "24997",
+          "total_price": "49994"
+        },
+        {
+          "name": "Es Teh Manis",
+          "quantity": 1,
+          "unit_price": "10812",
+          "total_price": "10812"
+        },
+        {
+          "name": "Kerupuk",
+          "quantity": 2,
+          "unit_price": "4670",
+          "total_price": "9340"
+        },
+        {
+          "name": "Es Teh Manis",
+          "quantity": 1,
+          "unit_price": "9080",
+          "total_price": "9080"
+        }
+      ],
+      "subtotal": "174994",
+      "tax": "17499",
+      "service_charge": "8750",
+      "discount": "17499",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Kopi Kenangan\",\n  \"total\": \"183744\",\n  \"store_address\": \"Jl. Sudirman Kav.5\",\n  \"store_phone\": \"05970269882\",\n  \"date\": \"2025-06-28\",\n  \"time\": \"18:39\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Jus Alpukat\",\n      \"quantity\": 2,\n      \"unit_price\": \"23671\",\n      \"total_price\": \"47342\"\n    },\n    {\n      \"name\": \"Sate Ayam 10\",\n      \"quantity\": 1,\n      \"unit_price\": \"48426\",\n      \"total_price\": \"48426\"\n    },\n    {\n      \"name\": \"Mie Goreng\",\n      \"quantity\": 2,\n      \"unit_price\": \"24997\",\n      \"total_price\": \"49994\"\n    },\n    {\n      \"name\": \"Es Teh Manis\",\n      \"quantity\": 1,\n      \"unit_price\": \"10812\",\n      \"total_price\": \"10812\"\n    },\n    {\n      \"name\": \"Kerupuk\",\n      \"quantity\": 2,\n      \"unit_price\": \"4670\",\n      \"total_price\": \"9340\"\n    },\n    {\n      \"name\": \"Es Teh Manis\",\n      \"quantity\": 1,\n      \"unit_price\": \"9080\",\n      \"total_price\": \"9080\"\n    }\n  ],\n  \"subtotal\": \"174994\",\n  \"tax\": \"17499\",\n  \"service_charge\": \"8750\",\n  \"discount\": \"17499\",\n  \"payment_method\": \"card\"\n}"
+}

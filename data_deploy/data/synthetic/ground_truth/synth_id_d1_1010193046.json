@@ -1,0 +1,64 @@
+{
+  "store_name": "BAKMI GADJAH MADA",
+  "store_address": "Jl. Legian No.112",
+  "store_phone": "08013922528",
+  "date": "2025-02-18",
+  "time": "08:54",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Kerupuk",
+      "quantity": "2",
+      "unit_price": "3089",
+      "total_price": "6178"
+    },
+    {
+      "name": "Kerupuk",
+      "quantity": "1",
+      "unit_price": "3938",
+      "total_price": "3938"
+    },
+    {
+      "name": "Nasi Campur",
+      "quantity": "1",
+      "unit_price": "47269",
+      "total_price": "47269"
+    },
+    {
+      "name": "Kopi Susu",
+      "quantity": "1",
+      "unit_price": "25754",
+      "total_price": "25754"
+    },
+    {
+      "name": "Es Teh Manis",
+      "quantity": "1",
+      "unit_price": "10832",
+      "total_price": "10832"
+    },
+    {
+      "name": "Ayam Bakar",
+      "quantity": "2",
+      "unit_price": "48670",
+      "total_price": "97340"
+    },
+    {
+      "name": "Nasi Campur",
+      "quantity": "1",
+      "unit_price": "65513",
+      "total_price": "65513"
+    },
+    {
+      "name": "Jus Alpukat",
+      "quantity": "3",
+      "unit_price": "15825",
+      "total_price": "47475"
+    }
+  ],
+  "subtotal": "304299",
+  "tax": "30430",
+  "service_charge": "15215",
+  "discount": null,
+  "total": "349944",
+  "payment_method": "cash"
+}

@@ -1,0 +1,40 @@
+{
+  "store_name": "CORD receipt",
+  "store_address": null,
+  "store_phone": null,
+  "date": null,
+  "time": null,
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "TWIST DONUT",
+      "quantity": "2",
+      "unit_price": null,
+      "total_price": "18000"
+    },
+    {
+      "name": "BANANA DONUT",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "11000"
+    },
+    {
+      "name": "CREAMCHEESE BREAD",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "13000"
+    },
+    {
+      "name": "FRANKFRUT SAUSAGE ROLL",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "12000"
+    }
+  ],
+  "subtotal": null,
+  "tax": null,
+  "service_charge": null,
+  "discount": null,
+  "total": "54000",
+  "payment_method": "unknown"
+}

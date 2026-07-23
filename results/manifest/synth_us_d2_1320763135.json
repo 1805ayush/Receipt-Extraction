@@ -1,0 +1,63 @@
+{
+  "doc_id": "synth_us_d2_1320763135",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Greenleaf Pharmacy",
+    "store_address": "701 Lakeview Blvd",
+    "store_phone": "(214) 242-6837",
+    "date": "2024-01-14",
+    "time": "21:57:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Bananas /lb",
+        "quantity": "2",
+        "unit_price": "0.61",
+        "total_price": "1.22"
+      },
+      {
+        "name": "Turkey Sandwich",
+        "quantity": "1",
+        "unit_price": "9.01",
+        "total_price": "9.01"
+      }
+    ],
+    "subtotal": "10.23",
+    "tax": "0.84",
+    "service_charge": null,
+    "discount": null,
+    "total": "11.07",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Greenleaf Pharmacy",
+      "total": "11.07",
+      "store_address": "701 Lakeview Blvd",
+      "store_phone": "(214) 242-6837",
+      "date": "2024-01-14",
+      "time": "21:57",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Bananas /lb",
+          "quantity": 2,
+          "unit_price": "0.61",
+          "total_price": "1.22"
+        },
+        {
+          "name": "Turkey Sandwich",
+          "quantity": 1,
+          "unit_price": "9.01",
+          "total_price": "9.01"
+        }
+      ],
+      "subtotal": "10.23",
+      "tax": "0.84",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Greenleaf Pharmacy\",\n  \"total\": \"11.07\",\n  \"store_address\": \"701 Lakeview Blvd\",\n  \"store_phone\": \"(214) 242-6837\",\n  \"date\": \"2024-01-14\",\n  \"time\": \"21:57\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Bananas /lb\",\n      \"quantity\": 2,\n      \"unit_price\": \"0.61\",\n      \"total_price\": \"1.22\"\n    },\n    {\n      \"name\": \"Turkey Sandwich\",\n      \"quantity\": 1,\n      \"unit_price\": \"9.01\",\n      \"total_price\": \"9.01\"\n    }\n  ],\n  \"subtotal\": \"10.23\",\n  \"tax\": \"0.84\",\n  \"payment_method\": \"card\"\n}"
+}

@@ -1,0 +1,40 @@
+{
+  "store_name": "MAPLE & MAIN BOOKS",
+  "store_address": "88 Harbor St",
+  "store_phone": "(277) 893-3790",
+  "date": "2025-03-15",
+  "time": "18:11",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Paper Towels",
+      "quantity": "1",
+      "unit_price": "6.97",
+      "total_price": "6.97"
+    },
+    {
+      "name": "Turkey Sandwich",
+      "quantity": "3",
+      "unit_price": "7.67",
+      "total_price": "23.01"
+    },
+    {
+      "name": "Dish Soap",
+      "quantity": "3",
+      "unit_price": "4.06",
+      "total_price": "12.18"
+    },
+    {
+      "name": "AA Batteries 4pk",
+      "quantity": "2",
+      "unit_price": "6.24",
+      "total_price": "12.48"
+    }
+  ],
+  "subtotal": "54.64",
+  "tax": "4.51",
+  "service_charge": null,
+  "discount": null,
+  "total": "59.15",
+  "payment_method": "card"
+}

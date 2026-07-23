@@ -1,0 +1,87 @@
+{
+  "doc_id": "synth_us_d0_1457293575",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "SUNRISE CAFE",
+    "store_address": "701 Lakeview Blvd",
+    "store_phone": "(787) 938-3994",
+    "date": "2025-08-30",
+    "time": "19:42:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Trail Mix",
+        "quantity": "1",
+        "unit_price": "5.66",
+        "total_price": "5.66"
+      },
+      {
+        "name": "Sourdough Loaf",
+        "quantity": "1",
+        "unit_price": "5.01",
+        "total_price": "5.01"
+      },
+      {
+        "name": "Paper Towels",
+        "quantity": "3",
+        "unit_price": "7.52",
+        "total_price": "22.56"
+      },
+      {
+        "name": "Sparkling Water 6pk",
+        "quantity": "1",
+        "unit_price": "6.74",
+        "total_price": "6.74"
+      }
+    ],
+    "subtotal": "39.97",
+    "tax": "3.30",
+    "service_charge": null,
+    "discount": null,
+    "total": "43.27",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "SUNRISE CAFE",
+      "total": "43.27",
+      "store_address": "701 Lakeview Blvd",
+      "store_phone": "(787) 938-3994",
+      "date": "2025-08-30",
+      "time": "19:42",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Trail Mix",
+          "quantity": 1,
+          "unit_price": "5.66",
+          "total_price": "5.66"
+        },
+        {
+          "name": "Sourdough Loaf",
+          "quantity": 1,
+          "unit_price": "5.01",
+          "total_price": "5.01"
+        },
+        {
+          "name": "Paper Towels",
+          "quantity": 3,
+          "unit_price": "7.52",
+          "total_price": "22.56"
+        },
+        {
+          "name": "Sparkling Water 6pk",
+          "quantity": 1,
+          "unit_price": "6.74",
+          "total_price": "6.74"
+        }
+      ],
+      "subtotal": "39.97",
+      "tax": "3.30",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"SUNRISE CAFE\",\n  \"total\": \"43.27\",\n  \"store_address\": \"701 Lakeview Blvd\",\n  \"store_phone\": \"(787) 938-3994\",\n  \"date\": \"2025-08-30\",\n  \"time\": \"19:42\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Trail Mix\",\n      \"quantity\": 1,\n      \"unit_price\": \"5.66\",\n      \"total_price\": \"5.66\"\n    },\n    {\n      \"name\": \"Sourdough Loaf\",\n      \"quantity\": 1,\n      \"unit_price\": \"5.01\",\n      \"total_price\": \"5.01\"\n    },\n    {\n      \"name\": \"Paper Towels\",\n      \"quantity\": 3,\n      \"unit_price\": \"7.52\",\n      \"total_price\": \"22.56\"\n    },\n    {\n      \"name\": \"Sparkling Water 6pk\",\n      \"quantity\": 1,\n      \"unit_price\": \"6.74\",\n      \"total_price\": \"6.74\"\n    }\n  ],\n  \"subtotal\": \"39.97\",\n  \"tax\": \"3.30\",\n  \"payment_method\": \"cash\"\n}"
+}

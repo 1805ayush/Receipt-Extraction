@@ -1,0 +1,22 @@
+{
+  "store_name": "Kopi Kenangan",
+  "store_address": "Jl. Raya Ubud No.44",
+  "store_phone": "00778420613",
+  "date": "2024-05-02",
+  "time": "16:11",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Nasi Campur",
+      "quantity": "3",
+      "unit_price": "38067",
+      "total_price": "114201"
+    }
+  ],
+  "subtotal": "114201",
+  "tax": "11420",
+  "service_charge": "5710",
+  "discount": null,
+  "total": "131331",
+  "payment_method": "card"
+}

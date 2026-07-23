@@ -1,0 +1,40 @@
+{
+  "store_name": "CORD receipt",
+  "store_address": null,
+  "store_phone": null,
+  "date": null,
+  "time": null,
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "TAHU GORENG",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "28000"
+    },
+    {
+      "name": "CAKWE",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "17000"
+    },
+    {
+      "name": "PHO TAI CHIN(R)",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "63000"
+    },
+    {
+      "name": "TEA",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "11000"
+    }
+  ],
+  "subtotal": "119000",
+  "tax": "12733",
+  "service_charge": null,
+  "discount": null,
+  "total": "140063",
+  "payment_method": "unknown"
+}

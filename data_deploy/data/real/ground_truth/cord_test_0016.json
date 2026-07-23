@@ -1,0 +1,28 @@
+{
+  "store_name": "CORD receipt",
+  "store_address": null,
+  "store_phone": null,
+  "date": null,
+  "time": null,
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "[LG] BLACK SAKURA",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "59091"
+    },
+    {
+      "name": "IVINERAL WATER (bundling) 5k",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "4545"
+    }
+  ],
+  "subtotal": "63636",
+  "tax": "6364",
+  "service_charge": null,
+  "discount": null,
+  "total": "70000",
+  "payment_method": "unknown"
+}

@@ -1,0 +1,94 @@
+{
+  "doc_id": "cord_test_0082",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "CHITIN DAIRY LOADING",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Chocolate Log Cake",
+        "quantity": "1",
+        "unit_price": "115000",
+        "total_price": "115000"
+      },
+      {
+        "name": "Snowman Cake Chocolate",
+        "quantity": "1",
+        "unit_price": "60000",
+        "total_price": "60000"
+      },
+      {
+        "name": "Strawberry Log Cake",
+        "quantity": "2",
+        "unit_price": "105000",
+        "total_price": "210000"
+      }
+    ],
+    "subtotal": "385000",
+    "tax": null,
+    "service_charge": null,
+    "discount": null,
+    "total": "385000",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "total": "385000",
+      "items": [
+        {
+          "name": "Chocolate Log Cake",
+          "quantity": "1",
+          "unit_price": "115000",
+          "total_price": "115000"
+        },
+        {
+          "name": "Snowman Cake Chocolate",
+          "quantity": "1",
+          "unit_price": "60000",
+          "total_price": "60000"
+        },
+        {
+          "name": "Strawberry Log Cake",
+          "quantity": "2",
+          "unit_price": "105000",
+          "total_price": "210000"
+        }
+      ],
+      "subtotal": "385000",
+      "payment_method": "card"
+    },
+    {
+      "store_name": "CHITIN DAIRY LOADING",
+      "total": "385000",
+      "items": [
+        {
+          "name": "Chocolate Log Cake",
+          "quantity": "1",
+          "unit_price": "115000",
+          "total_price": "115000"
+        },
+        {
+          "name": "Snowman Cake Chocolate",
+          "quantity": "1",
+          "unit_price": "60000",
+          "total_price": "60000"
+        },
+        {
+          "name": "Strawberry Log Cake",
+          "quantity": "2",
+          "unit_price": "105000",
+          "total_price": "210000"
+        }
+      ],
+      "subtotal": "385000",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 1,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"CHITIN DAIRY LOADING\",\n  \"total\": \"385000\",\n  \"items\": [\n    {\n      \"name\": \"Chocolate Log Cake\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"115000\",\n      \"total_price\": \"115000\"\n    },\n    {\n      \"name\": \"Snowman Cake Chocolate\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"60000\",\n      \"total_price\": \"60000\"\n    },\n    {\n      \"name\": \"Strawberry Log Cake\",\n      \"quantity\": \"2\",\n      \"unit_price\": \"105000\",\n      \"total_price\": \"210000\"\n    }\n  ],\n  \"subtotal\": \"385000\",\n  \"payment_method\": \"card\"\n}"
+}

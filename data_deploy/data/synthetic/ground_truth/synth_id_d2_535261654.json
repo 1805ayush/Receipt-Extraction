@@ -1,0 +1,34 @@
+{
+  "store_name": "WARUNG BALI SARI",
+  "store_address": "Jl. Raya Ubud No.44",
+  "store_phone": "00131886862",
+  "date": "2025-02-09",
+  "time": "12:17",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Kopi Susu",
+      "quantity": "1",
+      "unit_price": "30723",
+      "total_price": "30723"
+    },
+    {
+      "name": "Jus Alpukat",
+      "quantity": "2",
+      "unit_price": "18526",
+      "total_price": "37052"
+    },
+    {
+      "name": "Jus Alpukat",
+      "quantity": "2",
+      "unit_price": "19757",
+      "total_price": "39514"
+    }
+  ],
+  "subtotal": "107289",
+  "tax": "10729",
+  "service_charge": "5364",
+  "discount": "10729",
+  "total": "112653",
+  "payment_method": "mobile"
+}

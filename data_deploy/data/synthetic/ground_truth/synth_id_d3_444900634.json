@@ -1,0 +1,46 @@
+{
+  "store_name": "Kopi Kenangan",
+  "store_address": "Jl. Sudirman Kav.5",
+  "store_phone": "06296699663",
+  "date": "2024-05-30",
+  "time": "07:43",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Es Teh Manis",
+      "quantity": "3",
+      "unit_price": "14927",
+      "total_price": "44781"
+    },
+    {
+      "name": "Sate Ayam 10",
+      "quantity": "2",
+      "unit_price": "41150",
+      "total_price": "82300"
+    },
+    {
+      "name": "Nasi Campur",
+      "quantity": "3",
+      "unit_price": "72312",
+      "total_price": "216936"
+    },
+    {
+      "name": "Nasi Putih",
+      "quantity": "1",
+      "unit_price": "5837",
+      "total_price": "5837"
+    },
+    {
+      "name": "Es Teh Manis",
+      "quantity": "2",
+      "unit_price": "13110",
+      "total_price": "26220"
+    }
+  ],
+  "subtotal": "376074",
+  "tax": "37607",
+  "service_charge": "18804",
+  "discount": "18804",
+  "total": "413681",
+  "payment_method": "card"
+}

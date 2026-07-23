@@ -1,0 +1,28 @@
+{
+  "store_name": "Greenleaf Pharmacy",
+  "store_address": "701 Lakeview Blvd",
+  "store_phone": "(214) 242-6837",
+  "date": "2024-01-14",
+  "time": "21:57",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Bananas /lb",
+      "quantity": "2",
+      "unit_price": "0.61",
+      "total_price": "1.22"
+    },
+    {
+      "name": "Turkey Sandwich",
+      "quantity": "1",
+      "unit_price": "9.01",
+      "total_price": "9.01"
+    }
+  ],
+  "subtotal": "10.23",
+  "tax": "0.84",
+  "service_charge": null,
+  "discount": null,
+  "total": "11.07",
+  "payment_method": "card"
+}

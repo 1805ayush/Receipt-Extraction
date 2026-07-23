@@ -1,0 +1,76 @@
+{
+  "doc_id": "synth_id_d2_245522987",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "WARUNG BALI SARI",
+    "store_address": "Jl. Malioboro No.7",
+    "store_phone": "08604558695",
+    "date": "2024-09-17",
+    "time": "18:37:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Gado-Gado",
+        "quantity": "1",
+        "unit_price": "32407",
+        "total_price": "32407"
+      },
+      {
+        "name": "Kerupuk",
+        "quantity": "2",
+        "unit_price": "5712",
+        "total_price": "11424"
+      },
+      {
+        "name": "Mie Goreng",
+        "quantity": "1",
+        "unit_price": "25684",
+        "total_price": "25684"
+      }
+    ],
+    "subtotal": "69515",
+    "tax": "6952",
+    "service_charge": "3476",
+    "discount": null,
+    "total": "79943",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "WARUNG BALI SARI",
+      "total": "79943",
+      "store_address": "Jl. Malioboro No.7",
+      "store_phone": "08604558695",
+      "date": "2024-09-17",
+      "time": "18:37",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Gado-Gado",
+          "quantity": "1",
+          "unit_price": "32407",
+          "total_price": "32407"
+        },
+        {
+          "name": "Kerupuk",
+          "quantity": "2",
+          "unit_price": "5712",
+          "total_price": "11424"
+        },
+        {
+          "name": "Mie Goreng",
+          "quantity": "1",
+          "unit_price": "25684",
+          "total_price": "25684"
+        }
+      ],
+      "subtotal": "69515",
+      "tax": "6952",
+      "service_charge": "3476",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"WARUNG BALI SARI\",\n  \"total\": \"79943\",\n  \"store_address\": \"Jl. Malioboro No.7\",\n  \"store_phone\": \"08604558695\",\n  \"date\": \"2024-09-17\",\n  \"time\": \"18:37\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Gado-Gado\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"32407\",\n      \"total_price\": \"32407\"\n    },\n    {\n      \"name\": \"Kerupuk\",\n      \"quantity\": \"2\",\n      \"unit_price\": \"5712\",\n      \"total_price\": \"11424\"\n    },\n    {\n      \"name\": \"Mie Goreng\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"25684\",\n      \"total_price\": \"25684\"\n    }\n  ],\n  \"subtotal\": \"69515\",\n  \"tax\": \"6952\",\n  \"service_charge\": \"3476\",\n  \"payment_method\": \"cash\"\n}"
+}

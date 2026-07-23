@@ -1,0 +1,64 @@
+{
+  "store_name": "AYAM GEPREK JOSS",
+  "store_address": "Jl. Malioboro No.7",
+  "store_phone": "09895216218",
+  "date": "2024-07-14",
+  "time": "20:41",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Gado-Gado",
+      "quantity": "2",
+      "unit_price": "35321",
+      "total_price": "70642"
+    },
+    {
+      "name": "Sate Ayam 10",
+      "quantity": "1",
+      "unit_price": "30456",
+      "total_price": "30456"
+    },
+    {
+      "name": "Kerupuk",
+      "quantity": "2",
+      "unit_price": "6701",
+      "total_price": "13402"
+    },
+    {
+      "name": "Sate Ayam 10",
+      "quantity": "1",
+      "unit_price": "49963",
+      "total_price": "49963"
+    },
+    {
+      "name": "Es Teh Manis",
+      "quantity": "1",
+      "unit_price": "14829",
+      "total_price": "14829"
+    },
+    {
+      "name": "Nasi Campur",
+      "quantity": "1",
+      "unit_price": "38752",
+      "total_price": "38752"
+    },
+    {
+      "name": "Jus Alpukat",
+      "quantity": "1",
+      "unit_price": "25896",
+      "total_price": "25896"
+    },
+    {
+      "name": "Nasi Putih",
+      "quantity": "1",
+      "unit_price": "7643",
+      "total_price": "7643"
+    }
+  ],
+  "subtotal": "251583",
+  "tax": "25158",
+  "service_charge": "12579",
+  "discount": null,
+  "total": "289320",
+  "payment_method": "card"
+}

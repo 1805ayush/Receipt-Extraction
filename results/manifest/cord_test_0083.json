@@ -1,0 +1,72 @@
+{
+  "doc_id": "cord_test_0083",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Unknown",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "USD",
+    "items": [
+      {
+        "name": "COOKIES AND CREAM",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "20909"
+      }
+    ],
+    "subtotal": "20909",
+    "tax": "2091",
+    "service_charge": null,
+    "discount": null,
+    "total": "23000",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "total": "23000",
+      "items": [
+        {
+          "name": "COOKIES AND CREAM",
+          "quantity": 1,
+          "total_price": "20909"
+        }
+      ],
+      "subtotal": "20909",
+      "tax": "2091",
+      "payment_method": "cash"
+    },
+    {
+      "store_name": null,
+      "total": "23000",
+      "items": [
+        {
+          "name": "COOKIES AND CREAM",
+          "quantity": 1,
+          "total_price": "20909"
+        }
+      ],
+      "subtotal": "20909",
+      "tax": "2091",
+      "payment_method": "cash"
+    },
+    {
+      "store_name": "Unknown",
+      "total": "23000",
+      "items": [
+        {
+          "name": "COOKIES AND CREAM",
+          "quantity": 1,
+          "total_price": "20909"
+        }
+      ],
+      "subtotal": "20909",
+      "tax": "2091",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 2,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Unknown\",\n  \"total\": \"23000\",\n  \"items\": [\n    {\n      \"name\": \"COOKIES AND CREAM\",\n      \"quantity\": 1,\n      \"total_price\": \"20909\"\n    }\n  ],\n  \"subtotal\": \"20909\",\n  \"tax\": \"2091\",\n  \"payment_method\": \"cash\"\n}"
+}

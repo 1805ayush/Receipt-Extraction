@@ -1,0 +1,40 @@
+{
+  "store_name": "BAKMI GADJAH MADA",
+  "store_address": "Jl. Malioboro No.7",
+  "store_phone": "08664163153",
+  "date": "2025-07-01",
+  "time": "19:50",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Nasi Campur",
+      "quantity": "1",
+      "unit_price": "43187",
+      "total_price": "43187"
+    },
+    {
+      "name": "Nasi Putih",
+      "quantity": "2",
+      "unit_price": "5335",
+      "total_price": "10670"
+    },
+    {
+      "name": "Nasi Putih",
+      "quantity": "1",
+      "unit_price": "5147",
+      "total_price": "5147"
+    },
+    {
+      "name": "Kerupuk",
+      "quantity": "2",
+      "unit_price": "7252",
+      "total_price": "14504"
+    }
+  ],
+  "subtotal": "73508",
+  "tax": "7351",
+  "service_charge": "3675",
+  "discount": null,
+  "total": "84534",
+  "payment_method": "mobile"
+}

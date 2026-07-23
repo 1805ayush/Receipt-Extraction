@@ -1,0 +1,64 @@
+{
+  "doc_id": "synth_id_d1_1426725702",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "AYAM GEPREK JOSS",
+    "store_address": "Jl. Malioboro No.7",
+    "store_phone": "06845730034",
+    "date": "2024-05-29",
+    "time": "14:30:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Ayam Bakar",
+        "quantity": "1",
+        "unit_price": "28581",
+        "total_price": "28581"
+      },
+      {
+        "name": "Gado-Gado",
+        "quantity": "2",
+        "unit_price": "27508",
+        "total_price": "55016"
+      }
+    ],
+    "subtotal": "83597",
+    "tax": "8360",
+    "service_charge": "4180",
+    "discount": null,
+    "total": "96137",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "AYAM GEPREK JOSS",
+      "total": "96137",
+      "store_address": "Jl. Malioboro No.7",
+      "store_phone": "06845730034",
+      "date": "2024-05-29",
+      "time": "14:30",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Ayam Bakar",
+          "quantity": 1,
+          "unit_price": "28581",
+          "total_price": "28581"
+        },
+        {
+          "name": "Gado-Gado",
+          "quantity": 2,
+          "unit_price": "27508",
+          "total_price": "55016"
+        }
+      ],
+      "subtotal": "83597",
+      "tax": "8360",
+      "service_charge": "4180",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"AYAM GEPREK JOSS\",\n  \"total\": \"96137\",\n  \"store_address\": \"Jl. Malioboro No.7\",\n  \"store_phone\": \"06845730034\",\n  \"date\": \"2024-05-29\",\n  \"time\": \"14:30\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Ayam Bakar\",\n      \"quantity\": 1,\n      \"unit_price\": \"28581\",\n      \"total_price\": \"28581\"\n    },\n    {\n      \"name\": \"Gado-Gado\",\n      \"quantity\": 2,\n      \"unit_price\": \"27508\",\n      \"total_price\": \"55016\"\n    }\n  ],\n  \"subtotal\": \"83597\",\n  \"tax\": \"8360\",\n  \"service_charge\": \"4180\",\n  \"payment_method\": \"card\"\n}"
+}

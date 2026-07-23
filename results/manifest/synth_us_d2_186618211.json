@@ -1,0 +1,99 @@
+{
+  "doc_id": "synth_us_d2_186618211",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "PORT CITY HARDWARE",
+    "store_address": "701 Lakeview Blvd.",
+    "store_phone": "(741) 309-8524",
+    "date": "2024-01-05",
+    "time": "19:17:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Bananas /lb",
+        "quantity": "3",
+        "unit_price": "0.73",
+        "total_price": "2.19"
+      },
+      {
+        "name": "Dish Soap",
+        "quantity": "3",
+        "unit_price": "4.05",
+        "total_price": "12.15"
+      },
+      {
+        "name": "AA Batteries 4pk",
+        "quantity": "3",
+        "unit_price": "7.22",
+        "total_price": "21.66"
+      },
+      {
+        "name": "AA Batteries 4pk",
+        "quantity": "3",
+        "unit_price": "7.26",
+        "total_price": "21.78"
+      },
+      {
+        "name": "Whole Milk 1gal",
+        "quantity": "3",
+        "unit_price": "4.60",
+        "total_price": "13.80"
+      }
+    ],
+    "subtotal": "71.58",
+    "tax": "5.91",
+    "service_charge": null,
+    "discount": null,
+    "total": "77.49",
+    "payment_method": "mobile"
+  },
+  "raw_samples": [
+    {
+      "store_name": "PORT CITY HARDWARE",
+      "total": "77.49",
+      "store_address": "701 Lakeview Blvd.",
+      "store_phone": "(741) 309-8524",
+      "date": "2024-01-05",
+      "time": "19:17",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Bananas /lb",
+          "quantity": 3,
+          "unit_price": "0.73",
+          "total_price": "2.19"
+        },
+        {
+          "name": "Dish Soap",
+          "quantity": 3,
+          "unit_price": "4.05",
+          "total_price": "12.15"
+        },
+        {
+          "name": "AA Batteries 4pk",
+          "quantity": 3,
+          "unit_price": "7.22",
+          "total_price": "21.66"
+        },
+        {
+          "name": "AA Batteries 4pk",
+          "quantity": 3,
+          "unit_price": "7.26",
+          "total_price": "21.78"
+        },
+        {
+          "name": "Whole Milk 1gal",
+          "quantity": 3,
+          "unit_price": "4.60",
+          "total_price": "13.80"
+        }
+      ],
+      "subtotal": "71.58",
+      "tax": "5.91",
+      "payment_method": "mobile"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"PORT CITY HARDWARE\",\n  \"total\": \"77.49\",\n  \"store_address\": \"701 Lakeview Blvd.\",\n  \"store_phone\": \"(741) 309-8524\",\n  \"date\": \"2024-01-05\",\n  \"time\": \"19:17\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Bananas /lb\",\n      \"quantity\": 3,\n      \"unit_price\": \"0.73\",\n      \"total_price\": \"2.19\"\n    },\n    {\n      \"name\": \"Dish Soap\",\n      \"quantity\": 3,\n      \"unit_price\": \"4.05\",\n      \"total_price\": \"12.15\"\n    },\n    {\n      \"name\": \"AA Batteries 4pk\",\n      \"quantity\": 3,\n      \"unit_price\": \"7.22\",\n      \"total_price\": \"21.66\"\n    },\n    {\n      \"name\": \"AA Batteries 4pk\",\n      \"quantity\": 3,\n      \"unit_price\": \"7.26\",\n      \"total_price\": \"21.78\"\n    },\n    {\n      \"name\": \"Whole Milk 1gal\",\n      \"quantity\": 3,\n      \"unit_price\": \"4.60\",\n      \"total_price\": \"13.80\"\n    }\n  ],\n  \"subtotal\": \"71.58\",\n  \"tax\": \"5.91\",\n  \"payment_method\": \"mobile\"\n}"
+}

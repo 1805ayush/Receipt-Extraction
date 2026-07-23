@@ -1,0 +1,135 @@
+{
+  "doc_id": "synth_us_d2_189351213",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "QuickStop #4417",
+    "store_address": "12 Market Square",
+    "store_phone": "(699) 978-8364",
+    "date": "2025-01-08",
+    "time": "22:59:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Cold Brew 16oz",
+        "quantity": "2",
+        "unit_price": "4.43",
+        "total_price": "8.86"
+      },
+      {
+        "name": "Dish Soap",
+        "quantity": "1",
+        "unit_price": "3.74",
+        "total_price": "3.74"
+      },
+      {
+        "name": "Trail Mix",
+        "quantity": "2",
+        "unit_price": "6.70",
+        "total_price": "13.40"
+      },
+      {
+        "name": "Dish Soap",
+        "quantity": "2",
+        "unit_price": "2.66",
+        "total_price": "5.32"
+      },
+      {
+        "name": "Bananas /lb",
+        "quantity": "2",
+        "unit_price": "0.62",
+        "total_price": "1.24"
+      },
+      {
+        "name": "Dish Soap",
+        "quantity": "1",
+        "unit_price": "3.02",
+        "total_price": "3.02"
+      },
+      {
+        "name": "Ground Coffee 12oz",
+        "quantity": "1",
+        "unit_price": "10.15",
+        "total_price": "10.15"
+      },
+      {
+        "name": "Cheddar 8oz",
+        "quantity": "1",
+        "unit_price": "4.98",
+        "total_price": "4.98"
+      }
+    ],
+    "subtotal": "50.71",
+    "tax": "4.18",
+    "service_charge": null,
+    "discount": null,
+    "total": "54.89",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "QuickStop #4417",
+      "total": "54.89",
+      "store_address": "12 Market Square",
+      "store_phone": "(699) 978-8364",
+      "date": "2025-01-08",
+      "time": "22:59",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Cold Brew 16oz",
+          "quantity": 2,
+          "unit_price": "4.43",
+          "total_price": "8.86"
+        },
+        {
+          "name": "Dish Soap",
+          "quantity": 1,
+          "unit_price": "3.74",
+          "total_price": "3.74"
+        },
+        {
+          "name": "Trail Mix",
+          "quantity": 2,
+          "unit_price": "6.70",
+          "total_price": "13.40"
+        },
+        {
+          "name": "Dish Soap",
+          "quantity": 2,
+          "unit_price": "2.66",
+          "total_price": "5.32"
+        },
+        {
+          "name": "Bananas /lb",
+          "quantity": 2,
+          "unit_price": "0.62",
+          "total_price": "1.24"
+        },
+        {
+          "name": "Dish Soap",
+          "quantity": 1,
+          "unit_price": "3.02",
+          "total_price": "3.02"
+        },
+        {
+          "name": "Ground Coffee 12oz",
+          "quantity": 1,
+          "unit_price": "10.15",
+          "total_price": "10.15"
+        },
+        {
+          "name": "Cheddar 8oz",
+          "quantity": 1,
+          "unit_price": "4.98",
+          "total_price": "4.98"
+        }
+      ],
+      "subtotal": "50.71",
+      "tax": "4.18",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"QuickStop #4417\",\n  \"total\": \"54.89\",\n  \"store_address\": \"12 Market Square\",\n  \"store_phone\": \"(699) 978-8364\",\n  \"date\": \"2025-01-08\",\n  \"time\": \"22:59\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Cold Brew 16oz\",\n      \"quantity\": 2,\n      \"unit_price\": \"4.43\",\n      \"total_price\": \"8.86\"\n    },\n    {\n      \"name\": \"Dish Soap\",\n      \"quantity\": 1,\n      \"unit_price\": \"3.74\",\n      \"total_price\": \"3.74\"\n    },\n    {\n      \"name\": \"Trail Mix\",\n      \"quantity\": 2,\n      \"unit_price\": \"6.70\",\n      \"total_price\": \"13.40\"\n    },\n    {\n      \"name\": \"Dish Soap\",\n      \"quantity\": 2,\n      \"unit_price\": \"2.66\",\n      \"total_price\": \"5.32\"\n    },\n    {\n      \"name\": \"Bananas /lb\",\n      \"quantity\": 2,\n      \"unit_price\": \"0.62\",\n      \"total_price\": \"1.24\"\n    },\n    {\n      \"name\": \"Dish Soap\",\n      \"quantity\": 1,\n      \"unit_price\": \"3.02\",\n      \"total_price\": \"3.02\"\n    },\n    {\n      \"name\": \"Ground Coffee 12oz\",\n      \"quantity\": 1,\n      \"unit_price\": \"10.15\",\n      \"total_price\": \"10.15\"\n    },\n    {\n      \"name\": \"Cheddar 8oz\",\n      \"quantity\": 1,\n      \"unit_price\": \"4.98\",\n      \"total_price\": \"4.98\"\n    }\n  ],\n  \"subtotal\": \"50.71\",\n  \"tax\": \"4.18\",\n  \"payment_method\": \"card\"\n}"
+}

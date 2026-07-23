@@ -1,0 +1,22 @@
+{
+  "store_name": "Nasi Padang Sederhana",
+  "store_address": "Jl. Raya Ubud No.44",
+  "store_phone": "08397295020",
+  "date": "2024-06-30",
+  "time": "11:52",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Jus Alpukat",
+      "quantity": "2",
+      "unit_price": "25649",
+      "total_price": "51298"
+    }
+  ],
+  "subtotal": "51298",
+  "tax": "5130",
+  "service_charge": "2565",
+  "discount": "5130",
+  "total": "53863",
+  "payment_method": "cash"
+}

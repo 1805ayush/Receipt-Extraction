@@ -1,0 +1,52 @@
+{
+  "store_name": "PORT CITY HARDWARE",
+  "store_address": "88 Harbor St",
+  "store_phone": "(803) 833-2743",
+  "date": "2025-06-20",
+  "time": "13:15",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Dish Soap",
+      "quantity": "2",
+      "unit_price": "2.70",
+      "total_price": "5.40"
+    },
+    {
+      "name": "Sourdough Loaf",
+      "quantity": "1",
+      "unit_price": "5.55",
+      "total_price": "5.55"
+    },
+    {
+      "name": "Ground Coffee 12oz",
+      "quantity": "2",
+      "unit_price": "11.05",
+      "total_price": "22.10"
+    },
+    {
+      "name": "Dish Soap",
+      "quantity": "1",
+      "unit_price": "3.94",
+      "total_price": "3.94"
+    },
+    {
+      "name": "Dish Soap",
+      "quantity": "3",
+      "unit_price": "3.63",
+      "total_price": "10.89"
+    },
+    {
+      "name": "Ground Coffee 12oz",
+      "quantity": "1",
+      "unit_price": "10.38",
+      "total_price": "10.38"
+    }
+  ],
+  "subtotal": "58.26",
+  "tax": "4.81",
+  "service_charge": null,
+  "discount": null,
+  "total": "63.07",
+  "payment_method": "card"
+}

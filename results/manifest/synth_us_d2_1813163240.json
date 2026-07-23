@@ -1,0 +1,123 @@
+{
+  "doc_id": "synth_us_d2_1813163240",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Harbor Fuel & Go",
+    "store_address": "1400 Magnolia Ave",
+    "store_phone": "(263) 561-8371",
+    "date": "2024-03-10",
+    "time": "12:28:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Cheddar 8oz",
+        "quantity": "3",
+        "unit_price": "4.01",
+        "total_price": "12.03"
+      },
+      {
+        "name": "Bananas /lb",
+        "quantity": "1",
+        "unit_price": "0.64",
+        "total_price": "0.64"
+      },
+      {
+        "name": "Sourdough Loaf",
+        "quantity": "2",
+        "unit_price": "5.60",
+        "total_price": "11.20"
+      },
+      {
+        "name": "Sourdough Loaf",
+        "quantity": "1",
+        "unit_price": "4.00",
+        "total_price": "4.00"
+      },
+      {
+        "name": "Dish Soap",
+        "quantity": "2",
+        "unit_price": "3.15",
+        "total_price": "6.30"
+      },
+      {
+        "name": "Bananas /lb",
+        "quantity": "2",
+        "unit_price": "0.67",
+        "total_price": "1.34"
+      },
+      {
+        "name": "Paper Towels",
+        "quantity": "1",
+        "unit_price": "7.63",
+        "total_price": "7.63"
+      }
+    ],
+    "subtotal": "43.14",
+    "tax": "3.56",
+    "service_charge": null,
+    "discount": null,
+    "total": "46.70",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Harbor Fuel & Go",
+      "store_address": "1400 Magnolia Ave",
+      "store_phone": "(263) 561-8371",
+      "date": "2024-03-10",
+      "time": "12:28",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Cheddar 8oz",
+          "quantity": 3,
+          "unit_price": "4.01",
+          "total_price": "12.03"
+        },
+        {
+          "name": "Bananas /lb",
+          "quantity": 1,
+          "unit_price": "0.64",
+          "total_price": "0.64"
+        },
+        {
+          "name": "Sourdough Loaf",
+          "quantity": 2,
+          "unit_price": "5.60",
+          "total_price": "11.20"
+        },
+        {
+          "name": "Sourdough Loaf",
+          "quantity": 1,
+          "unit_price": "4.00",
+          "total_price": "4.00"
+        },
+        {
+          "name": "Dish Soap",
+          "quantity": 2,
+          "unit_price": "3.15",
+          "total_price": "6.30"
+        },
+        {
+          "name": "Bananas /lb",
+          "quantity": 2,
+          "unit_price": "0.67",
+          "total_price": "1.34"
+        },
+        {
+          "name": "Paper Towels",
+          "quantity": 1,
+          "unit_price": "7.63",
+          "total_price": "7.63"
+        }
+      ],
+      "subtotal": "43.14",
+      "tax": "3.56",
+      "total": "46.70",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Harbor Fuel & Go\",\n  \"store_address\": \"1400 Magnolia Ave\",\n  \"store_phone\": \"(263) 561-8371\",\n  \"date\": \"2024-03-10\",\n  \"time\": \"12:28\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Cheddar 8oz\",\n      \"quantity\": 3,\n      \"unit_price\": \"4.01\",\n      \"total_price\": \"12.03\"\n    },\n    {\n      \"name\": \"Bananas /lb\",\n      \"quantity\": 1,\n      \"unit_price\": \"0.64\",\n      \"total_price\": \"0.64\"\n    },\n    {\n      \"name\": \"Sourdough Loaf\",\n      \"quantity\": 2,\n      \"unit_price\": \"5.60\",\n      \"total_price\": \"11.20\"\n    },\n    {\n      \"name\": \"Sourdough Loaf\",\n      \"quantity\": 1,\n      \"unit_price\": \"4.00\",\n      \"total_price\": \"4.00\"\n    },\n    {\n      \"name\": \"Dish Soap\",\n      \"quantity\": 2,\n      \"unit_price\": \"3.15\",\n      \"total_price\": \"6.30\"\n    },\n    {\n      \"name\": \"Bananas /lb\",\n      \"quantity\": 2,\n      \"unit_price\": \"0.67\",\n      \"total_price\": \"1.34\"\n    },\n    {\n      \"name\": \"Paper Towels\",\n      \"quantity\": 1,\n      \"unit_price\": \"7.63\",\n      \"total_price\": \"7.63\"\n    }\n  ],\n  \"subtotal\": \"43.14\",\n  \"tax\": \"3.56\",\n  \"total\": \"46.70\",\n  \"payment_method\": \"card\"\n}"
+}

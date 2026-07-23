@@ -1,0 +1,28 @@
+{
+  "store_name": "CORD receipt",
+  "store_address": null,
+  "store_phone": null,
+  "date": null,
+  "time": null,
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "BASO TAHU",
+      "quantity": "1",
+      "unit_price": "43181",
+      "total_price": "43181"
+    },
+    {
+      "name": "ES JERUK",
+      "quantity": "1",
+      "unit_price": "13000",
+      "total_price": "13000"
+    }
+  ],
+  "subtotal": "56181",
+  "tax": "5618",
+  "service_charge": null,
+  "discount": null,
+  "total": "61799",
+  "payment_method": "unknown"
+}

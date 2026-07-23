@@ -1,0 +1,111 @@
+{
+  "doc_id": "synth_us_d0_1819244083",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Harbor Fuel & Go",
+    "store_address": "88 Harbor St",
+    "store_phone": "(586) 857-4881",
+    "date": "2025-07-01",
+    "time": "21:47:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Sourdough Loaf",
+        "quantity": "1",
+        "unit_price": "6.08",
+        "total_price": "6.08"
+      },
+      {
+        "name": "Turkey Sandwich",
+        "quantity": "1",
+        "unit_price": "9.24",
+        "total_price": "9.24"
+      },
+      {
+        "name": "Sparkling Water 6pk",
+        "quantity": "1",
+        "unit_price": "5.20",
+        "total_price": "5.20"
+      },
+      {
+        "name": "Dish Soap",
+        "quantity": "2",
+        "unit_price": "3.50",
+        "total_price": "7.00"
+      },
+      {
+        "name": "Trail Mix",
+        "quantity": "1",
+        "unit_price": "5.12",
+        "total_price": "5.12"
+      },
+      {
+        "name": "Ground Coffee 12oz",
+        "quantity": "2",
+        "unit_price": "10.54",
+        "total_price": "21.08"
+      }
+    ],
+    "subtotal": "53.72",
+    "tax": "4.43",
+    "service_charge": null,
+    "discount": null,
+    "total": "58.15",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Harbor Fuel & Go",
+      "total": "58.15",
+      "store_address": "88 Harbor St",
+      "store_phone": "(586) 857-4881",
+      "date": "2025-07-01",
+      "time": "21:47",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Sourdough Loaf",
+          "quantity": 1,
+          "unit_price": "6.08",
+          "total_price": "6.08"
+        },
+        {
+          "name": "Turkey Sandwich",
+          "quantity": 1,
+          "unit_price": "9.24",
+          "total_price": "9.24"
+        },
+        {
+          "name": "Sparkling Water 6pk",
+          "quantity": 1,
+          "unit_price": "5.20",
+          "total_price": "5.20"
+        },
+        {
+          "name": "Dish Soap",
+          "quantity": 2,
+          "unit_price": "3.50",
+          "total_price": "7.00"
+        },
+        {
+          "name": "Trail Mix",
+          "quantity": 1,
+          "unit_price": "5.12",
+          "total_price": "5.12"
+        },
+        {
+          "name": "Ground Coffee 12oz",
+          "quantity": 2,
+          "unit_price": "10.54",
+          "total_price": "21.08"
+        }
+      ],
+      "subtotal": "53.72",
+      "tax": "4.43",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Harbor Fuel & Go\",\n  \"total\": \"58.15\",\n  \"store_address\": \"88 Harbor St\",\n  \"store_phone\": \"(586) 857-4881\",\n  \"date\": \"2025-07-01\",\n  \"time\": \"21:47\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Sourdough Loaf\",\n      \"quantity\": 1,\n      \"unit_price\": \"6.08\",\n      \"total_price\": \"6.08\"\n    },\n    {\n      \"name\": \"Turkey Sandwich\",\n      \"quantity\": 1,\n      \"unit_price\": \"9.24\",\n      \"total_price\": \"9.24\"\n    },\n    {\n      \"name\": \"Sparkling Water 6pk\",\n      \"quantity\": 1,\n      \"unit_price\": \"5.20\",\n      \"total_price\": \"5.20\"\n    },\n    {\n      \"name\": \"Dish Soap\",\n      \"quantity\": 2,\n      \"unit_price\": \"3.50\",\n      \"total_price\": \"7.00\"\n    },\n    {\n      \"name\": \"Trail Mix\",\n      \"quantity\": 1,\n      \"unit_price\": \"5.12\",\n      \"total_price\": \"5.12\"\n    },\n    {\n      \"name\": \"Ground Coffee 12oz\",\n      \"quantity\": 2,\n      \"unit_price\": \"10.54\",\n      \"total_price\": \"21.08\"\n    }\n  ],\n  \"subtotal\": \"53.72\",\n  \"tax\": \"4.43\",\n  \"payment_method\": \"card\"\n}"
+}

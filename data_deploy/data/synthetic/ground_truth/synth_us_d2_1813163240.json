@@ -1,0 +1,58 @@
+{
+  "store_name": "Harbor Fuel & Go",
+  "store_address": "1420 Magnolia Ave",
+  "store_phone": "(263) 561-8371",
+  "date": "2024-03-10",
+  "time": "12:28",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Cheddar 8oz",
+      "quantity": "3",
+      "unit_price": "4.01",
+      "total_price": "12.03"
+    },
+    {
+      "name": "Bananas /lb",
+      "quantity": "1",
+      "unit_price": "0.64",
+      "total_price": "0.64"
+    },
+    {
+      "name": "Sourdough Loaf",
+      "quantity": "2",
+      "unit_price": "5.60",
+      "total_price": "11.20"
+    },
+    {
+      "name": "Sourdough Loaf",
+      "quantity": "1",
+      "unit_price": "4.00",
+      "total_price": "4.00"
+    },
+    {
+      "name": "Dish Soap",
+      "quantity": "2",
+      "unit_price": "3.15",
+      "total_price": "6.30"
+    },
+    {
+      "name": "Bananas /lb",
+      "quantity": "2",
+      "unit_price": "0.67",
+      "total_price": "1.34"
+    },
+    {
+      "name": "Paper Towels",
+      "quantity": "1",
+      "unit_price": "7.63",
+      "total_price": "7.63"
+    }
+  ],
+  "subtotal": "43.14",
+  "tax": "3.56",
+  "service_charge": null,
+  "discount": null,
+  "total": "46.70",
+  "payment_method": "card"
+}

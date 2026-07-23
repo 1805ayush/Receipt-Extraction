@@ -1,0 +1,136 @@
+{
+  "doc_id": "synth_id_d1_1970753705",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Sate Khas Senayan",
+    "store_address": "Jl. Raya Ubud No.44",
+    "store_phone": "01113220314",
+    "date": "2024-02-24",
+    "time": "08:49:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Ayam Bakar",
+        "quantity": "1",
+        "unit_price": "52693",
+        "total_price": "52693"
+      },
+      {
+        "name": "Nasi Putih",
+        "quantity": "1",
+        "unit_price": "6722",
+        "total_price": "6722"
+      },
+      {
+        "name": "Sate Ayam 10",
+        "quantity": "2",
+        "unit_price": "46907",
+        "total_price": "93814"
+      },
+      {
+        "name": "Es Teh Manis",
+        "quantity": "1",
+        "unit_price": "13988",
+        "total_price": "13988"
+      },
+      {
+        "name": "Nasi Campur",
+        "quantity": "2",
+        "unit_price": "50120",
+        "total_price": "100240"
+      },
+      {
+        "name": "Jus Alpukat",
+        "quantity": "1",
+        "unit_price": "26626",
+        "total_price": "26626"
+      },
+      {
+        "name": "Mie Goreng",
+        "quantity": "1",
+        "unit_price": "22921",
+        "total_price": "22921"
+      },
+      {
+        "name": "Kopi Susu",
+        "quantity": "1",
+        "unit_price": "22015",
+        "total_price": "22015"
+      }
+    ],
+    "subtotal": "339019",
+    "tax": "33902",
+    "service_charge": "16951",
+    "discount": null,
+    "total": "389872",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Sate Khas Senayan",
+      "total": "389872",
+      "store_address": "Jl. Raya Ubud No.44",
+      "store_phone": "01113220314",
+      "date": "2024-02-24",
+      "time": "08:49",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Ayam Bakar",
+          "quantity": 1,
+          "unit_price": "52693",
+          "total_price": "52693"
+        },
+        {
+          "name": "Nasi Putih",
+          "quantity": 1,
+          "unit_price": "6722",
+          "total_price": "6722"
+        },
+        {
+          "name": "Sate Ayam 10",
+          "quantity": 2,
+          "unit_price": "46907",
+          "total_price": "93814"
+        },
+        {
+          "name": "Es Teh Manis",
+          "quantity": 1,
+          "unit_price": "13988",
+          "total_price": "13988"
+        },
+        {
+          "name": "Nasi Campur",
+          "quantity": 2,
+          "unit_price": "50120",
+          "total_price": "100240"
+        },
+        {
+          "name": "Jus Alpukat",
+          "quantity": 1,
+          "unit_price": "26626",
+          "total_price": "26626"
+        },
+        {
+          "name": "Mie Goreng",
+          "quantity": 1,
+          "unit_price": "22921",
+          "total_price": "22921"
+        },
+        {
+          "name": "Kopi Susu",
+          "quantity": 1,
+          "unit_price": "22015",
+          "total_price": "22015"
+        }
+      ],
+      "subtotal": "339019",
+      "tax": "33902",
+      "service_charge": "16951",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Sate Khas Senayan\",\n  \"total\": \"389872\",\n  \"store_address\": \"Jl. Raya Ubud No.44\",\n  \"store_phone\": \"01113220314\",\n  \"date\": \"2024-02-24\",\n  \"time\": \"08:49\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Ayam Bakar\",\n      \"quantity\": 1,\n      \"unit_price\": \"52693\",\n      \"total_price\": \"52693\"\n    },\n    {\n      \"name\": \"Nasi Putih\",\n      \"quantity\": 1,\n      \"unit_price\": \"6722\",\n      \"total_price\": \"6722\"\n    },\n    {\n      \"name\": \"Sate Ayam 10\",\n      \"quantity\": 2,\n      \"unit_price\": \"46907\",\n      \"total_price\": \"93814\"\n    },\n    {\n      \"name\": \"Es Teh Manis\",\n      \"quantity\": 1,\n      \"unit_price\": \"13988\",\n      \"total_price\": \"13988\"\n    },\n    {\n      \"name\": \"Nasi Campur\",\n      \"quantity\": 2,\n      \"unit_price\": \"50120\",\n      \"total_price\": \"100240\"\n    },\n    {\n      \"name\": \"Jus Alpukat\",\n      \"quantity\": 1,\n      \"unit_price\": \"26626\",\n      \"total_price\": \"26626\"\n    },\n    {\n      \"name\": \"Mie Goreng\",\n      \"quantity\": 1,\n      \"unit_price\": \"22921\",\n      \"total_price\": \"22921\"\n    },\n    {\n      \"name\": \"Kopi Susu\",\n      \"quantity\": 1,\n      \"unit_price\": \"22015\",\n      \"total_price\": \"22015\"\n    }\n  ],\n  \"subtotal\": \"339019\",\n  \"tax\": \"33902\",\n  \"service_charge\": \"16951\",\n  \"payment_method\": \"cash\"\n}"
+}

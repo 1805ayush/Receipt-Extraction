@@ -1,0 +1,17 @@
+# Phase 1 (scaffold + schema + synthetic generator)
+pydantic>=2.6
+Pillow>=10.0
+numpy>=1.26
+pytest>=8.0
+
+# Uncomment as you reach each phase:
+# --- Phase 2: extraction ---
+google-generativeai      # Gemini Flash vision (free tier)
+groq                     # Groq structured extraction
+pytesseract              # Tesseract OCR fallback (needs system `tesseract`)
+# --- Phase 3: review queue ---
+supabase
+streamlit
+# --- Phase 4: benchmarking ---
+scikit-learn             # calibration curves, Brier score
+matplotlib               # reliability diagrams

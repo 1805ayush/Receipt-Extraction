@@ -1,0 +1,58 @@
+{
+  "store_name": "AYAM GEPREK JOSS",
+  "store_address": "Jl. Sudirman Kav.5",
+  "store_phone": "07050083511",
+  "date": "2025-01-25",
+  "time": "11:57",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Es Teh Manis",
+      "quantity": "1",
+      "unit_price": "8433",
+      "total_price": "8433"
+    },
+    {
+      "name": "Es Teh Manis",
+      "quantity": "2",
+      "unit_price": "17689",
+      "total_price": "35378"
+    },
+    {
+      "name": "Kopi Susu",
+      "quantity": "2",
+      "unit_price": "29075",
+      "total_price": "58150"
+    },
+    {
+      "name": "Kopi Susu",
+      "quantity": "1",
+      "unit_price": "25159",
+      "total_price": "25159"
+    },
+    {
+      "name": "Kerupuk",
+      "quantity": "2",
+      "unit_price": "3539",
+      "total_price": "7078"
+    },
+    {
+      "name": "Ayam Bakar",
+      "quantity": "1",
+      "unit_price": "31779",
+      "total_price": "31779"
+    },
+    {
+      "name": "Nasi Putih",
+      "quantity": "3",
+      "unit_price": "6183",
+      "total_price": "18549"
+    }
+  ],
+  "subtotal": "184526",
+  "tax": "18453",
+  "service_charge": "9226",
+  "discount": null,
+  "total": "212205",
+  "payment_method": "cash"
+}

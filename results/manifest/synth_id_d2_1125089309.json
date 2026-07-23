@@ -1,0 +1,100 @@
+{
+  "doc_id": "synth_id_d2_1125089309",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Kopi Kenangan",
+    "store_address": "Jl. Malioboro No.7",
+    "store_phone": "01690821315",
+    "date": "2025-07-16",
+    "time": "12:14:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Kerupuk",
+        "quantity": "1",
+        "unit_price": "5622",
+        "total_price": "5622"
+      },
+      {
+        "name": "Kerupuk",
+        "quantity": "2",
+        "unit_price": "6352",
+        "total_price": "12704"
+      },
+      {
+        "name": "Kopi Susu",
+        "quantity": "1",
+        "unit_price": "27453",
+        "total_price": "27453"
+      },
+      {
+        "name": "Kopi Susu",
+        "quantity": "1",
+        "unit_price": "28371",
+        "total_price": "28371"
+      },
+      {
+        "name": "Kopi Susu",
+        "quantity": "1",
+        "unit_price": "21521",
+        "total_price": "21521"
+      }
+    ],
+    "subtotal": "95671",
+    "tax": "9567",
+    "service_charge": "4784",
+    "discount": null,
+    "total": "110022",
+    "payment_method": "mobile"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Kopi Kenangan",
+      "store_address": "Jl. Malioboro No.7",
+      "store_phone": "01690821315",
+      "date": "2025-07-16",
+      "time": "12:14",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Kerupuk",
+          "quantity": 1,
+          "unit_price": "5622",
+          "total_price": "5622"
+        },
+        {
+          "name": "Kerupuk",
+          "quantity": 2,
+          "unit_price": "6352",
+          "total_price": "12704"
+        },
+        {
+          "name": "Kopi Susu",
+          "quantity": 1,
+          "unit_price": "27453",
+          "total_price": "27453"
+        },
+        {
+          "name": "Kopi Susu",
+          "quantity": 1,
+          "unit_price": "28371",
+          "total_price": "28371"
+        },
+        {
+          "name": "Kopi Susu",
+          "quantity": 1,
+          "unit_price": "21521",
+          "total_price": "21521"
+        }
+      ],
+      "subtotal": "95671",
+      "tax": "9567",
+      "service_charge": "4784",
+      "total": "110022",
+      "payment_method": "mobile"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Kopi Kenangan\",\n  \"store_address\": \"Jl. Malioboro No.7\",\n  \"store_phone\": \"01690821315\",\n  \"date\": \"2025-07-16\",\n  \"time\": \"12:14\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Kerupuk\",\n      \"quantity\": 1,\n      \"unit_price\": \"5622\",\n      \"total_price\": \"5622\"\n    },\n    {\n      \"name\": \"Kerupuk\",\n      \"quantity\": 2,\n      \"unit_price\": \"6352\",\n      \"total_price\": \"12704\"\n    },\n    {\n      \"name\": \"Kopi Susu\",\n      \"quantity\": 1,\n      \"unit_price\": \"27453\",\n      \"total_price\": \"27453\"\n    },\n    {\n      \"name\": \"Kopi Susu\",\n      \"quantity\": 1,\n      \"unit_price\": \"28371\",\n      \"total_price\": \"28371\"\n    },\n    {\n      \"name\": \"Kopi Susu\",\n      \"quantity\": 1,\n      \"unit_price\": \"21521\",\n      \"total_price\": \"21521\"\n    }\n  ],\n  \"subtotal\": \"95671\",\n  \"tax\": \"9567\",\n  \"service_charge\": \"4784\",\n  \"total\": \"110022\",\n  \"payment_method\": \"mobile\"\n}"
+}

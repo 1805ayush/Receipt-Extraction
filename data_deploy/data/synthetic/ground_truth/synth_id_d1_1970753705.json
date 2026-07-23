@@ -1,0 +1,64 @@
+{
+  "store_name": "Sate Khas Senayan",
+  "store_address": "Jl. Raya Ubud No.44",
+  "store_phone": "01113220314",
+  "date": "2024-02-24",
+  "time": "08:49",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Ayam Bakar",
+      "quantity": "1",
+      "unit_price": "52693",
+      "total_price": "52693"
+    },
+    {
+      "name": "Nasi Putih",
+      "quantity": "1",
+      "unit_price": "6722",
+      "total_price": "6722"
+    },
+    {
+      "name": "Sate Ayam 10",
+      "quantity": "2",
+      "unit_price": "46907",
+      "total_price": "93814"
+    },
+    {
+      "name": "Es Teh Manis",
+      "quantity": "1",
+      "unit_price": "13988",
+      "total_price": "13988"
+    },
+    {
+      "name": "Nasi Campur",
+      "quantity": "2",
+      "unit_price": "50120",
+      "total_price": "100240"
+    },
+    {
+      "name": "Jus Alpukat",
+      "quantity": "1",
+      "unit_price": "26626",
+      "total_price": "26626"
+    },
+    {
+      "name": "Mie Goreng",
+      "quantity": "1",
+      "unit_price": "22921",
+      "total_price": "22921"
+    },
+    {
+      "name": "Kopi Susu",
+      "quantity": "1",
+      "unit_price": "22015",
+      "total_price": "22015"
+    }
+  ],
+  "subtotal": "339019",
+  "tax": "33902",
+  "service_charge": "16951",
+  "discount": null,
+  "total": "389872",
+  "payment_method": "cash"
+}

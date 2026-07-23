@@ -1,0 +1,58 @@
+{
+  "store_name": "WARUNG BALI SARI",
+  "store_address": "Jl. Legian No.112",
+  "store_phone": "07003661109",
+  "date": "2025-04-08",
+  "time": "08:06",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Kerupuk",
+      "quantity": "2",
+      "unit_price": "3053",
+      "total_price": "6106"
+    },
+    {
+      "name": "Ayam Bakar",
+      "quantity": "2",
+      "unit_price": "32051",
+      "total_price": "64102"
+    },
+    {
+      "name": "Jus Alpukat",
+      "quantity": "2",
+      "unit_price": "26420",
+      "total_price": "52840"
+    },
+    {
+      "name": "Gado-Gado",
+      "quantity": "1",
+      "unit_price": "23250",
+      "total_price": "23250"
+    },
+    {
+      "name": "Kopi Susu",
+      "quantity": "2",
+      "unit_price": "26979",
+      "total_price": "53958"
+    },
+    {
+      "name": "Sate Ayam 10",
+      "quantity": "1",
+      "unit_price": "53678",
+      "total_price": "53678"
+    },
+    {
+      "name": "Nasi Campur",
+      "quantity": "1",
+      "unit_price": "71615",
+      "total_price": "71615"
+    }
+  ],
+  "subtotal": "325549",
+  "tax": "32555",
+  "service_charge": "16277",
+  "discount": null,
+  "total": "374381",
+  "payment_method": "mobile"
+}

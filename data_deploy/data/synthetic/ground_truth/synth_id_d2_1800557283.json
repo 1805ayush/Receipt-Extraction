@@ -1,0 +1,64 @@
+{
+  "store_name": "AYAM GEPREK JOSS",
+  "store_address": "Jl. Malioboro No.7",
+  "store_phone": "02409637190",
+  "date": "2025-10-01",
+  "time": "08:32",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Kerupuk",
+      "quantity": "1",
+      "unit_price": "7669",
+      "total_price": "7669"
+    },
+    {
+      "name": "Kerupuk",
+      "quantity": "2",
+      "unit_price": "5820",
+      "total_price": "11640"
+    },
+    {
+      "name": "Jus Alpukat",
+      "quantity": "2",
+      "unit_price": "20508",
+      "total_price": "41016"
+    },
+    {
+      "name": "Kopi Susu",
+      "quantity": "1",
+      "unit_price": "22088",
+      "total_price": "22088"
+    },
+    {
+      "name": "Kerupuk",
+      "quantity": "2",
+      "unit_price": "5144",
+      "total_price": "10288"
+    },
+    {
+      "name": "Es Teh Manis",
+      "quantity": "1",
+      "unit_price": "9758",
+      "total_price": "9758"
+    },
+    {
+      "name": "Ayam Bakar",
+      "quantity": "2",
+      "unit_price": "39870",
+      "total_price": "79740"
+    },
+    {
+      "name": "Ayam Bakar",
+      "quantity": "2",
+      "unit_price": "35256",
+      "total_price": "70512"
+    }
+  ],
+  "subtotal": "252711",
+  "tax": "25271",
+  "service_charge": "12636",
+  "discount": "25271",
+  "total": "265347",
+  "payment_method": "card"
+}

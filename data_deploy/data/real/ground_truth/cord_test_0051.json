@@ -1,0 +1,40 @@
+{
+  "store_name": "CORD receipt",
+  "store_address": null,
+  "store_phone": null,
+  "date": null,
+  "time": null,
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "(TA) NASI GRG TERI MEDAN",
+      "quantity": "4",
+      "unit_price": null,
+      "total_price": "165460"
+    },
+    {
+      "name": "(TA) BIHUN GORENG SEAFOOD",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "40456"
+    },
+    {
+      "name": "(TA) KWETIAW SEAFOOD SIRAM",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "42274"
+    },
+    {
+      "name": "(TA) NASI GORENG",
+      "quantity": "2",
+      "unit_price": null,
+      "total_price": "55456"
+    }
+  ],
+  "subtotal": "303646",
+  "tax": "30365",
+  "service_charge": null,
+  "discount": null,
+  "total": "334000",
+  "payment_method": "unknown"
+}

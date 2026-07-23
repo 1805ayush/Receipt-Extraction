@@ -1,0 +1,75 @@
+{
+  "doc_id": "synth_us_d1_311570307",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "BLUE OAK GROCERY",
+    "store_address": "12 Market Square",
+    "store_phone": "(548) 806-2018",
+    "date": "2025-06-15",
+    "time": "08:52:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Cheddar 8oz",
+        "quantity": "1",
+        "unit_price": "3.51",
+        "total_price": "3.51"
+      },
+      {
+        "name": "Trail Mix",
+        "quantity": "1",
+        "unit_price": "7.22",
+        "total_price": "7.22"
+      },
+      {
+        "name": "Dish Soap",
+        "quantity": "1",
+        "unit_price": "4.23",
+        "total_price": "4.23"
+      }
+    ],
+    "subtotal": "14.96",
+    "tax": "1.23",
+    "service_charge": null,
+    "discount": null,
+    "total": "16.19",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "BLUE OAK GROCERY",
+      "total": "16.19",
+      "store_address": "12 Market Square",
+      "store_phone": "(548) 806-2018",
+      "date": "2025-06-15",
+      "time": "08:52",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Cheddar 8oz",
+          "quantity": 1,
+          "unit_price": "3.51",
+          "total_price": "3.51"
+        },
+        {
+          "name": "Trail Mix",
+          "quantity": 1,
+          "unit_price": "7.22",
+          "total_price": "7.22"
+        },
+        {
+          "name": "Dish Soap",
+          "quantity": 1,
+          "unit_price": "4.23",
+          "total_price": "4.23"
+        }
+      ],
+      "subtotal": "14.96",
+      "tax": "1.23",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"BLUE OAK GROCERY\",\n  \"total\": \"16.19\",\n  \"store_address\": \"12 Market Square\",\n  \"store_phone\": \"(548) 806-2018\",\n  \"date\": \"2025-06-15\",\n  \"time\": \"08:52\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Cheddar 8oz\",\n      \"quantity\": 1,\n      \"unit_price\": \"3.51\",\n      \"total_price\": \"3.51\"\n    },\n    {\n      \"name\": \"Trail Mix\",\n      \"quantity\": 1,\n      \"unit_price\": \"7.22\",\n      \"total_price\": \"7.22\"\n    },\n    {\n      \"name\": \"Dish Soap\",\n      \"quantity\": 1,\n      \"unit_price\": \"4.23\",\n      \"total_price\": \"4.23\"\n    }\n  ],\n  \"subtotal\": \"14.96\",\n  \"tax\": \"1.23\",\n  \"payment_method\": \"card\"\n}"
+}

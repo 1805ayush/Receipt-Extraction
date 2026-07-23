@@ -1,0 +1,52 @@
+{
+  "store_name": "Sate Khas Senayan",
+  "store_address": "Jl. Malioboro No.7",
+  "store_phone": "07326697044",
+  "date": "2025-06-26",
+  "time": "18:29",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Sate Ayam 10",
+      "quantity": "1",
+      "unit_price": "57471",
+      "total_price": "57471"
+    },
+    {
+      "name": "Ayam Bakar",
+      "quantity": "2",
+      "unit_price": "34907",
+      "total_price": "69814"
+    },
+    {
+      "name": "Es Teh Manis",
+      "quantity": "1",
+      "unit_price": "8559",
+      "total_price": "8559"
+    },
+    {
+      "name": "Es Teh Manis",
+      "quantity": "1",
+      "unit_price": "15363",
+      "total_price": "15363"
+    },
+    {
+      "name": "Gado-Gado",
+      "quantity": "1",
+      "unit_price": "27997",
+      "total_price": "27997"
+    },
+    {
+      "name": "Jus Alpukat",
+      "quantity": "1",
+      "unit_price": "17542",
+      "total_price": "17542"
+    }
+  ],
+  "subtotal": "196746",
+  "tax": "19675",
+  "service_charge": "9837",
+  "discount": null,
+  "total": "226258",
+  "payment_method": "card"
+}

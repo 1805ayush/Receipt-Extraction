@@ -1,0 +1,40 @@
+{
+  "store_name": "Sate Khas Senayan",
+  "store_address": "Jl. Raya Ubud No.44",
+  "store_phone": "08137123133",
+  "date": "2024-04-15",
+  "time": "13:03",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Nasi Campur",
+      "quantity": "3",
+      "unit_price": "65260",
+      "total_price": "195780"
+    },
+    {
+      "name": "Kopi Susu",
+      "quantity": "1",
+      "unit_price": "26194",
+      "total_price": "26194"
+    },
+    {
+      "name": "Kerupuk",
+      "quantity": "1",
+      "unit_price": "4373",
+      "total_price": "4373"
+    },
+    {
+      "name": "Nasi Campur",
+      "quantity": "2",
+      "unit_price": "69260",
+      "total_price": "138520"
+    }
+  ],
+  "subtotal": "364867",
+  "tax": "36487",
+  "service_charge": "18243",
+  "discount": null,
+  "total": "419597",
+  "payment_method": "cash"
+}

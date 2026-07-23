@@ -1,0 +1,111 @@
+{
+  "doc_id": "synth_us_d1_1078557553",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "The Daily Grind",
+    "store_address": "701 Lakeview Blvd",
+    "store_phone": "(892) 719-4706",
+    "date": "2024-01-26",
+    "time": "13:37:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Sparkling Water 6pk",
+        "quantity": "2",
+        "unit_price": "4.85",
+        "total_price": "9.70"
+      },
+      {
+        "name": "Bananas /lb",
+        "quantity": "2",
+        "unit_price": "0.51",
+        "total_price": "1.02"
+      },
+      {
+        "name": "Dish Soap",
+        "quantity": "1",
+        "unit_price": "3.48",
+        "total_price": "3.48"
+      },
+      {
+        "name": "Sparkling Water 6pk",
+        "quantity": "1",
+        "unit_price": "6.20",
+        "total_price": "6.20"
+      },
+      {
+        "name": "Bananas /lb",
+        "quantity": "1",
+        "unit_price": "0.74",
+        "total_price": "0.74"
+      },
+      {
+        "name": "Turkey Sandwich",
+        "quantity": "2",
+        "unit_price": "8.96",
+        "total_price": "17.92"
+      }
+    ],
+    "subtotal": "39.06",
+    "tax": "3.22",
+    "service_charge": null,
+    "discount": null,
+    "total": "42.28",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "The Daily Grind",
+      "total": "42.28",
+      "store_address": "701 Lakeview Blvd",
+      "store_phone": "(892) 719-4706",
+      "date": "2024-01-26",
+      "time": "13:37",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Sparkling Water 6pk",
+          "quantity": 2,
+          "unit_price": "4.85",
+          "total_price": "9.70"
+        },
+        {
+          "name": "Bananas /lb",
+          "quantity": 2,
+          "unit_price": "0.51",
+          "total_price": "1.02"
+        },
+        {
+          "name": "Dish Soap",
+          "quantity": 1,
+          "unit_price": "3.48",
+          "total_price": "3.48"
+        },
+        {
+          "name": "Sparkling Water 6pk",
+          "quantity": 1,
+          "unit_price": "6.20",
+          "total_price": "6.20"
+        },
+        {
+          "name": "Bananas /lb",
+          "quantity": 1,
+          "unit_price": "0.74",
+          "total_price": "0.74"
+        },
+        {
+          "name": "Turkey Sandwich",
+          "quantity": 2,
+          "unit_price": "8.96",
+          "total_price": "17.92"
+        }
+      ],
+      "subtotal": "39.06",
+      "tax": "3.22",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"The Daily Grind\",\n  \"total\": \"42.28\",\n  \"store_address\": \"701 Lakeview Blvd\",\n  \"store_phone\": \"(892) 719-4706\",\n  \"date\": \"2024-01-26\",\n  \"time\": \"13:37\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Sparkling Water 6pk\",\n      \"quantity\": 2,\n      \"unit_price\": \"4.85\",\n      \"total_price\": \"9.70\"\n    },\n    {\n      \"name\": \"Bananas /lb\",\n      \"quantity\": 2,\n      \"unit_price\": \"0.51\",\n      \"total_price\": \"1.02\"\n    },\n    {\n      \"name\": \"Dish Soap\",\n      \"quantity\": 1,\n      \"unit_price\": \"3.48\",\n      \"total_price\": \"3.48\"\n    },\n    {\n      \"name\": \"Sparkling Water 6pk\",\n      \"quantity\": 1,\n      \"unit_price\": \"6.20\",\n      \"total_price\": \"6.20\"\n    },\n    {\n      \"name\": \"Bananas /lb\",\n      \"quantity\": 1,\n      \"unit_price\": \"0.74\",\n      \"total_price\": \"0.74\"\n    },\n    {\n      \"name\": \"Turkey Sandwich\",\n      \"quantity\": 2,\n      \"unit_price\": \"8.96\",\n      \"total_price\": \"17.92\"\n    }\n  ],\n  \"subtotal\": \"39.06\",\n  \"tax\": \"3.22\",\n  \"payment_method\": \"card\"\n}"
+}

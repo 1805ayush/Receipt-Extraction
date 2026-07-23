@@ -1,0 +1,52 @@
+{
+  "store_name": "The Daily Grind",
+  "store_address": "88 Harbor St",
+  "store_phone": "(660) 833-5116",
+  "date": "2024-01-15",
+  "time": "19:46",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Dish Soap",
+      "quantity": "1",
+      "unit_price": "3.88",
+      "total_price": "3.88"
+    },
+    {
+      "name": "Cheddar 8oz",
+      "quantity": "1",
+      "unit_price": "4.41",
+      "total_price": "4.41"
+    },
+    {
+      "name": "Ground Coffee 12oz",
+      "quantity": "1",
+      "unit_price": "12.09",
+      "total_price": "12.09"
+    },
+    {
+      "name": "Sparkling Water 6pk",
+      "quantity": "2",
+      "unit_price": "6.54",
+      "total_price": "13.08"
+    },
+    {
+      "name": "Sourdough Loaf",
+      "quantity": "1",
+      "unit_price": "5.17",
+      "total_price": "5.17"
+    },
+    {
+      "name": "Cheddar 8oz",
+      "quantity": "1",
+      "unit_price": "4.63",
+      "total_price": "4.63"
+    }
+  ],
+  "subtotal": "43.26",
+  "tax": "3.57",
+  "service_charge": null,
+  "discount": null,
+  "total": "46.83",
+  "payment_method": "mobile"
+}

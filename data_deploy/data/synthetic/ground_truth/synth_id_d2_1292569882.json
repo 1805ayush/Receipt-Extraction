@@ -1,0 +1,58 @@
+{
+  "store_name": "Kopi Kenangan",
+  "store_address": "Jl. Gajah Mada No.20",
+  "store_phone": "07421661314",
+  "date": "2025-02-19",
+  "time": "07:52",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Nasi Putih",
+      "quantity": "1",
+      "unit_price": "9155",
+      "total_price": "9155"
+    },
+    {
+      "name": "Ayam Bakar",
+      "quantity": "2",
+      "unit_price": "47653",
+      "total_price": "95306"
+    },
+    {
+      "name": "Kerupuk",
+      "quantity": "2",
+      "unit_price": "5066",
+      "total_price": "10132"
+    },
+    {
+      "name": "Kerupuk",
+      "quantity": "2",
+      "unit_price": "5299",
+      "total_price": "10598"
+    },
+    {
+      "name": "Nasi Campur",
+      "quantity": "1",
+      "unit_price": "42552",
+      "total_price": "42552"
+    },
+    {
+      "name": "Kerupuk",
+      "quantity": "1",
+      "unit_price": "3720",
+      "total_price": "3720"
+    },
+    {
+      "name": "Sate Ayam 10",
+      "quantity": "2",
+      "unit_price": "30387",
+      "total_price": "60774"
+    }
+  ],
+  "subtotal": "232237",
+  "tax": "23224",
+  "service_charge": "11612",
+  "discount": null,
+  "total": "267073",
+  "payment_method": "card"
+}

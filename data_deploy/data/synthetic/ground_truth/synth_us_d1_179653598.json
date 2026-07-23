@@ -1,0 +1,22 @@
+{
+  "store_name": "Harbor Fuel & Go",
+  "store_address": "701 Lakeview Blvd",
+  "store_phone": "(220) 625-5294",
+  "date": "2024-12-02",
+  "time": "19:54",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Bananas /lb",
+      "quantity": "1",
+      "unit_price": "0.68",
+      "total_price": "0.68"
+    }
+  ],
+  "subtotal": "0.68",
+  "tax": "0.06",
+  "service_charge": null,
+  "discount": null,
+  "total": "0.74",
+  "payment_method": "cash"
+}

@@ -1,0 +1,22 @@
+{
+  "store_name": "CORD receipt",
+  "store_address": null,
+  "store_phone": null,
+  "date": null,
+  "time": null,
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Superice Cauburry",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "17727"
+    }
+  ],
+  "subtotal": "17727",
+  "tax": "1773",
+  "service_charge": null,
+  "discount": null,
+  "total": "19500",
+  "payment_method": "unknown"
+}

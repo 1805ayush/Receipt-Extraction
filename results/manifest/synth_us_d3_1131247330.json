@@ -1,0 +1,98 @@
+{
+  "doc_id": "synth_us_d3_1131247330",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Corner Market",
+    "store_address": "701 Lakeview Blvd",
+    "store_phone": "(913) 782-2009",
+    "date": "2025-04-23",
+    "time": "14:21:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Cheddar 8oz",
+        "quantity": "2",
+        "unit_price": "4.29",
+        "total_price": "8.58"
+      },
+      {
+        "name": "Dish Soap",
+        "quantity": "1",
+        "unit_price": "4.27",
+        "total_price": "4.27"
+      },
+      {
+        "name": "Turkey Sandwich",
+        "quantity": "1",
+        "unit_price": "6.66",
+        "total_price": "6.66"
+      },
+      {
+        "name": "Sparkling Water 6pk",
+        "quantity": "1",
+        "unit_price": "6.60",
+        "total_price": "6.60"
+      },
+      {
+        "name": "Bananas /lb",
+        "quantity": "2",
+        "unit_price": "0.57",
+        "total_price": "1.14"
+      }
+    ],
+    "subtotal": "27.25",
+    "tax": "2.25",
+    "service_charge": null,
+    "discount": null,
+    "total": "29.50",
+    "payment_method": "mobile"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Corner Market",
+      "store_address": "701 Lakeview Blvd",
+      "store_phone": "(913) 782-2009",
+      "date": "2025-04-23",
+      "time": "14:21",
+      "total": "29.50",
+      "items": [
+        {
+          "name": "Cheddar 8oz",
+          "quantity": 2,
+          "unit_price": "4.29",
+          "total_price": "8.58"
+        },
+        {
+          "name": "Dish Soap",
+          "quantity": 1,
+          "unit_price": "4.27",
+          "total_price": "4.27"
+        },
+        {
+          "name": "Turkey Sandwich",
+          "quantity": 1,
+          "unit_price": "6.66",
+          "total_price": "6.66"
+        },
+        {
+          "name": "Sparkling Water 6pk",
+          "quantity": 1,
+          "unit_price": "6.60",
+          "total_price": "6.60"
+        },
+        {
+          "name": "Bananas /lb",
+          "quantity": 2,
+          "unit_price": "0.57",
+          "total_price": "1.14"
+        }
+      ],
+      "subtotal": "27.25",
+      "tax": "2.25",
+      "payment_method": "mobile"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Corner Market\",\n  \"store_address\": \"701 Lakeview Blvd\",\n  \"store_phone\": \"(913) 782-2009\",\n  \"date\": \"2025-04-23\",\n  \"time\": \"14:21\",\n  \"total\": \"29.50\",\n  \"items\": [\n    {\n      \"name\": \"Cheddar 8oz\",\n      \"quantity\": 2,\n      \"unit_price\": \"4.29\",\n      \"total_price\": \"8.58\"\n    },\n    {\n      \"name\": \"Dish Soap\",\n      \"quantity\": 1,\n      \"unit_price\": \"4.27\",\n      \"total_price\": \"4.27\"\n    },\n    {\n      \"name\": \"Turkey Sandwich\",\n      \"quantity\": 1,\n      \"unit_price\": \"6.66\",\n      \"total_price\": \"6.66\"\n    },\n    {\n      \"name\": \"Sparkling Water 6pk\",\n      \"quantity\": 1,\n      \"unit_price\": \"6.60\",\n      \"total_price\": \"6.60\"\n    },\n    {\n      \"name\": \"Bananas /lb\",\n      \"quantity\": 2,\n      \"unit_price\": \"0.57\",\n      \"total_price\": \"1.14\"\n    }\n  ],\n  \"subtotal\": \"27.25\",\n  \"tax\": \"2.25\",\n  \"payment_method\": \"mobile\"\n}"
+}

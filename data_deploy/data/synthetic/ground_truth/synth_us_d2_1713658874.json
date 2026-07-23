@@ -1,0 +1,64 @@
+{
+  "store_name": "SUNRISE CAFE",
+  "store_address": "701 Lakeview Blvd",
+  "store_phone": "(689) 283-9320",
+  "date": "2024-09-12",
+  "time": "22:38",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "AA Batteries 4pk",
+      "quantity": "1",
+      "unit_price": "8.47",
+      "total_price": "8.47"
+    },
+    {
+      "name": "Dish Soap",
+      "quantity": "1",
+      "unit_price": "2.56",
+      "total_price": "2.56"
+    },
+    {
+      "name": "Cheddar 8oz",
+      "quantity": "1",
+      "unit_price": "3.40",
+      "total_price": "3.40"
+    },
+    {
+      "name": "Ground Coffee 12oz",
+      "quantity": "2",
+      "unit_price": "10.52",
+      "total_price": "21.04"
+    },
+    {
+      "name": "Ground Coffee 12oz",
+      "quantity": "3",
+      "unit_price": "10.91",
+      "total_price": "32.73"
+    },
+    {
+      "name": "AA Batteries 4pk",
+      "quantity": "1",
+      "unit_price": "8.86",
+      "total_price": "8.86"
+    },
+    {
+      "name": "Sparkling Water 6pk",
+      "quantity": "3",
+      "unit_price": "6.83",
+      "total_price": "20.49"
+    },
+    {
+      "name": "Cheddar 8oz",
+      "quantity": "2",
+      "unit_price": "4.45",
+      "total_price": "8.90"
+    }
+  ],
+  "subtotal": "106.45",
+  "tax": "8.78",
+  "service_charge": null,
+  "discount": null,
+  "total": "115.23",
+  "payment_method": "card"
+}

@@ -1,0 +1,53 @@
+{
+  "doc_id": "cord_test_0027",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "FOODPRINT",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "USD",
+    "items": [
+      {
+        "name": "PKT AYAM",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "33000"
+      },
+      {
+        "name": "GULAI OTAK",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "23000"
+      }
+    ],
+    "subtotal": "56000",
+    "tax": "5600",
+    "service_charge": null,
+    "discount": null,
+    "total": "61600",
+    "payment_method": "unknown"
+  },
+  "raw_samples": [
+    {
+      "store_name": "FOODPRINT",
+      "total": "61600",
+      "items": [
+        {
+          "name": "PKT AYAM",
+          "total_price": "33000"
+        },
+        {
+          "name": "GULAI OTAK",
+          "total_price": "23000"
+        }
+      ],
+      "subtotal": "56000",
+      "tax": "5600"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"FOODPRINT\",\n  \"total\": \"61600\",\n  \"items\": [\n    {\n      \"name\": \"PKT AYAM\",\n      \"total_price\": \"33000\"\n    },\n    {\n      \"name\": \"GULAI OTAK\",\n      \"total_price\": \"23000\"\n    }\n  ],\n  \"subtotal\": \"56000\",\n  \"tax\": \"5600\"\n}"
+}

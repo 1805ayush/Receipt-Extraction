@@ -1,0 +1,44 @@
+{
+  "doc_id": "cord_test_0067",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "2005-CHEESE JOHN",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "USD",
+    "items": [
+      {
+        "name": "2005-CHEESE JOHN",
+        "quantity": "1",
+        "unit_price": "9500.00",
+        "total_price": "9500.00"
+      }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "service_charge": null,
+    "discount": null,
+    "total": "9500.00",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "2005-CHEESE JOHN",
+      "total": "9500.00",
+      "items": [
+        {
+          "name": "2005-CHEESE JOHN",
+          "quantity": 1,
+          "unit_price": "9500.00",
+          "total_price": "9500.00"
+        }
+      ],
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"2005-CHEESE JOHN\",\n  \"total\": \"9500.00\",\n  \"items\": [\n    {\n      \"name\": \"2005-CHEESE JOHN\",\n      \"quantity\": 1,\n      \"unit_price\": \"9500.00\",\n      \"total_price\": \"9500.00\"\n    }\n  ],\n  \"payment_method\": \"cash\"\n}"
+}

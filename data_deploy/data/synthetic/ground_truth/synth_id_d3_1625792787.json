@@ -1,0 +1,46 @@
+{
+  "store_name": "BAKMI GADJAH MADA",
+  "store_address": "Jl. Malioboro No.7",
+  "store_phone": "02486460715",
+  "date": "2024-03-23",
+  "time": "12:26",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Kopi Susu",
+      "quantity": "1",
+      "unit_price": "26413",
+      "total_price": "26413"
+    },
+    {
+      "name": "Gado-Gado",
+      "quantity": "2",
+      "unit_price": "36423",
+      "total_price": "72846"
+    },
+    {
+      "name": "Mie Goreng",
+      "quantity": "2",
+      "unit_price": "32734",
+      "total_price": "65468"
+    },
+    {
+      "name": "Kerupuk",
+      "quantity": "1",
+      "unit_price": "5683",
+      "total_price": "5683"
+    },
+    {
+      "name": "Mie Goreng",
+      "quantity": "1",
+      "unit_price": "31366",
+      "total_price": "31366"
+    }
+  ],
+  "subtotal": "201776",
+  "tax": "20178",
+  "service_charge": "10089",
+  "discount": "10089",
+  "total": "221954",
+  "payment_method": "card"
+}

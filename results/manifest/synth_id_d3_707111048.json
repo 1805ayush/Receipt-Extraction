@@ -1,0 +1,112 @@
+{
+  "doc_id": "synth_id_d3_707111048",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "AYAM GEPREK JOSS",
+    "store_address": "Jl. Legian No.112",
+    "store_phone": "04390370770",
+    "date": "2025-05-04",
+    "time": "20:39:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Ayam Bakar",
+        "quantity": "3",
+        "unit_price": "48895",
+        "total_price": "146685"
+      },
+      {
+        "name": "Ayam Bakar",
+        "quantity": "3",
+        "unit_price": "49136",
+        "total_price": "147408"
+      },
+      {
+        "name": "Ayam Bakar",
+        "quantity": "2",
+        "unit_price": "50172",
+        "total_price": "100344"
+      },
+      {
+        "name": "Nasi Campur",
+        "quantity": "1",
+        "unit_price": "52002",
+        "total_price": "52002"
+      },
+      {
+        "name": "Gado-Gado",
+        "quantity": "3",
+        "unit_price": "26674",
+        "total_price": "80022"
+      },
+      {
+        "name": "Mie Goreng",
+        "quantity": "1",
+        "unit_price": "23243",
+        "total_price": "23243"
+      }
+    ],
+    "subtotal": "549704",
+    "tax": "54970",
+    "service_charge": "27485",
+    "discount": null,
+    "total": "632159",
+    "payment_method": "mobile"
+  },
+  "raw_samples": [
+    {
+      "store_name": "AYAM GEPREK JOSS",
+      "store_address": "Jl. Legian No.112",
+      "store_phone": "04390370770",
+      "date": "2025-05-04",
+      "time": "20:39",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Ayam Bakar",
+          "quantity": 3,
+          "unit_price": "48895",
+          "total_price": "146685"
+        },
+        {
+          "name": "Ayam Bakar",
+          "quantity": 3,
+          "unit_price": "49136",
+          "total_price": "147408"
+        },
+        {
+          "name": "Ayam Bakar",
+          "quantity": 2,
+          "unit_price": "50172",
+          "total_price": "100344"
+        },
+        {
+          "name": "Nasi Campur",
+          "quantity": 1,
+          "unit_price": "52002",
+          "total_price": "52002"
+        },
+        {
+          "name": "Gado-Gado",
+          "quantity": 3,
+          "unit_price": "26674",
+          "total_price": "80022"
+        },
+        {
+          "name": "Mie Goreng",
+          "quantity": 1,
+          "unit_price": "23243",
+          "total_price": "23243"
+        }
+      ],
+      "subtotal": "549704",
+      "tax": "54970",
+      "service_charge": "27485",
+      "total": "632159",
+      "payment_method": "mobile"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"AYAM GEPREK JOSS\",\n  \"store_address\": \"Jl. Legian No.112\",\n  \"store_phone\": \"04390370770\",\n  \"date\": \"2025-05-04\",\n  \"time\": \"20:39\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Ayam Bakar\",\n      \"quantity\": 3,\n      \"unit_price\": \"48895\",\n      \"total_price\": \"146685\"\n    },\n    {\n      \"name\": \"Ayam Bakar\",\n      \"quantity\": 3,\n      \"unit_price\": \"49136\",\n      \"total_price\": \"147408\"\n    },\n    {\n      \"name\": \"Ayam Bakar\",\n      \"quantity\": 2,\n      \"unit_price\": \"50172\",\n      \"total_price\": \"100344\"\n    },\n    {\n      \"name\": \"Nasi Campur\",\n      \"quantity\": 1,\n      \"unit_price\": \"52002\",\n      \"total_price\": \"52002\"\n    },\n    {\n      \"name\": \"Gado-Gado\",\n      \"quantity\": 3,\n      \"unit_price\": \"26674\",\n      \"total_price\": \"80022\"\n    },\n    {\n      \"name\": \"Mie Goreng\",\n      \"quantity\": 1,\n      \"unit_price\": \"23243\",\n      \"total_price\": \"23243\"\n    }\n  ],\n  \"subtotal\": \"549704\",\n  \"tax\": \"54970\",\n  \"service_charge\": \"27485\",\n  \"total\": \"632159\",\n  \"payment_method\": \"mobile\"\n}"
+}

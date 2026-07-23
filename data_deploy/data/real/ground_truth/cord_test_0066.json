@@ -1,0 +1,28 @@
+{
+  "store_name": "CORD receipt",
+  "store_address": null,
+  "store_phone": null,
+  "date": null,
+  "time": null,
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "PILLOW DURIA",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "36364"
+    },
+    {
+      "name": "PLASTIK 25",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "0"
+    }
+  ],
+  "subtotal": "36364",
+  "tax": "3636",
+  "service_charge": null,
+  "discount": null,
+  "total": "40000",
+  "payment_method": "unknown"
+}

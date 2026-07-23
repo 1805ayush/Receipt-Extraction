@@ -1,0 +1,220 @@
+{
+  "doc_id": "cord_test_0085",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Sederhana",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Nasi Putih",
+        "quantity": "3",
+        "unit_price": null,
+        "total_price": "30000"
+      },
+      {
+        "name": "Nasi Tambah",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "7000"
+      },
+      {
+        "name": "Ayam Pop",
+        "quantity": "2",
+        "unit_price": null,
+        "total_price": "40000"
+      },
+      {
+        "name": "Samabal SP",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "11000"
+      },
+      {
+        "name": "Sambal Gabus Asin Cb",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "18000"
+      },
+      {
+        "name": "Kerupuk Kuah",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "15000"
+      },
+      {
+        "name": "Ikan Bawal Besa",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "28500"
+      },
+      {
+        "name": "Telur Dadar",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "10000"
+      },
+      {
+        "name": "Teh Es",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "7000"
+      },
+      {
+        "name": "Teh Manis",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "9000"
+      },
+      {
+        "name": "Es Batu",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "4000"
+      }
+    ],
+    "subtotal": "179500",
+    "tax": "17950",
+    "service_charge": null,
+    "discount": null,
+    "total": "197450",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "total": "197450",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Nasi Putih",
+          "quantity": 3,
+          "total_price": "30000"
+        },
+        {
+          "name": "Nasi Tambah",
+          "quantity": 1,
+          "total_price": "7000"
+        },
+        {
+          "name": "Ayam Pop",
+          "quantity": 2,
+          "total_price": "40000"
+        },
+        {
+          "name": "Samabal SP",
+          "quantity": 1,
+          "total_price": "11000"
+        },
+        {
+          "name": "Sambal Gabus Asin Cb",
+          "quantity": 1,
+          "total_price": "18000"
+        },
+        {
+          "name": "Kerupuk Kuah",
+          "quantity": 1,
+          "total_price": "15000"
+        },
+        {
+          "name": "Ikan Bawal Besa",
+          "quantity": 1,
+          "total_price": "28500"
+        },
+        {
+          "name": "Telur Dadar",
+          "quantity": 1,
+          "total_price": "10000"
+        },
+        {
+          "name": "Teh Es",
+          "quantity": 1,
+          "total_price": "7000"
+        },
+        {
+          "name": "Teh Manis",
+          "quantity": 1,
+          "total_price": "9000"
+        },
+        {
+          "name": "Es Batu",
+          "quantity": 1,
+          "total_price": "4000"
+        }
+      ],
+      "subtotal": "179500",
+      "tax": "17950",
+      "payment_method": "cash"
+    },
+    {
+      "store_name": "Sederhana",
+      "total": "197450",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Nasi Putih",
+          "quantity": 3,
+          "total_price": "30000"
+        },
+        {
+          "name": "Nasi Tambah",
+          "quantity": 1,
+          "total_price": "7000"
+        },
+        {
+          "name": "Ayam Pop",
+          "quantity": 2,
+          "total_price": "40000"
+        },
+        {
+          "name": "Samabal SP",
+          "quantity": 1,
+          "total_price": "11000"
+        },
+        {
+          "name": "Sambal Gabus Asin Cb",
+          "quantity": 1,
+          "total_price": "18000"
+        },
+        {
+          "name": "Kerupuk Kuah",
+          "quantity": 1,
+          "total_price": "15000"
+        },
+        {
+          "name": "Ikan Bawal Besa",
+          "quantity": 1,
+          "total_price": "28500"
+        },
+        {
+          "name": "Telur Dadar",
+          "quantity": 1,
+          "total_price": "10000"
+        },
+        {
+          "name": "Teh Es",
+          "quantity": 1,
+          "total_price": "7000"
+        },
+        {
+          "name": "Teh Manis",
+          "quantity": 1,
+          "total_price": "9000"
+        },
+        {
+          "name": "Es Batu",
+          "quantity": 1,
+          "total_price": "4000"
+        }
+      ],
+      "subtotal": "179500",
+      "tax": "17950",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 1,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Sederhana\",\n  \"total\": \"197450\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Nasi Putih\",\n      \"quantity\": 3,\n      \"total_price\": \"30000\"\n    },\n    {\n      \"name\": \"Nasi Tambah\",\n      \"quantity\": 1,\n      \"total_price\": \"7000\"\n    },\n    {\n      \"name\": \"Ayam Pop\",\n      \"quantity\": 2,\n      \"total_price\": \"40000\"\n    },\n    {\n      \"name\": \"Samabal SP\",\n      \"quantity\": 1,\n      \"total_price\": \"11000\"\n    },\n    {\n      \"name\": \"Sambal Gabus Asin Cb\",\n      \"quantity\": 1,\n      \"total_price\": \"18000\"\n    },\n    {\n      \"name\": \"Kerupuk Kuah\",\n      \"quantity\": 1,\n      \"total_price\": \"15000\"\n    },\n    {\n      \"name\": \"Ikan Bawal Besa\",\n      \"quantity\": 1,\n      \"total_price\": \"28500\"\n    },\n    {\n      \"name\": \"Telur Dadar\",\n      \"quantity\": 1,\n      \"total_price\": \"10000\"\n    },\n    {\n      \"name\": \"Teh Es\",\n      \"quantity\": 1,\n      \"total_price\": \"7000\"\n    },\n    {\n      \"name\": \"Teh Manis\",\n      \"quantity\": 1,\n      \"total_price\": \"9000\"\n    },\n    {\n      \"name\": \"Es Batu\",\n      \"quantity\": 1,\n      \"total_price\": \"4000\"\n    }\n  ],\n  \"subtotal\": \"179500\",\n  \"tax\": \"17950\",\n  \"payment_method\": \"cash\"\n}"
+}

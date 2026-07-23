@@ -1,0 +1,136 @@
+{
+  "doc_id": "synth_id_d1_300535210",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "BAKMI GADJAH MADA",
+    "store_address": "Jl. Sudirman Kav.5",
+    "store_phone": "00773987185",
+    "date": "2024-07-05",
+    "time": "13:51:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Gado-Gado",
+        "quantity": "1",
+        "unit_price": "25239",
+        "total_price": "25239"
+      },
+      {
+        "name": "Nasi Campur",
+        "quantity": "1",
+        "unit_price": "73560",
+        "total_price": "73560"
+      },
+      {
+        "name": "Mie Goreng",
+        "quantity": "3",
+        "unit_price": "29999",
+        "total_price": "89997"
+      },
+      {
+        "name": "Ayam Bakar",
+        "quantity": "2",
+        "unit_price": "31186",
+        "total_price": "62372"
+      },
+      {
+        "name": "Kopi Susu",
+        "quantity": "1",
+        "unit_price": "24426",
+        "total_price": "24426"
+      },
+      {
+        "name": "Jus Alpukat",
+        "quantity": "2",
+        "unit_price": "26952",
+        "total_price": "53904"
+      },
+      {
+        "name": "Ayam Bakar",
+        "quantity": "1",
+        "unit_price": "50121",
+        "total_price": "50121"
+      },
+      {
+        "name": "Kerupuk",
+        "quantity": "2",
+        "unit_price": "4774",
+        "total_price": "9548"
+      }
+    ],
+    "subtotal": "389167",
+    "tax": "38917",
+    "service_charge": "19458",
+    "discount": null,
+    "total": "447542",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "BAKMI GADJAH MADA",
+      "total": "447542",
+      "store_address": "Jl. Sudirman Kav.5",
+      "store_phone": "00773987185",
+      "date": "2024-07-05",
+      "time": "13:51",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Gado-Gado",
+          "quantity": 1,
+          "unit_price": "25239",
+          "total_price": "25239"
+        },
+        {
+          "name": "Nasi Campur",
+          "quantity": 1,
+          "unit_price": "73560",
+          "total_price": "73560"
+        },
+        {
+          "name": "Mie Goreng",
+          "quantity": 3,
+          "unit_price": "29999",
+          "total_price": "89997"
+        },
+        {
+          "name": "Ayam Bakar",
+          "quantity": 2,
+          "unit_price": "31186",
+          "total_price": "62372"
+        },
+        {
+          "name": "Kopi Susu",
+          "quantity": 1,
+          "unit_price": "24426",
+          "total_price": "24426"
+        },
+        {
+          "name": "Jus Alpukat",
+          "quantity": 2,
+          "unit_price": "26952",
+          "total_price": "53904"
+        },
+        {
+          "name": "Ayam Bakar",
+          "quantity": 1,
+          "unit_price": "50121",
+          "total_price": "50121"
+        },
+        {
+          "name": "Kerupuk",
+          "quantity": 2,
+          "unit_price": "4774",
+          "total_price": "9548"
+        }
+      ],
+      "subtotal": "389167",
+      "tax": "38917",
+      "service_charge": "19458",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"BAKMI GADJAH MADA\",\n  \"total\": \"447542\",\n  \"store_address\": \"Jl. Sudirman Kav.5\",\n  \"store_phone\": \"00773987185\",\n  \"date\": \"2024-07-05\",\n  \"time\": \"13:51\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Gado-Gado\",\n      \"quantity\": 1,\n      \"unit_price\": \"25239\",\n      \"total_price\": \"25239\"\n    },\n    {\n      \"name\": \"Nasi Campur\",\n      \"quantity\": 1,\n      \"unit_price\": \"73560\",\n      \"total_price\": \"73560\"\n    },\n    {\n      \"name\": \"Mie Goreng\",\n      \"quantity\": 3,\n      \"unit_price\": \"29999\",\n      \"total_price\": \"89997\"\n    },\n    {\n      \"name\": \"Ayam Bakar\",\n      \"quantity\": 2,\n      \"unit_price\": \"31186\",\n      \"total_price\": \"62372\"\n    },\n    {\n      \"name\": \"Kopi Susu\",\n      \"quantity\": 1,\n      \"unit_price\": \"24426\",\n      \"total_price\": \"24426\"\n    },\n    {\n      \"name\": \"Jus Alpukat\",\n      \"quantity\": 2,\n      \"unit_price\": \"26952\",\n      \"total_price\": \"53904\"\n    },\n    {\n      \"name\": \"Ayam Bakar\",\n      \"quantity\": 1,\n      \"unit_price\": \"50121\",\n      \"total_price\": \"50121\"\n    },\n    {\n      \"name\": \"Kerupuk\",\n      \"quantity\": 2,\n      \"unit_price\": \"4774\",\n      \"total_price\": \"9548\"\n    }\n  ],\n  \"subtotal\": \"389167\",\n  \"tax\": \"38917\",\n  \"service_charge\": \"19458\",\n  \"payment_method\": \"card\"\n}"
+}

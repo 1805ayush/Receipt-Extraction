@@ -1,0 +1,99 @@
+{
+  "doc_id": "synth_us_d1_1897669065",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "The Daily Grind",
+    "store_address": "1420 Magnolia Ave",
+    "store_phone": "(649) 643-7420",
+    "date": "2024-05-06",
+    "time": "09:29:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Trail Mix",
+        "quantity": "3",
+        "unit_price": "6.36",
+        "total_price": "19.08"
+      },
+      {
+        "name": "Sourdough Loaf",
+        "quantity": "1",
+        "unit_price": "4.58",
+        "total_price": "4.58"
+      },
+      {
+        "name": "Bananas /lb",
+        "quantity": "1",
+        "unit_price": "0.70",
+        "total_price": "0.70"
+      },
+      {
+        "name": "AA Batteries 4pk",
+        "quantity": "1",
+        "unit_price": "6.68",
+        "total_price": "6.68"
+      },
+      {
+        "name": "AA Batteries 4pk",
+        "quantity": "1",
+        "unit_price": "7.43",
+        "total_price": "7.43"
+      }
+    ],
+    "subtotal": "38.47",
+    "tax": "3.17",
+    "service_charge": null,
+    "discount": null,
+    "total": "41.64",
+    "payment_method": "mobile"
+  },
+  "raw_samples": [
+    {
+      "store_name": "The Daily Grind",
+      "total": "41.64",
+      "store_address": "1420 Magnolia Ave",
+      "store_phone": "(649) 643-7420",
+      "date": "2024-05-06",
+      "time": "09:29",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Trail Mix",
+          "quantity": 3,
+          "unit_price": "6.36",
+          "total_price": "19.08"
+        },
+        {
+          "name": "Sourdough Loaf",
+          "quantity": 1,
+          "unit_price": "4.58",
+          "total_price": "4.58"
+        },
+        {
+          "name": "Bananas /lb",
+          "quantity": 1,
+          "unit_price": "0.70",
+          "total_price": "0.70"
+        },
+        {
+          "name": "AA Batteries 4pk",
+          "quantity": 1,
+          "unit_price": "6.68",
+          "total_price": "6.68"
+        },
+        {
+          "name": "AA Batteries 4pk",
+          "quantity": 1,
+          "unit_price": "7.43",
+          "total_price": "7.43"
+        }
+      ],
+      "subtotal": "38.47",
+      "tax": "3.17",
+      "payment_method": "mobile"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"The Daily Grind\",\n  \"total\": \"41.64\",\n  \"store_address\": \"1420 Magnolia Ave\",\n  \"store_phone\": \"(649) 643-7420\",\n  \"date\": \"2024-05-06\",\n  \"time\": \"09:29\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Trail Mix\",\n      \"quantity\": 3,\n      \"unit_price\": \"6.36\",\n      \"total_price\": \"19.08\"\n    },\n    {\n      \"name\": \"Sourdough Loaf\",\n      \"quantity\": 1,\n      \"unit_price\": \"4.58\",\n      \"total_price\": \"4.58\"\n    },\n    {\n      \"name\": \"Bananas /lb\",\n      \"quantity\": 1,\n      \"unit_price\": \"0.70\",\n      \"total_price\": \"0.70\"\n    },\n    {\n      \"name\": \"AA Batteries 4pk\",\n      \"quantity\": 1,\n      \"unit_price\": \"6.68\",\n      \"total_price\": \"6.68\"\n    },\n    {\n      \"name\": \"AA Batteries 4pk\",\n      \"quantity\": 1,\n      \"unit_price\": \"7.43\",\n      \"total_price\": \"7.43\"\n    }\n  ],\n  \"subtotal\": \"38.47\",\n  \"tax\": \"3.17\",\n  \"payment_method\": \"mobile\"\n}"
+}

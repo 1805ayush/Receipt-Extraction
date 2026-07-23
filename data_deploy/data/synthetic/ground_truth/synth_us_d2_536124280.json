@@ -1,0 +1,34 @@
+{
+  "store_name": "PORT CITY HARDWARE",
+  "store_address": "3305 Twin Oaks Rd",
+  "store_phone": "(956) 619-8053",
+  "date": "2024-02-21",
+  "time": "11:56",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Sourdough Loaf",
+      "quantity": "1",
+      "unit_price": "6.02",
+      "total_price": "6.02"
+    },
+    {
+      "name": "Ground Coffee 12oz",
+      "quantity": "2",
+      "unit_price": "11.29",
+      "total_price": "22.58"
+    },
+    {
+      "name": "Sourdough Loaf",
+      "quantity": "2",
+      "unit_price": "5.71",
+      "total_price": "11.42"
+    }
+  ],
+  "subtotal": "40.02",
+  "tax": "3.30",
+  "service_charge": null,
+  "discount": "4.00",
+  "total": "39.32",
+  "payment_method": "card"
+}

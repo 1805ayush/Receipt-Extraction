@@ -1,0 +1,58 @@
+{
+  "store_name": "QuickStop #4417",
+  "store_address": "88 Harbor St",
+  "store_phone": "(919) 782-3529",
+  "date": "2024-05-08",
+  "time": "11:04",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Dish Soap",
+      "quantity": "1",
+      "unit_price": "2.59",
+      "total_price": "2.59"
+    },
+    {
+      "name": "Bananas /lb",
+      "quantity": "3",
+      "unit_price": "0.78",
+      "total_price": "2.34"
+    },
+    {
+      "name": "Whole Milk 1gal",
+      "quantity": "1",
+      "unit_price": "4.09",
+      "total_price": "4.09"
+    },
+    {
+      "name": "Turkey Sandwich",
+      "quantity": "2",
+      "unit_price": "9.05",
+      "total_price": "18.10"
+    },
+    {
+      "name": "Cheddar 8oz",
+      "quantity": "1",
+      "unit_price": "3.23",
+      "total_price": "3.23"
+    },
+    {
+      "name": "Turkey Sandwich",
+      "quantity": "2",
+      "unit_price": "7.91",
+      "total_price": "15.82"
+    },
+    {
+      "name": "Sourdough Loaf",
+      "quantity": "1",
+      "unit_price": "6.09",
+      "total_price": "6.09"
+    }
+  ],
+  "subtotal": "52.26",
+  "tax": "4.31",
+  "service_charge": null,
+  "discount": null,
+  "total": "56.57",
+  "payment_method": "card"
+}

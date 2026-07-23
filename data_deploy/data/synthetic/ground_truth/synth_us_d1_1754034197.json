@@ -1,0 +1,64 @@
+{
+  "store_name": "BLUE OAK GROCERY",
+  "store_address": "88 Harbor St",
+  "store_phone": "(292) 288-3777",
+  "date": "2025-09-04",
+  "time": "16:44",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "AA Batteries 4pk",
+      "quantity": "1",
+      "unit_price": "8.81",
+      "total_price": "8.81"
+    },
+    {
+      "name": "Trail Mix",
+      "quantity": "2",
+      "unit_price": "5.93",
+      "total_price": "11.86"
+    },
+    {
+      "name": "Bananas /lb",
+      "quantity": "1",
+      "unit_price": "0.62",
+      "total_price": "0.62"
+    },
+    {
+      "name": "AA Batteries 4pk",
+      "quantity": "2",
+      "unit_price": "5.88",
+      "total_price": "11.76"
+    },
+    {
+      "name": "Bananas /lb",
+      "quantity": "2",
+      "unit_price": "0.68",
+      "total_price": "1.36"
+    },
+    {
+      "name": "Bananas /lb",
+      "quantity": "1",
+      "unit_price": "0.51",
+      "total_price": "0.51"
+    },
+    {
+      "name": "Sparkling Water 6pk",
+      "quantity": "3",
+      "unit_price": "4.44",
+      "total_price": "13.32"
+    },
+    {
+      "name": "Ground Coffee 12oz",
+      "quantity": "2",
+      "unit_price": "10.36",
+      "total_price": "20.72"
+    }
+  ],
+  "subtotal": "68.96",
+  "tax": "5.69",
+  "service_charge": null,
+  "discount": null,
+  "total": "74.65",
+  "payment_method": "mobile"
+}

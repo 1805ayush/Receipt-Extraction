@@ -1,0 +1,28 @@
+{
+  "store_name": "CORD receipt",
+  "store_address": null,
+  "store_phone": null,
+  "date": null,
+  "time": null,
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "PKT AYAM",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "33000"
+    },
+    {
+      "name": "GULAI OTAK",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "23000"
+    }
+  ],
+  "subtotal": "56000",
+  "tax": "5600",
+  "service_charge": null,
+  "discount": null,
+  "total": "61600",
+  "payment_method": "unknown"
+}

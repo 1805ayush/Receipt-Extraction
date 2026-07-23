@@ -1,0 +1,28 @@
+{
+  "store_name": "AYAM GEPREK JOSS",
+  "store_address": "Jl. Sudirman Kav.5",
+  "store_phone": "08186979038",
+  "date": "2024-05-04",
+  "time": "07:29",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Mie Goreng",
+      "quantity": "1",
+      "unit_price": "22200",
+      "total_price": "22200"
+    },
+    {
+      "name": "Nasi Putih",
+      "quantity": "2",
+      "unit_price": "9820",
+      "total_price": "19640"
+    }
+  ],
+  "subtotal": "41840",
+  "tax": "4184",
+  "service_charge": "2092",
+  "discount": null,
+  "total": "48116",
+  "payment_method": "card"
+}

@@ -1,0 +1,52 @@
+{
+  "store_name": "Kopi Kenangan",
+  "store_address": "Jl. Raya Ubud No.44",
+  "store_phone": "09247948502",
+  "date": "2025-05-18",
+  "time": "22:56",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Kopi Susu",
+      "quantity": "1",
+      "unit_price": "28150",
+      "total_price": "28150"
+    },
+    {
+      "name": "Gado-Gado",
+      "quantity": "1",
+      "unit_price": "36469",
+      "total_price": "36469"
+    },
+    {
+      "name": "Mie Goreng",
+      "quantity": "1",
+      "unit_price": "33844",
+      "total_price": "33844"
+    },
+    {
+      "name": "Nasi Putih",
+      "quantity": "3",
+      "unit_price": "9798",
+      "total_price": "29394"
+    },
+    {
+      "name": "Gado-Gado",
+      "quantity": "2",
+      "unit_price": "25207",
+      "total_price": "50414"
+    },
+    {
+      "name": "Kerupuk",
+      "quantity": "2",
+      "unit_price": "4901",
+      "total_price": "9802"
+    }
+  ],
+  "subtotal": "188073",
+  "tax": "18807",
+  "service_charge": "9404",
+  "discount": null,
+  "total": "216284",
+  "payment_method": "card"
+}

@@ -1,0 +1,22 @@
+{
+  "store_name": "MAPLE & MAIN BOOKS",
+  "store_address": "1420 Magnolia Ave",
+  "store_phone": "(982) 981-5040",
+  "date": "2025-03-20",
+  "time": "10:08",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Turkey Sandwich",
+      "quantity": "2",
+      "unit_price": "7.63",
+      "total_price": "15.26"
+    }
+  ],
+  "subtotal": "15.26",
+  "tax": "1.26",
+  "service_charge": null,
+  "discount": "1.53",
+  "total": "14.99",
+  "payment_method": "cash"
+}

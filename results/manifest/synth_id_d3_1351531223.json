@@ -1,0 +1,64 @@
+{
+  "doc_id": "synth_id_d3_1351531223",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "AYAM GEPREK JOSS",
+    "store_address": "Jl. Gajah Mada No.20",
+    "store_phone": "06185620158",
+    "date": "2024-01-27",
+    "time": "19:56:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Mie Goreng",
+        "quantity": "1",
+        "unit_price": "26939",
+        "total_price": "26939"
+      },
+      {
+        "name": "Jus Alpukat",
+        "quantity": "2",
+        "unit_price": "24687",
+        "total_price": "49374"
+      }
+    ],
+    "subtotal": "76313",
+    "tax": "7631",
+    "service_charge": "3816",
+    "discount": null,
+    "total": "87760",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "AYAM GEPREK JOSS",
+      "store_address": "Jl. Gajah Mada No.20",
+      "store_phone": "06185620158",
+      "date": "2024-01-27",
+      "time": "19:56",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Mie Goreng",
+          "quantity": 1,
+          "unit_price": "26939",
+          "total_price": "26939"
+        },
+        {
+          "name": "Jus Alpukat",
+          "quantity": 2,
+          "unit_price": "24687",
+          "total_price": "49374"
+        }
+      ],
+      "subtotal": "76313",
+      "tax": "7631",
+      "service_charge": "3816",
+      "total": "87760",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"AYAM GEPREK JOSS\",\n  \"store_address\": \"Jl. Gajah Mada No.20\",\n  \"store_phone\": \"06185620158\",\n  \"date\": \"2024-01-27\",\n  \"time\": \"19:56\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Mie Goreng\",\n      \"quantity\": 1,\n      \"unit_price\": \"26939\",\n      \"total_price\": \"26939\"\n    },\n    {\n      \"name\": \"Jus Alpukat\",\n      \"quantity\": 2,\n      \"unit_price\": \"24687\",\n      \"total_price\": \"49374\"\n    }\n  ],\n  \"subtotal\": \"76313\",\n  \"tax\": \"7631\",\n  \"service_charge\": \"3816\",\n  \"total\": \"87760\",\n  \"payment_method\": \"card\"\n}"
+}

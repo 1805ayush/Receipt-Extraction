@@ -1,0 +1,22 @@
+{
+  "store_name": "SUNRISE CAFE",
+  "store_address": "12 Market Square",
+  "store_phone": "(641) 874-7854",
+  "date": "2025-05-06",
+  "time": "07:08",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Cold Brew 16oz",
+      "quantity": "1",
+      "unit_price": "4.14",
+      "total_price": "4.14"
+    }
+  ],
+  "subtotal": "4.14",
+  "tax": "0.34",
+  "service_charge": null,
+  "discount": null,
+  "total": "4.48",
+  "payment_method": "card"
+}

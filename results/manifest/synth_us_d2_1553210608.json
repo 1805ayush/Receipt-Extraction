@@ -1,0 +1,112 @@
+{
+  "doc_id": "synth_us_d2_1553210608",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "SUNRISE CAFE",
+    "store_address": "1420 Magnolia Ave",
+    "store_phone": "(216) 837-3911",
+    "date": "2024-04-09",
+    "time": "10:09:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Cold Brew 16oz",
+        "quantity": "1",
+        "unit_price": "4.70",
+        "total_price": "4.70"
+      },
+      {
+        "name": "Paper Towels",
+        "quantity": "3",
+        "unit_price": "9.26",
+        "total_price": "27.78"
+      },
+      {
+        "name": "AA Batteries 4pk",
+        "quantity": "3",
+        "unit_price": "5.72",
+        "total_price": "17.16"
+      },
+      {
+        "name": "Dish Soap",
+        "quantity": "1",
+        "unit_price": "3.76",
+        "total_price": "3.76"
+      },
+      {
+        "name": "Sparkling Water 6pk",
+        "quantity": "2",
+        "unit_price": "5.13",
+        "total_price": "10.26"
+      },
+      {
+        "name": "Ground Coffee 12oz",
+        "quantity": "1",
+        "unit_price": "11.77",
+        "total_price": "11.77"
+      }
+    ],
+    "subtotal": "75.43",
+    "tax": "6.22",
+    "service_charge": null,
+    "discount": "7.54",
+    "total": "74.11",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "SUNRISE CAFE",
+      "total": "74.11",
+      "store_address": "1420 Magnolia Ave",
+      "store_phone": "(216) 837-3911",
+      "date": "2024-04-09",
+      "time": "10:09",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Cold Brew 16oz",
+          "quantity": 1,
+          "unit_price": "4.70",
+          "total_price": "4.70"
+        },
+        {
+          "name": "Paper Towels",
+          "quantity": 3,
+          "unit_price": "9.26",
+          "total_price": "27.78"
+        },
+        {
+          "name": "AA Batteries 4pk",
+          "quantity": 3,
+          "unit_price": "5.72",
+          "total_price": "17.16"
+        },
+        {
+          "name": "Dish Soap",
+          "quantity": 1,
+          "unit_price": "3.76",
+          "total_price": "3.76"
+        },
+        {
+          "name": "Sparkling Water 6pk",
+          "quantity": 2,
+          "unit_price": "5.13",
+          "total_price": "10.26"
+        },
+        {
+          "name": "Ground Coffee 12oz",
+          "quantity": 1,
+          "unit_price": "11.77",
+          "total_price": "11.77"
+        }
+      ],
+      "subtotal": "75.43",
+      "tax": "6.22",
+      "discount": "7.54",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"SUNRISE CAFE\",\n  \"total\": \"74.11\",\n  \"store_address\": \"1420 Magnolia Ave\",\n  \"store_phone\": \"(216) 837-3911\",\n  \"date\": \"2024-04-09\",\n  \"time\": \"10:09\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Cold Brew 16oz\",\n      \"quantity\": 1,\n      \"unit_price\": \"4.70\",\n      \"total_price\": \"4.70\"\n    },\n    {\n      \"name\": \"Paper Towels\",\n      \"quantity\": 3,\n      \"unit_price\": \"9.26\",\n      \"total_price\": \"27.78\"\n    },\n    {\n      \"name\": \"AA Batteries 4pk\",\n      \"quantity\": 3,\n      \"unit_price\": \"5.72\",\n      \"total_price\": \"17.16\"\n    },\n    {\n      \"name\": \"Dish Soap\",\n      \"quantity\": 1,\n      \"unit_price\": \"3.76\",\n      \"total_price\": \"3.76\"\n    },\n    {\n      \"name\": \"Sparkling Water 6pk\",\n      \"quantity\": 2,\n      \"unit_price\": \"5.13\",\n      \"total_price\": \"10.26\"\n    },\n    {\n      \"name\": \"Ground Coffee 12oz\",\n      \"quantity\": 1,\n      \"unit_price\": \"11.77\",\n      \"total_price\": \"11.77\"\n    }\n  ],\n  \"subtotal\": \"75.43\",\n  \"tax\": \"6.22\",\n  \"discount\": \"7.54\",\n  \"payment_method\": \"card\"\n}"
+}

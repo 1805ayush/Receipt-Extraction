@@ -1,0 +1,111 @@
+{
+  "doc_id": "synth_us_d1_568896616",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "MAPLE & MAIN BOOKS",
+    "store_address": "12 Market Square",
+    "store_phone": "(276) 396-8389",
+    "date": "2025-08-21",
+    "time": "19:12:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Dish Soap",
+        "quantity": "3",
+        "unit_price": "3.87",
+        "total_price": "11.61"
+      },
+      {
+        "name": "Dish Soap",
+        "quantity": "1",
+        "unit_price": "3.03",
+        "total_price": "3.03"
+      },
+      {
+        "name": "Turkey Sandwich",
+        "quantity": "2",
+        "unit_price": "9.49",
+        "total_price": "18.98"
+      },
+      {
+        "name": "Sparkling Water 6pk",
+        "quantity": "1",
+        "unit_price": "5.07",
+        "total_price": "5.07"
+      },
+      {
+        "name": "AA Batteries 4pk",
+        "quantity": "1",
+        "unit_price": "8.60",
+        "total_price": "8.60"
+      },
+      {
+        "name": "Sourdough Loaf",
+        "quantity": "3",
+        "unit_price": "6.49",
+        "total_price": "19.47"
+      }
+    ],
+    "subtotal": "66.76",
+    "tax": "5.51",
+    "service_charge": null,
+    "discount": null,
+    "total": "72.27",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "MAPLE & MAIN BOOKS",
+      "total": "72.27",
+      "store_address": "12 Market Square",
+      "store_phone": "(276) 396-8389",
+      "date": "2025-08-21",
+      "time": "19:12",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Dish Soap",
+          "quantity": 3,
+          "unit_price": "3.87",
+          "total_price": "11.61"
+        },
+        {
+          "name": "Dish Soap",
+          "quantity": 1,
+          "unit_price": "3.03",
+          "total_price": "3.03"
+        },
+        {
+          "name": "Turkey Sandwich",
+          "quantity": 2,
+          "unit_price": "9.49",
+          "total_price": "18.98"
+        },
+        {
+          "name": "Sparkling Water 6pk",
+          "quantity": 1,
+          "unit_price": "5.07",
+          "total_price": "5.07"
+        },
+        {
+          "name": "AA Batteries 4pk",
+          "quantity": 1,
+          "unit_price": "8.60",
+          "total_price": "8.60"
+        },
+        {
+          "name": "Sourdough Loaf",
+          "quantity": 3,
+          "unit_price": "6.49",
+          "total_price": "19.47"
+        }
+      ],
+      "subtotal": "66.76",
+      "tax": "5.51",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"MAPLE & MAIN BOOKS\",\n  \"total\": \"72.27\",\n  \"store_address\": \"12 Market Square\",\n  \"store_phone\": \"(276) 396-8389\",\n  \"date\": \"2025-08-21\",\n  \"time\": \"19:12\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Dish Soap\",\n      \"quantity\": 3,\n      \"unit_price\": \"3.87\",\n      \"total_price\": \"11.61\"\n    },\n    {\n      \"name\": \"Dish Soap\",\n      \"quantity\": 1,\n      \"unit_price\": \"3.03\",\n      \"total_price\": \"3.03\"\n    },\n    {\n      \"name\": \"Turkey Sandwich\",\n      \"quantity\": 2,\n      \"unit_price\": \"9.49\",\n      \"total_price\": \"18.98\"\n    },\n    {\n      \"name\": \"Sparkling Water 6pk\",\n      \"quantity\": 1,\n      \"unit_price\": \"5.07\",\n      \"total_price\": \"5.07\"\n    },\n    {\n      \"name\": \"AA Batteries 4pk\",\n      \"quantity\": 1,\n      \"unit_price\": \"8.60\",\n      \"total_price\": \"8.60\"\n    },\n    {\n      \"name\": \"Sourdough Loaf\",\n      \"quantity\": 3,\n      \"unit_price\": \"6.49\",\n      \"total_price\": \"19.47\"\n    }\n  ],\n  \"subtotal\": \"66.76\",\n  \"tax\": \"5.51\",\n  \"payment_method\": \"card\"\n}"
+}

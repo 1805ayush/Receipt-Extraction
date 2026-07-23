@@ -1,0 +1,40 @@
+{
+  "store_name": "Toko Sembako Makmur",
+  "store_address": "Jl. Legian No.112",
+  "store_phone": "08507439089",
+  "date": "2025-03-25",
+  "time": "14:43",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Ayam Bakar",
+      "quantity": "1",
+      "unit_price": "50885",
+      "total_price": "50885"
+    },
+    {
+      "name": "Kopi Susu",
+      "quantity": "2",
+      "unit_price": "18081",
+      "total_price": "36162"
+    },
+    {
+      "name": "Mie Goreng",
+      "quantity": "2",
+      "unit_price": "22525",
+      "total_price": "45050"
+    },
+    {
+      "name": "Es Teh Manis",
+      "quantity": "3",
+      "unit_price": "16161",
+      "total_price": "48483"
+    }
+  ],
+  "subtotal": "180580",
+  "tax": "18058",
+  "service_charge": "9029",
+  "discount": null,
+  "total": "207667",
+  "payment_method": "cash"
+}

@@ -1,0 +1,58 @@
+{
+  "store_name": "MIE ACEH TITI",
+  "store_address": "Jl. Gajah Mada No.20",
+  "store_phone": "01479002634",
+  "date": "2024-03-30",
+  "time": "14:48",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Nasi Putih",
+      "quantity": "2",
+      "unit_price": "8513",
+      "total_price": "17026"
+    },
+    {
+      "name": "Nasi Campur",
+      "quantity": "1",
+      "unit_price": "65868",
+      "total_price": "65868"
+    },
+    {
+      "name": "Kopi Susu",
+      "quantity": "2",
+      "unit_price": "28679",
+      "total_price": "57358"
+    },
+    {
+      "name": "Nasi Putih",
+      "quantity": "2",
+      "unit_price": "9297",
+      "total_price": "18594"
+    },
+    {
+      "name": "Ayam Bakar",
+      "quantity": "1",
+      "unit_price": "40593",
+      "total_price": "40593"
+    },
+    {
+      "name": "Mie Goreng",
+      "quantity": "1",
+      "unit_price": "30442",
+      "total_price": "30442"
+    },
+    {
+      "name": "Jus Alpukat",
+      "quantity": "1",
+      "unit_price": "17727",
+      "total_price": "17727"
+    }
+  ],
+  "subtotal": "247608",
+  "tax": "24761",
+  "service_charge": "12380",
+  "discount": null,
+  "total": "284749",
+  "payment_method": "cash"
+}

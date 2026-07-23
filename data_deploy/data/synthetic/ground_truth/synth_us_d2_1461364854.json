@@ -1,0 +1,40 @@
+{
+  "store_name": "PORT CITY HARDWARE",
+  "store_address": "701 Lakeview Blvd",
+  "store_phone": "(713) 869-4379",
+  "date": "2024-12-04",
+  "time": "17:55",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Cold Brew 16oz",
+      "quantity": "2",
+      "unit_price": "4.57",
+      "total_price": "9.14"
+    },
+    {
+      "name": "Bananas /lb",
+      "quantity": "3",
+      "unit_price": "0.75",
+      "total_price": "2.25"
+    },
+    {
+      "name": "Dish Soap",
+      "quantity": "2",
+      "unit_price": "2.95",
+      "total_price": "5.90"
+    },
+    {
+      "name": "Paper Towels",
+      "quantity": "1",
+      "unit_price": "9.35",
+      "total_price": "9.35"
+    }
+  ],
+  "subtotal": "26.64",
+  "tax": "2.20",
+  "service_charge": null,
+  "discount": null,
+  "total": "28.84",
+  "payment_method": "cash"
+}

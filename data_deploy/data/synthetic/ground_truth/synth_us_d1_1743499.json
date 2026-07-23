@@ -1,0 +1,58 @@
+{
+  "store_name": "Corner Market",
+  "store_address": "88 Harbor St",
+  "store_phone": "(553) 421-3294",
+  "date": "2024-08-22",
+  "time": "13:39",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Whole Milk 1gal",
+      "quantity": "2",
+      "unit_price": "3.78",
+      "total_price": "7.56"
+    },
+    {
+      "name": "Bananas /lb",
+      "quantity": "1",
+      "unit_price": "0.66",
+      "total_price": "0.66"
+    },
+    {
+      "name": "Turkey Sandwich",
+      "quantity": "1",
+      "unit_price": "8.27",
+      "total_price": "8.27"
+    },
+    {
+      "name": "Paper Towels",
+      "quantity": "1",
+      "unit_price": "6.42",
+      "total_price": "6.42"
+    },
+    {
+      "name": "Trail Mix",
+      "quantity": "2",
+      "unit_price": "6.55",
+      "total_price": "13.10"
+    },
+    {
+      "name": "Sourdough Loaf",
+      "quantity": "3",
+      "unit_price": "4.82",
+      "total_price": "14.46"
+    },
+    {
+      "name": "Bananas /lb",
+      "quantity": "1",
+      "unit_price": "0.53",
+      "total_price": "0.53"
+    }
+  ],
+  "subtotal": "51.00",
+  "tax": "4.21",
+  "service_charge": null,
+  "discount": null,
+  "total": "55.21",
+  "payment_method": "card"
+}

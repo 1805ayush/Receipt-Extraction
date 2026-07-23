@@ -1,0 +1,22 @@
+{
+  "store_name": "CORD receipt",
+  "store_address": null,
+  "store_phone": null,
+  "date": null,
+  "time": null,
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "-TICKET CP",
+      "quantity": "2",
+      "unit_price": null,
+      "total_price": "60000"
+    }
+  ],
+  "subtotal": "60000",
+  "tax": "5455",
+  "service_charge": null,
+  "discount": "60000",
+  "total": "60000",
+  "payment_method": "unknown"
+}

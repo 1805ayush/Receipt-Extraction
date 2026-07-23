@@ -1,0 +1,72 @@
+{
+  "doc_id": "cord_test_0007",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "KFC",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Kupon 15",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "100000"
+      },
+      {
+        "name": "ADD CHICKEN BOX",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "909"
+      }
+    ],
+    "subtotal": "100909",
+    "tax": "10091",
+    "service_charge": null,
+    "discount": null,
+    "total": "111000",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "total": "111000",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Kupon 15",
+          "total_price": "100000"
+        },
+        {
+          "name": "ADD CHICKEN BOX",
+          "total_price": "909"
+        }
+      ],
+      "subtotal": "100909",
+      "tax": "10091",
+      "payment_method": "cash"
+    },
+    {
+      "store_name": "KFC",
+      "total": "111000",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Kupon 15",
+          "total_price": "100000"
+        },
+        {
+          "name": "ADD CHICKEN BOX",
+          "total_price": "909"
+        }
+      ],
+      "subtotal": "100909",
+      "tax": "10091",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 1,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"KFC\",\n  \"total\": \"111000\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Kupon 15\",\n      \"total_price\": \"100000\"\n    },\n    {\n      \"name\": \"ADD CHICKEN BOX\",\n      \"total_price\": \"909\"\n    }\n  ],\n  \"subtotal\": \"100909\",\n  \"tax\": \"10091\",\n  \"payment_method\": \"cash\"\n}"
+}

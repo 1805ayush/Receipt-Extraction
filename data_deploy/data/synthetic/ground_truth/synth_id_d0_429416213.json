@@ -1,0 +1,22 @@
+{
+  "store_name": "WARUNG BALI SARI",
+  "store_address": "Jl. Sudirman Kav.5",
+  "store_phone": "06677130360",
+  "date": "2025-08-10",
+  "time": "10:26",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Sate Ayam 10",
+      "quantity": "1",
+      "unit_price": "57324",
+      "total_price": "57324"
+    }
+  ],
+  "subtotal": "57324",
+  "tax": "5732",
+  "service_charge": "2866",
+  "discount": null,
+  "total": "65922",
+  "payment_method": "card"
+}

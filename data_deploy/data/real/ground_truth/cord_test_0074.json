@@ -1,0 +1,40 @@
+{
+  "store_name": "CORD receipt",
+  "store_address": null,
+  "store_phone": null,
+  "date": null,
+  "time": null,
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "BLACKCURRANT",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "32000"
+    },
+    {
+      "name": "SPRITE",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "32000"
+    },
+    {
+      "name": "GRILLED CALAMARI",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "85000"
+    },
+    {
+      "name": "DINE FOR 2",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "129000"
+    }
+  ],
+  "subtotal": "278000",
+  "tax": "30024",
+  "service_charge": null,
+  "discount": null,
+  "total": "330264",
+  "payment_method": "unknown"
+}

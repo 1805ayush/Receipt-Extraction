@@ -1,0 +1,88 @@
+{
+  "doc_id": "synth_id_d1_1146660997",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "WARUNG BALI SARI",
+    "store_address": "Jl. Sudirman Kav.5",
+    "store_phone": "01318062111",
+    "date": "2025-09-20",
+    "time": "16:31:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Jus Alpukat",
+        "quantity": "1",
+        "unit_price": "22720",
+        "total_price": "22720"
+      },
+      {
+        "name": "Sate Ayam 10",
+        "quantity": "1",
+        "unit_price": "59496",
+        "total_price": "59496"
+      },
+      {
+        "name": "Mie Goreng",
+        "quantity": "2",
+        "unit_price": "24994",
+        "total_price": "49988"
+      },
+      {
+        "name": "Sate Ayam 10",
+        "quantity": "2",
+        "unit_price": "35989",
+        "total_price": "71978"
+      }
+    ],
+    "subtotal": "204182",
+    "tax": "20418",
+    "service_charge": "10209",
+    "discount": null,
+    "total": "234809",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "WARUNG BALI SARI",
+      "total": "234809",
+      "store_address": "Jl. Sudirman Kav.5",
+      "store_phone": "01318062111",
+      "date": "2025-09-20",
+      "time": "16:31",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Jus Alpukat",
+          "quantity": 1,
+          "unit_price": "22720",
+          "total_price": "22720"
+        },
+        {
+          "name": "Sate Ayam 10",
+          "quantity": 1,
+          "unit_price": "59496",
+          "total_price": "59496"
+        },
+        {
+          "name": "Mie Goreng",
+          "quantity": 2,
+          "unit_price": "24994",
+          "total_price": "49988"
+        },
+        {
+          "name": "Sate Ayam 10",
+          "quantity": 2,
+          "unit_price": "35989",
+          "total_price": "71978"
+        }
+      ],
+      "subtotal": "204182",
+      "tax": "20418",
+      "service_charge": "10209",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"WARUNG BALI SARI\",\n  \"total\": \"234809\",\n  \"store_address\": \"Jl. Sudirman Kav.5\",\n  \"store_phone\": \"01318062111\",\n  \"date\": \"2025-09-20\",\n  \"time\": \"16:31\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Jus Alpukat\",\n      \"quantity\": 1,\n      \"unit_price\": \"22720\",\n      \"total_price\": \"22720\"\n    },\n    {\n      \"name\": \"Sate Ayam 10\",\n      \"quantity\": 1,\n      \"unit_price\": \"59496\",\n      \"total_price\": \"59496\"\n    },\n    {\n      \"name\": \"Mie Goreng\",\n      \"quantity\": 2,\n      \"unit_price\": \"24994\",\n      \"total_price\": \"49988\"\n    },\n    {\n      \"name\": \"Sate Ayam 10\",\n      \"quantity\": 2,\n      \"unit_price\": \"35989\",\n      \"total_price\": \"71978\"\n    }\n  ],\n  \"subtotal\": \"204182\",\n  \"tax\": \"20418\",\n  \"service_charge\": \"10209\",\n  \"payment_method\": \"card\"\n}"
+}

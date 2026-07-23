@@ -1,0 +1,100 @@
+{
+  "doc_id": "synth_id_d2_1461042543",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Kopi Kenangan",
+    "store_address": "Jl. Legian No.112",
+    "store_phone": "09328214729",
+    "date": "2024-01-07",
+    "time": "19:28:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Es Teh Manis",
+        "quantity": "3",
+        "unit_price": "17838",
+        "total_price": "53514"
+      },
+      {
+        "name": "Kerupuk",
+        "quantity": "2",
+        "unit_price": "5907",
+        "total_price": "11814"
+      },
+      {
+        "name": "Gado-Gado",
+        "quantity": "1",
+        "unit_price": "23230",
+        "total_price": "23230"
+      },
+      {
+        "name": "Jus Alpukat",
+        "quantity": "1",
+        "unit_price": "15564",
+        "total_price": "15564"
+      },
+      {
+        "name": "Nasi Campur",
+        "quantity": "3",
+        "unit_price": "41058",
+        "total_price": "123174"
+      }
+    ],
+    "subtotal": "227296",
+    "tax": "22730",
+    "service_charge": "11365",
+    "discount": null,
+    "total": "261391",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Kopi Kenangan",
+      "total": "261391",
+      "store_address": "Jl. Legian No.112",
+      "store_phone": "09328214729",
+      "date": "2024-01-07",
+      "time": "19:28",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Es Teh Manis",
+          "quantity": 3,
+          "unit_price": "17838",
+          "total_price": "53514"
+        },
+        {
+          "name": "Kerupuk",
+          "quantity": 2,
+          "unit_price": "5907",
+          "total_price": "11814"
+        },
+        {
+          "name": "Gado-Gado",
+          "quantity": 1,
+          "unit_price": "23230",
+          "total_price": "23230"
+        },
+        {
+          "name": "Jus Alpukat",
+          "quantity": 1,
+          "unit_price": "15564",
+          "total_price": "15564"
+        },
+        {
+          "name": "Nasi Campur",
+          "quantity": 3,
+          "unit_price": "41058",
+          "total_price": "123174"
+        }
+      ],
+      "subtotal": "227296",
+      "tax": "22730",
+      "service_charge": "11365",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Kopi Kenangan\",\n  \"total\": \"261391\",\n  \"store_address\": \"Jl. Legian No.112\",\n  \"store_phone\": \"09328214729\",\n  \"date\": \"2024-01-07\",\n  \"time\": \"19:28\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Es Teh Manis\",\n      \"quantity\": 3,\n      \"unit_price\": \"17838\",\n      \"total_price\": \"53514\"\n    },\n    {\n      \"name\": \"Kerupuk\",\n      \"quantity\": 2,\n      \"unit_price\": \"5907\",\n      \"total_price\": \"11814\"\n    },\n    {\n      \"name\": \"Gado-Gado\",\n      \"quantity\": 1,\n      \"unit_price\": \"23230\",\n      \"total_price\": \"23230\"\n    },\n    {\n      \"name\": \"Jus Alpukat\",\n      \"quantity\": 1,\n      \"unit_price\": \"15564\",\n      \"total_price\": \"15564\"\n    },\n    {\n      \"name\": \"Nasi Campur\",\n      \"quantity\": 3,\n      \"unit_price\": \"41058\",\n      \"total_price\": \"123174\"\n    }\n  ],\n  \"subtotal\": \"227296\",\n  \"tax\": \"22730\",\n  \"service_charge\": \"11365\",\n  \"payment_method\": \"card\"\n}"
+}

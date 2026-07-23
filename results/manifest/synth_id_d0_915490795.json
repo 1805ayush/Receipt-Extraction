@@ -1,0 +1,124 @@
+{
+  "doc_id": "synth_id_d0_915490795",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "AYAM GEPREK JOSS",
+    "store_address": "Jl. Sudirman Kav.5",
+    "store_phone": "02173882477",
+    "date": "2025-01-25",
+    "time": "13:58:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Ayam Bakar",
+        "quantity": "1",
+        "unit_price": "38277",
+        "total_price": "38277"
+      },
+      {
+        "name": "Gado-Gado",
+        "quantity": "2",
+        "unit_price": "33911",
+        "total_price": "67822"
+      },
+      {
+        "name": "Kopi Susu",
+        "quantity": "3",
+        "unit_price": "26268",
+        "total_price": "78804"
+      },
+      {
+        "name": "Kerupuk",
+        "quantity": "1",
+        "unit_price": "5440",
+        "total_price": "5440"
+      },
+      {
+        "name": "Jus Alpukat",
+        "quantity": "3",
+        "unit_price": "19115",
+        "total_price": "57345"
+      },
+      {
+        "name": "Jus Alpukat",
+        "quantity": "2",
+        "unit_price": "23937",
+        "total_price": "47874"
+      },
+      {
+        "name": "Nasi Campur",
+        "quantity": "1",
+        "unit_price": "72205",
+        "total_price": "72205"
+      }
+    ],
+    "subtotal": "367767",
+    "tax": "36777",
+    "service_charge": "18388",
+    "discount": null,
+    "total": "422932",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "AYAM GEPREK JOSS",
+      "store_address": "Jl. Sudirman Kav.5",
+      "store_phone": "02173882477",
+      "date": "2025-01-25",
+      "time": "13:58",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Ayam Bakar",
+          "quantity": 1,
+          "unit_price": "38277",
+          "total_price": "38277"
+        },
+        {
+          "name": "Gado-Gado",
+          "quantity": 2,
+          "unit_price": "33911",
+          "total_price": "67822"
+        },
+        {
+          "name": "Kopi Susu",
+          "quantity": 3,
+          "unit_price": "26268",
+          "total_price": "78804"
+        },
+        {
+          "name": "Kerupuk",
+          "quantity": 1,
+          "unit_price": "5440",
+          "total_price": "5440"
+        },
+        {
+          "name": "Jus Alpukat",
+          "quantity": 3,
+          "unit_price": "19115",
+          "total_price": "57345"
+        },
+        {
+          "name": "Jus Alpukat",
+          "quantity": 2,
+          "unit_price": "23937",
+          "total_price": "47874"
+        },
+        {
+          "name": "Nasi Campur",
+          "quantity": 1,
+          "unit_price": "72205",
+          "total_price": "72205"
+        }
+      ],
+      "subtotal": "367767",
+      "tax": "36777",
+      "service_charge": "18388",
+      "total": "422932",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"AYAM GEPREK JOSS\",\n  \"store_address\": \"Jl. Sudirman Kav.5\",\n  \"store_phone\": \"02173882477\",\n  \"date\": \"2025-01-25\",\n  \"time\": \"13:58\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Ayam Bakar\",\n      \"quantity\": 1,\n      \"unit_price\": \"38277\",\n      \"total_price\": \"38277\"\n    },\n    {\n      \"name\": \"Gado-Gado\",\n      \"quantity\": 2,\n      \"unit_price\": \"33911\",\n      \"total_price\": \"67822\"\n    },\n    {\n      \"name\": \"Kopi Susu\",\n      \"quantity\": 3,\n      \"unit_price\": \"26268\",\n      \"total_price\": \"78804\"\n    },\n    {\n      \"name\": \"Kerupuk\",\n      \"quantity\": 1,\n      \"unit_price\": \"5440\",\n      \"total_price\": \"5440\"\n    },\n    {\n      \"name\": \"Jus Alpukat\",\n      \"quantity\": 3,\n      \"unit_price\": \"19115\",\n      \"total_price\": \"57345\"\n    },\n    {\n      \"name\": \"Jus Alpukat\",\n      \"quantity\": 2,\n      \"unit_price\": \"23937\",\n      \"total_price\": \"47874\"\n    },\n    {\n      \"name\": \"Nasi Campur\",\n      \"quantity\": 1,\n      \"unit_price\": \"72205\",\n      \"total_price\": \"72205\"\n    }\n  ],\n  \"subtotal\": \"367767\",\n  \"tax\": \"36777\",\n  \"service_charge\": \"18388\",\n  \"total\": \"422932\",\n  \"payment_method\": \"cash\"\n}"
+}

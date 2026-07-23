@@ -1,0 +1,64 @@
+{
+  "store_name": "WARUNG BALI SARI",
+  "store_address": "Jl. Gajah Mada No.20",
+  "store_phone": "03673505776",
+  "date": "2024-04-03",
+  "time": "18:06",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Sate Ayam 10",
+      "quantity": "2",
+      "unit_price": "41942",
+      "total_price": "83884"
+    },
+    {
+      "name": "Kerupuk",
+      "quantity": "2",
+      "unit_price": "6978",
+      "total_price": "13956"
+    },
+    {
+      "name": "Nasi Putih",
+      "quantity": "1",
+      "unit_price": "9086",
+      "total_price": "9086"
+    },
+    {
+      "name": "Ayam Bakar",
+      "quantity": "1",
+      "unit_price": "28135",
+      "total_price": "28135"
+    },
+    {
+      "name": "Mie Goreng",
+      "quantity": "1",
+      "unit_price": "32256",
+      "total_price": "32256"
+    },
+    {
+      "name": "Nasi Campur",
+      "quantity": "1",
+      "unit_price": "68077",
+      "total_price": "68077"
+    },
+    {
+      "name": "Gado-Gado",
+      "quantity": "1",
+      "unit_price": "30875",
+      "total_price": "30875"
+    },
+    {
+      "name": "Nasi Putih",
+      "quantity": "2",
+      "unit_price": "6849",
+      "total_price": "13698"
+    }
+  ],
+  "subtotal": "279967",
+  "tax": "27997",
+  "service_charge": "13998",
+  "discount": null,
+  "total": "321962",
+  "payment_method": "cash"
+}

@@ -1,0 +1,22 @@
+{
+  "store_name": "PORT CITY HARDWARE",
+  "store_address": "12 Market Square",
+  "store_phone": "(974) 359-1829",
+  "date": "2025-05-15",
+  "time": "07:02",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Ground Coffee 12oz",
+      "quantity": "1",
+      "unit_price": "12.34",
+      "total_price": "12.34"
+    }
+  ],
+  "subtotal": "12.34",
+  "tax": "1.02",
+  "service_charge": null,
+  "discount": null,
+  "total": "13.36",
+  "payment_method": "mobile"
+}

@@ -1,0 +1,64 @@
+{
+  "store_name": "Toko Sembako Makmur",
+  "store_address": "Jl. Legian No.112",
+  "store_phone": "08564398997",
+  "date": "2024-12-31",
+  "time": "14:32",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Es Teh Manis",
+      "quantity": "1",
+      "unit_price": "8207",
+      "total_price": "8207"
+    },
+    {
+      "name": "Nasi Campur",
+      "quantity": "2",
+      "unit_price": "66534",
+      "total_price": "133068"
+    },
+    {
+      "name": "Kerupuk",
+      "quantity": "2",
+      "unit_price": "3673",
+      "total_price": "7346"
+    },
+    {
+      "name": "Kopi Susu",
+      "quantity": "2",
+      "unit_price": "26672",
+      "total_price": "53344"
+    },
+    {
+      "name": "Ayam Bakar",
+      "quantity": "1",
+      "unit_price": "35957",
+      "total_price": "35957"
+    },
+    {
+      "name": "Nasi Campur",
+      "quantity": "1",
+      "unit_price": "36659",
+      "total_price": "36659"
+    },
+    {
+      "name": "Ayam Bakar",
+      "quantity": "2",
+      "unit_price": "32039",
+      "total_price": "64078"
+    },
+    {
+      "name": "Es Teh Manis",
+      "quantity": "2",
+      "unit_price": "16923",
+      "total_price": "33846"
+    }
+  ],
+  "subtotal": "372505",
+  "tax": "37251",
+  "service_charge": "18625",
+  "discount": null,
+  "total": "428381",
+  "payment_method": "cash"
+}

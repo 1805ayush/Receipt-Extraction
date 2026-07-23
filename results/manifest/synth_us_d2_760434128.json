@@ -1,0 +1,99 @@
+{
+  "doc_id": "synth_us_d2_760434128",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "MAPLE & MAIN BOOKS",
+    "store_address": "88 Harbor St",
+    "store_phone": "(240) 494-2994",
+    "date": "2024-02-15",
+    "time": "14:51:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Dish Soap",
+        "quantity": "2",
+        "unit_price": "3.23",
+        "total_price": "6.46"
+      },
+      {
+        "name": "Cold Brew 16oz",
+        "quantity": "2",
+        "unit_price": "3.81",
+        "total_price": "7.62"
+      },
+      {
+        "name": "Cold Brew 16oz",
+        "quantity": "1",
+        "unit_price": "4.85",
+        "total_price": "4.85"
+      },
+      {
+        "name": "Trail Mix",
+        "quantity": "3",
+        "unit_price": "6.95",
+        "total_price": "20.85"
+      },
+      {
+        "name": "Paper Towels",
+        "quantity": "3",
+        "unit_price": "5.97",
+        "total_price": "17.91"
+      }
+    ],
+    "subtotal": "57.69",
+    "tax": "4.76",
+    "service_charge": null,
+    "discount": null,
+    "total": "62.45",
+    "payment_method": "mobile"
+  },
+  "raw_samples": [
+    {
+      "store_name": "MAPLE & MAIN BOOKS",
+      "total": "62.45",
+      "store_address": "88 Harbor St",
+      "store_phone": "(240) 494-2994",
+      "date": "2024-02-15",
+      "time": "14:51",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Dish Soap",
+          "quantity": 2,
+          "unit_price": "3.23",
+          "total_price": "6.46"
+        },
+        {
+          "name": "Cold Brew 16oz",
+          "quantity": 2,
+          "unit_price": "3.81",
+          "total_price": "7.62"
+        },
+        {
+          "name": "Cold Brew 16oz",
+          "quantity": 1,
+          "unit_price": "4.85",
+          "total_price": "4.85"
+        },
+        {
+          "name": "Trail Mix",
+          "quantity": 3,
+          "unit_price": "6.95",
+          "total_price": "20.85"
+        },
+        {
+          "name": "Paper Towels",
+          "quantity": 3,
+          "unit_price": "5.97",
+          "total_price": "17.91"
+        }
+      ],
+      "subtotal": "57.69",
+      "tax": "4.76",
+      "payment_method": "mobile"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"MAPLE & MAIN BOOKS\",\n  \"total\": \"62.45\",\n  \"store_address\": \"88 Harbor St\",\n  \"store_phone\": \"(240) 494-2994\",\n  \"date\": \"2024-02-15\",\n  \"time\": \"14:51\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Dish Soap\",\n      \"quantity\": 2,\n      \"unit_price\": \"3.23\",\n      \"total_price\": \"6.46\"\n    },\n    {\n      \"name\": \"Cold Brew 16oz\",\n      \"quantity\": 2,\n      \"unit_price\": \"3.81\",\n      \"total_price\": \"7.62\"\n    },\n    {\n      \"name\": \"Cold Brew 16oz\",\n      \"quantity\": 1,\n      \"unit_price\": \"4.85\",\n      \"total_price\": \"4.85\"\n    },\n    {\n      \"name\": \"Trail Mix\",\n      \"quantity\": 3,\n      \"unit_price\": \"6.95\",\n      \"total_price\": \"20.85\"\n    },\n    {\n      \"name\": \"Paper Towels\",\n      \"quantity\": 3,\n      \"unit_price\": \"5.97\",\n      \"total_price\": \"17.91\"\n    }\n  ],\n  \"subtotal\": \"57.69\",\n  \"tax\": \"4.76\",\n  \"payment_method\": \"mobile\"\n}"
+}

@@ -1,0 +1,136 @@
+{
+  "doc_id": "synth_id_d2_1349409434",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "AYAM GEPREK JOSS",
+    "store_address": "Jl. Malioboro No.7",
+    "store_phone": "09895216218",
+    "date": "2024-07-14",
+    "time": "20:41:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Gado-Gado",
+        "quantity": "2",
+        "unit_price": "35321",
+        "total_price": "70642"
+      },
+      {
+        "name": "Sate Ayam 10",
+        "quantity": "1",
+        "unit_price": "30456",
+        "total_price": "30456"
+      },
+      {
+        "name": "Kerupuk",
+        "quantity": "2",
+        "unit_price": "6701",
+        "total_price": "13402"
+      },
+      {
+        "name": "Sate Ayam 10",
+        "quantity": "1",
+        "unit_price": "49963",
+        "total_price": "49963"
+      },
+      {
+        "name": "Es Teh Manis",
+        "quantity": "1",
+        "unit_price": "14829",
+        "total_price": "14829"
+      },
+      {
+        "name": "Nasi Campur",
+        "quantity": "1",
+        "unit_price": "38752",
+        "total_price": "38752"
+      },
+      {
+        "name": "Jus Alpukat",
+        "quantity": "1",
+        "unit_price": "25896",
+        "total_price": "25896"
+      },
+      {
+        "name": "Nasi Putih",
+        "quantity": "1",
+        "unit_price": "7643",
+        "total_price": "7643"
+      }
+    ],
+    "subtotal": "251583",
+    "tax": "25158",
+    "service_charge": "12579",
+    "discount": null,
+    "total": "289320",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "AYAM GEPREK JOSS",
+      "store_address": "Jl. Malioboro No.7",
+      "store_phone": "09895216218",
+      "date": "2024-07-14",
+      "time": "20:41",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Gado-Gado",
+          "quantity": 2,
+          "unit_price": "35321",
+          "total_price": "70642"
+        },
+        {
+          "name": "Sate Ayam 10",
+          "quantity": 1,
+          "unit_price": "30456",
+          "total_price": "30456"
+        },
+        {
+          "name": "Kerupuk",
+          "quantity": 2,
+          "unit_price": "6701",
+          "total_price": "13402"
+        },
+        {
+          "name": "Sate Ayam 10",
+          "quantity": 1,
+          "unit_price": "49963",
+          "total_price": "49963"
+        },
+        {
+          "name": "Es Teh Manis",
+          "quantity": 1,
+          "unit_price": "14829",
+          "total_price": "14829"
+        },
+        {
+          "name": "Nasi Campur",
+          "quantity": 1,
+          "unit_price": "38752",
+          "total_price": "38752"
+        },
+        {
+          "name": "Jus Alpukat",
+          "quantity": 1,
+          "unit_price": "25896",
+          "total_price": "25896"
+        },
+        {
+          "name": "Nasi Putih",
+          "quantity": 1,
+          "unit_price": "7643",
+          "total_price": "7643"
+        }
+      ],
+      "subtotal": "251583",
+      "tax": "25158",
+      "service_charge": "12579",
+      "total": "289320",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"AYAM GEPREK JOSS\",\n  \"store_address\": \"Jl. Malioboro No.7\",\n  \"store_phone\": \"09895216218\",\n  \"date\": \"2024-07-14\",\n  \"time\": \"20:41\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Gado-Gado\",\n      \"quantity\": 2,\n      \"unit_price\": \"35321\",\n      \"total_price\": \"70642\"\n    },\n    {\n      \"name\": \"Sate Ayam 10\",\n      \"quantity\": 1,\n      \"unit_price\": \"30456\",\n      \"total_price\": \"30456\"\n    },\n    {\n      \"name\": \"Kerupuk\",\n      \"quantity\": 2,\n      \"unit_price\": \"6701\",\n      \"total_price\": \"13402\"\n    },\n    {\n      \"name\": \"Sate Ayam 10\",\n      \"quantity\": 1,\n      \"unit_price\": \"49963\",\n      \"total_price\": \"49963\"\n    },\n    {\n      \"name\": \"Es Teh Manis\",\n      \"quantity\": 1,\n      \"unit_price\": \"14829\",\n      \"total_price\": \"14829\"\n    },\n    {\n      \"name\": \"Nasi Campur\",\n      \"quantity\": 1,\n      \"unit_price\": \"38752\",\n      \"total_price\": \"38752\"\n    },\n    {\n      \"name\": \"Jus Alpukat\",\n      \"quantity\": 1,\n      \"unit_price\": \"25896\",\n      \"total_price\": \"25896\"\n    },\n    {\n      \"name\": \"Nasi Putih\",\n      \"quantity\": 1,\n      \"unit_price\": \"7643\",\n      \"total_price\": \"7643\"\n    }\n  ],\n  \"subtotal\": \"251583\",\n  \"tax\": \"25158\",\n  \"service_charge\": \"12579\",\n  \"total\": \"289320\",\n  \"payment_method\": \"card\"\n}"
+}

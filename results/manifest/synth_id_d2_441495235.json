@@ -1,0 +1,64 @@
+{
+  "doc_id": "synth_id_d2_441495235",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Toko Sembako Makmur",
+    "store_address": "Jl. Malioboro No.7",
+    "store_phone": "01441281581",
+    "date": "2024-10-18",
+    "time": "19:27:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Gado-Gado",
+        "quantity": "1",
+        "unit_price": "37629",
+        "total_price": "37629"
+      },
+      {
+        "name": "Nasi Campur",
+        "quantity": "2",
+        "unit_price": "64934",
+        "total_price": "129868"
+      }
+    ],
+    "subtotal": "167497",
+    "tax": "16750",
+    "service_charge": "8375",
+    "discount": null,
+    "total": "192622",
+    "payment_method": "mobile"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Toko Sembako Makmur",
+      "total": "192622",
+      "store_address": "Jl. Malioboro No.7",
+      "store_phone": "01441281581",
+      "date": "2024-10-18",
+      "time": "19:27",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Gado-Gado",
+          "quantity": 1,
+          "unit_price": "37629",
+          "total_price": "37629"
+        },
+        {
+          "name": "Nasi Campur",
+          "quantity": 2,
+          "unit_price": "64934",
+          "total_price": "129868"
+        }
+      ],
+      "subtotal": "167497",
+      "tax": "16750",
+      "service_charge": "8375",
+      "payment_method": "mobile"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Toko Sembako Makmur\",\n  \"total\": \"192622\",\n  \"store_address\": \"Jl. Malioboro No.7\",\n  \"store_phone\": \"01441281581\",\n  \"date\": \"2024-10-18\",\n  \"time\": \"19:27\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Gado-Gado\",\n      \"quantity\": 1,\n      \"unit_price\": \"37629\",\n      \"total_price\": \"37629\"\n    },\n    {\n      \"name\": \"Nasi Campur\",\n      \"quantity\": 2,\n      \"unit_price\": \"64934\",\n      \"total_price\": \"129868\"\n    }\n  ],\n  \"subtotal\": \"167497\",\n  \"tax\": \"16750\",\n  \"service_charge\": \"8375\",\n  \"payment_method\": \"mobile\"\n}"
+}

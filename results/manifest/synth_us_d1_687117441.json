@@ -1,0 +1,99 @@
+{
+  "doc_id": "synth_us_d1_687117441",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Greenleaf Pharmacy",
+    "store_address": "12 Market Square",
+    "store_phone": "(958) 499-5277",
+    "date": "2025-06-03",
+    "time": "22:27:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Sourdough Loaf",
+        "quantity": "2",
+        "unit_price": "5.92",
+        "total_price": "11.84"
+      },
+      {
+        "name": "Dish Soap",
+        "quantity": "2",
+        "unit_price": "4.08",
+        "total_price": "8.16"
+      },
+      {
+        "name": "AA Batteries 4pk",
+        "quantity": "2",
+        "unit_price": "7.59",
+        "total_price": "15.18"
+      },
+      {
+        "name": "Cold Brew 16oz",
+        "quantity": "3",
+        "unit_price": "4.71",
+        "total_price": "14.13"
+      },
+      {
+        "name": "Paper Towels",
+        "quantity": "2",
+        "unit_price": "6.52",
+        "total_price": "13.04"
+      }
+    ],
+    "subtotal": "62.35",
+    "tax": "5.14",
+    "service_charge": null,
+    "discount": null,
+    "total": "67.49",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Greenleaf Pharmacy",
+      "total": "67.49",
+      "store_address": "12 Market Square",
+      "store_phone": "(958) 499-5277",
+      "date": "2025-06-03",
+      "time": "22:27",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Sourdough Loaf",
+          "quantity": 2,
+          "unit_price": "5.92",
+          "total_price": "11.84"
+        },
+        {
+          "name": "Dish Soap",
+          "quantity": 2,
+          "unit_price": "4.08",
+          "total_price": "8.16"
+        },
+        {
+          "name": "AA Batteries 4pk",
+          "quantity": 2,
+          "unit_price": "7.59",
+          "total_price": "15.18"
+        },
+        {
+          "name": "Cold Brew 16oz",
+          "quantity": 3,
+          "unit_price": "4.71",
+          "total_price": "14.13"
+        },
+        {
+          "name": "Paper Towels",
+          "quantity": 2,
+          "unit_price": "6.52",
+          "total_price": "13.04"
+        }
+      ],
+      "subtotal": "62.35",
+      "tax": "5.14",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Greenleaf Pharmacy\",\n  \"total\": \"67.49\",\n  \"store_address\": \"12 Market Square\",\n  \"store_phone\": \"(958) 499-5277\",\n  \"date\": \"2025-06-03\",\n  \"time\": \"22:27\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Sourdough Loaf\",\n      \"quantity\": 2,\n      \"unit_price\": \"5.92\",\n      \"total_price\": \"11.84\"\n    },\n    {\n      \"name\": \"Dish Soap\",\n      \"quantity\": 2,\n      \"unit_price\": \"4.08\",\n      \"total_price\": \"8.16\"\n    },\n    {\n      \"name\": \"AA Batteries 4pk\",\n      \"quantity\": 2,\n      \"unit_price\": \"7.59\",\n      \"total_price\": \"15.18\"\n    },\n    {\n      \"name\": \"Cold Brew 16oz\",\n      \"quantity\": 3,\n      \"unit_price\": \"4.71\",\n      \"total_price\": \"14.13\"\n    },\n    {\n      \"name\": \"Paper Towels\",\n      \"quantity\": 2,\n      \"unit_price\": \"6.52\",\n      \"total_price\": \"13.04\"\n    }\n  ],\n  \"subtotal\": \"62.35\",\n  \"tax\": \"5.14\",\n  \"payment_method\": \"card\"\n}"
+}

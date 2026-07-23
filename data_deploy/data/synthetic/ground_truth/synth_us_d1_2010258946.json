@@ -1,0 +1,58 @@
+{
+  "store_name": "QuickStop #4417",
+  "store_address": "701 Lakeview Blvd",
+  "store_phone": "(226) 689-7799",
+  "date": "2025-01-13",
+  "time": "20:47",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Bananas /lb",
+      "quantity": "1",
+      "unit_price": "0.58",
+      "total_price": "0.58"
+    },
+    {
+      "name": "Trail Mix",
+      "quantity": "2",
+      "unit_price": "6.95",
+      "total_price": "13.90"
+    },
+    {
+      "name": "Sparkling Water 6pk",
+      "quantity": "1",
+      "unit_price": "5.29",
+      "total_price": "5.29"
+    },
+    {
+      "name": "Whole Milk 1gal",
+      "quantity": "1",
+      "unit_price": "4.02",
+      "total_price": "4.02"
+    },
+    {
+      "name": "Sparkling Water 6pk",
+      "quantity": "1",
+      "unit_price": "5.51",
+      "total_price": "5.51"
+    },
+    {
+      "name": "Sourdough Loaf",
+      "quantity": "1",
+      "unit_price": "6.21",
+      "total_price": "6.21"
+    },
+    {
+      "name": "Bananas /lb",
+      "quantity": "3",
+      "unit_price": "0.53",
+      "total_price": "1.59"
+    }
+  ],
+  "subtotal": "37.10",
+  "tax": "3.06",
+  "service_charge": null,
+  "discount": null,
+  "total": "40.16",
+  "payment_method": "card"
+}

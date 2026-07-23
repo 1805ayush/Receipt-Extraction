@@ -1,0 +1,28 @@
+{
+  "store_name": "Nasi Padang Sederhana",
+  "store_address": "Jl. Malioboro No.7",
+  "store_phone": "03345655726",
+  "date": "2024-11-24",
+  "time": "07:48",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Ayam Bakar",
+      "quantity": "1",
+      "unit_price": "30651",
+      "total_price": "30651"
+    },
+    {
+      "name": "Nasi Campur",
+      "quantity": "1",
+      "unit_price": "41194",
+      "total_price": "41194"
+    }
+  ],
+  "subtotal": "71845",
+  "tax": "7185",
+  "service_charge": "3592",
+  "discount": "7185",
+  "total": "75437",
+  "payment_method": "cash"
+}

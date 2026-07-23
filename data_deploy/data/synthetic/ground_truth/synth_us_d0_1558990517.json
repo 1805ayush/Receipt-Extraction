@@ -1,0 +1,22 @@
+{
+  "store_name": "SUNRISE CAFE",
+  "store_address": "88 Harbor St",
+  "store_phone": "(739) 316-5261",
+  "date": "2024-12-23",
+  "time": "08:10",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Bananas /lb",
+      "quantity": "3",
+      "unit_price": "0.65",
+      "total_price": "1.95"
+    }
+  ],
+  "subtotal": "1.95",
+  "tax": "0.16",
+  "service_charge": null,
+  "discount": null,
+  "total": "2.11",
+  "payment_method": "mobile"
+}

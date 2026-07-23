@@ -1,0 +1,40 @@
+{
+  "store_name": "RIVERSIDE DELI",
+  "store_address": "3305 Twin Oaks Rd",
+  "store_phone": "(707) 350-1771",
+  "date": "2025-05-31",
+  "time": "17:13",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "AA Batteries 4pk",
+      "quantity": "1",
+      "unit_price": "6.55",
+      "total_price": "6.55"
+    },
+    {
+      "name": "Ground Coffee 12oz",
+      "quantity": "1",
+      "unit_price": "10.54",
+      "total_price": "10.54"
+    },
+    {
+      "name": "AA Batteries 4pk",
+      "quantity": "1",
+      "unit_price": "7.94",
+      "total_price": "7.94"
+    },
+    {
+      "name": "Cold Brew 16oz",
+      "quantity": "1",
+      "unit_price": "3.79",
+      "total_price": "3.79"
+    }
+  ],
+  "subtotal": "28.82",
+  "tax": "2.38",
+  "service_charge": null,
+  "discount": null,
+  "total": "31.20",
+  "payment_method": "cash"
+}

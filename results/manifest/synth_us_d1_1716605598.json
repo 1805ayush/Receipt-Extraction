@@ -1,0 +1,99 @@
+{
+  "doc_id": "synth_us_d1_1716605598",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "MAPLE & MAIN BOOKS",
+    "store_address": "12 Market Square",
+    "store_phone": "(777) 604-8130",
+    "date": "2025-02-02",
+    "time": "07:31:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Ground Coffee 12oz",
+        "quantity": "3",
+        "unit_price": "12.21",
+        "total_price": "36.63"
+      },
+      {
+        "name": "AA Batteries 4pk",
+        "quantity": "2",
+        "unit_price": "6.03",
+        "total_price": "12.06"
+      },
+      {
+        "name": "Paper Towels",
+        "quantity": "2",
+        "unit_price": "6.29",
+        "total_price": "12.58"
+      },
+      {
+        "name": "Dish Soap",
+        "quantity": "2",
+        "unit_price": "2.59",
+        "total_price": "5.18"
+      },
+      {
+        "name": "Paper Towels",
+        "quantity": "1",
+        "unit_price": "6.07",
+        "total_price": "6.07"
+      }
+    ],
+    "subtotal": "72.52",
+    "tax": "5.98",
+    "service_charge": null,
+    "discount": null,
+    "total": "78.50",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "MAPLE & MAIN BOOKS",
+      "total": "78.50",
+      "store_address": "12 Market Square",
+      "store_phone": "(777) 604-8130",
+      "date": "2025-02-02",
+      "time": "07:31",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Ground Coffee 12oz",
+          "quantity": 3,
+          "unit_price": "12.21",
+          "total_price": "36.63"
+        },
+        {
+          "name": "AA Batteries 4pk",
+          "quantity": 2,
+          "unit_price": "6.03",
+          "total_price": "12.06"
+        },
+        {
+          "name": "Paper Towels",
+          "quantity": 2,
+          "unit_price": "6.29",
+          "total_price": "12.58"
+        },
+        {
+          "name": "Dish Soap",
+          "quantity": 2,
+          "unit_price": "2.59",
+          "total_price": "5.18"
+        },
+        {
+          "name": "Paper Towels",
+          "quantity": 1,
+          "unit_price": "6.07",
+          "total_price": "6.07"
+        }
+      ],
+      "subtotal": "72.52",
+      "tax": "5.98",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"MAPLE & MAIN BOOKS\",\n  \"total\": \"78.50\",\n  \"store_address\": \"12 Market Square\",\n  \"store_phone\": \"(777) 604-8130\",\n  \"date\": \"2025-02-02\",\n  \"time\": \"07:31\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Ground Coffee 12oz\",\n      \"quantity\": 3,\n      \"unit_price\": \"12.21\",\n      \"total_price\": \"36.63\"\n    },\n    {\n      \"name\": \"AA Batteries 4pk\",\n      \"quantity\": 2,\n      \"unit_price\": \"6.03\",\n      \"total_price\": \"12.06\"\n    },\n    {\n      \"name\": \"Paper Towels\",\n      \"quantity\": 2,\n      \"unit_price\": \"6.29\",\n      \"total_price\": \"12.58\"\n    },\n    {\n      \"name\": \"Dish Soap\",\n      \"quantity\": 2,\n      \"unit_price\": \"2.59\",\n      \"total_price\": \"5.18\"\n    },\n    {\n      \"name\": \"Paper Towels\",\n      \"quantity\": 1,\n      \"unit_price\": \"6.07\",\n      \"total_price\": \"6.07\"\n    }\n  ],\n  \"subtotal\": \"72.52\",\n  \"tax\": \"5.98\",\n  \"payment_method\": \"cash\"\n}"
+}

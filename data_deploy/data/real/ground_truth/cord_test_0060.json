@@ -1,0 +1,28 @@
+{
+  "store_name": "CORD receipt",
+  "store_address": null,
+  "store_phone": null,
+  "date": null,
+  "time": null,
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Topping Milo Sparkle (untuk 1 Po rsi)",
+      "quantity": "1",
+      "unit_price": "1250",
+      "total_price": "1250"
+    },
+    {
+      "name": "Bola Ubi Mini Original (14 Pcs )",
+      "quantity": "2",
+      "unit_price": "12500",
+      "total_price": "25000"
+    }
+  ],
+  "subtotal": "26250",
+  "tax": null,
+  "service_charge": null,
+  "discount": null,
+  "total": "26250",
+  "payment_method": "unknown"
+}

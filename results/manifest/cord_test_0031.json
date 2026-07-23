@@ -1,0 +1,96 @@
+{
+  "doc_id": "cord_test_0031",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "UNKNOWN",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "USD",
+    "items": [
+      {
+        "name": "SALMON PESTO",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "85500"
+      },
+      {
+        "name": "SALMON PESTO",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "85500"
+      }
+    ],
+    "subtotal": "85500",
+    "tax": "18126",
+    "service_charge": "10260",
+    "discount": "85500",
+    "total": "113886",
+    "payment_method": "unknown"
+  },
+  "raw_samples": [
+    {
+      "total": "113886",
+      "items": [
+        {
+          "name": "SALMON PESTO",
+          "quantity": 1,
+          "total_price": "85500"
+        },
+        {
+          "name": "SALMON PESTO",
+          "quantity": 1,
+          "total_price": "85500"
+        }
+      ],
+      "subtotal": "85500",
+      "tax": "18126",
+      "service_charge": "10260",
+      "discount": "85500"
+    },
+    {
+      "store_name": null,
+      "total": "113886",
+      "items": [
+        {
+          "name": "SALMON PESTO",
+          "quantity": 1,
+          "total_price": "85500"
+        },
+        {
+          "name": "SALMON PESTO",
+          "quantity": 1,
+          "total_price": "85500"
+        }
+      ],
+      "subtotal": "85500",
+      "tax": "18126",
+      "service_charge": "10260",
+      "discount": "85500"
+    },
+    {
+      "store_name": "UNKNOWN",
+      "total": "113886",
+      "items": [
+        {
+          "name": "SALMON PESTO",
+          "quantity": 1,
+          "total_price": "85500"
+        },
+        {
+          "name": "SALMON PESTO",
+          "quantity": 1,
+          "total_price": "85500"
+        }
+      ],
+      "subtotal": "85500",
+      "tax": "18126",
+      "service_charge": "10260",
+      "discount": "85500"
+    }
+  ],
+  "attempts": 2,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"UNKNOWN\",\n  \"total\": \"113886\",\n  \"items\": [\n    {\n      \"name\": \"SALMON PESTO\",\n      \"quantity\": 1,\n      \"total_price\": \"85500\"\n    },\n    {\n      \"name\": \"SALMON PESTO\",\n      \"quantity\": 1,\n      \"total_price\": \"85500\"\n    }\n  ],\n  \"subtotal\": \"85500\",\n  \"tax\": \"18126\",\n  \"service_charge\": \"10260\",\n  \"discount\": \"85500\"\n}"
+}

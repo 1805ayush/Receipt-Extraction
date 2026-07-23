@@ -1,0 +1,22 @@
+{
+  "store_name": "PORT CITY HARDWARE",
+  "store_address": "1420 Magnolia Ave",
+  "store_phone": "(266) 589-4700",
+  "date": "2024-12-05",
+  "time": "11:20",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Trail Mix",
+      "quantity": "1",
+      "unit_price": "6.13",
+      "total_price": "6.13"
+    }
+  ],
+  "subtotal": "6.13",
+  "tax": "0.51",
+  "service_charge": null,
+  "discount": null,
+  "total": "6.64",
+  "payment_method": "card"
+}

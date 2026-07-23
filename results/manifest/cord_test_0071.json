@@ -1,0 +1,75 @@
+{
+  "doc_id": "cord_test_0071",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Unknown",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Cuka Apel Tetes 1",
+        "quantity": "1",
+        "unit_price": "198000",
+        "total_price": "198000"
+      }
+    ],
+    "subtotal": "198000",
+    "tax": null,
+    "service_charge": null,
+    "discount": null,
+    "total": "198000",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "total": "198000",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Cuka Apel Tetes 1",
+          "quantity": 1,
+          "unit_price": "198000",
+          "total_price": "198000"
+        }
+      ],
+      "subtotal": "198000",
+      "payment_method": "cash"
+    },
+    {
+      "store_name": null,
+      "total": "198000",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Cuka Apel Tetes 1",
+          "quantity": 1,
+          "unit_price": "198000",
+          "total_price": "198000"
+        }
+      ],
+      "subtotal": "198000",
+      "payment_method": "cash"
+    },
+    {
+      "store_name": "Unknown",
+      "total": "198000",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Cuka Apel Tetes 1",
+          "quantity": 1,
+          "unit_price": "198000",
+          "total_price": "198000"
+        }
+      ],
+      "subtotal": "198000",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 2,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Unknown\",\n  \"total\": \"198000\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Cuka Apel Tetes 1\",\n      \"quantity\": 1,\n      \"unit_price\": \"198000\",\n      \"total_price\": \"198000\"\n    }\n  ],\n  \"subtotal\": \"198000\",\n  \"payment_method\": \"cash\"\n}"
+}

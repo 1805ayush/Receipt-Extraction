@@ -1,0 +1,64 @@
+{
+  "doc_id": "synth_id_d1_1196591018",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "AYAM GEPREK JOSS",
+    "store_address": "Jl. Sudirman Kav.5",
+    "store_phone": "08186979038",
+    "date": "2024-05-04",
+    "time": "07:29:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Mie Goreng",
+        "quantity": "1",
+        "unit_price": "22200",
+        "total_price": "22200"
+      },
+      {
+        "name": "Nasi Putih",
+        "quantity": "2",
+        "unit_price": "9820",
+        "total_price": "19640"
+      }
+    ],
+    "subtotal": "41840",
+    "tax": "4184",
+    "service_charge": "2092",
+    "discount": null,
+    "total": "48116",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "AYAM GEPREK JOSS",
+      "total": "48116",
+      "store_address": "Jl. Sudirman Kav.5",
+      "store_phone": "08186979038",
+      "date": "2024-05-04",
+      "time": "07:29",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Mie Goreng",
+          "quantity": 1,
+          "unit_price": "22200",
+          "total_price": "22200"
+        },
+        {
+          "name": "Nasi Putih",
+          "quantity": 2,
+          "unit_price": "9820",
+          "total_price": "19640"
+        }
+      ],
+      "subtotal": "41840",
+      "tax": "4184",
+      "service_charge": "2092",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"AYAM GEPREK JOSS\",\n  \"total\": \"48116\",\n  \"store_address\": \"Jl. Sudirman Kav.5\",\n  \"store_phone\": \"08186979038\",\n  \"date\": \"2024-05-04\",\n  \"time\": \"07:29\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Mie Goreng\",\n      \"quantity\": 1,\n      \"unit_price\": \"22200\",\n      \"total_price\": \"22200\"\n    },\n    {\n      \"name\": \"Nasi Putih\",\n      \"quantity\": 2,\n      \"unit_price\": \"9820\",\n      \"total_price\": \"19640\"\n    }\n  ],\n  \"subtotal\": \"41840\",\n  \"tax\": \"4184\",\n  \"service_charge\": \"2092\",\n  \"payment_method\": \"card\"\n}"
+}

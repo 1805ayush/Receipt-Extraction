@@ -1,0 +1,52 @@
+{
+  "store_name": "Harbor Fuel & Go",
+  "store_address": "88 Harbor St",
+  "store_phone": "(586) 857-4881",
+  "date": "2025-07-01",
+  "time": "21:47",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Sourdough Loaf",
+      "quantity": "1",
+      "unit_price": "6.08",
+      "total_price": "6.08"
+    },
+    {
+      "name": "Turkey Sandwich",
+      "quantity": "1",
+      "unit_price": "9.24",
+      "total_price": "9.24"
+    },
+    {
+      "name": "Sparkling Water 6pk",
+      "quantity": "1",
+      "unit_price": "5.20",
+      "total_price": "5.20"
+    },
+    {
+      "name": "Dish Soap",
+      "quantity": "2",
+      "unit_price": "3.50",
+      "total_price": "7.00"
+    },
+    {
+      "name": "Trail Mix",
+      "quantity": "1",
+      "unit_price": "5.12",
+      "total_price": "5.12"
+    },
+    {
+      "name": "Ground Coffee 12oz",
+      "quantity": "2",
+      "unit_price": "10.54",
+      "total_price": "21.08"
+    }
+  ],
+  "subtotal": "53.72",
+  "tax": "4.43",
+  "service_charge": null,
+  "discount": null,
+  "total": "58.15",
+  "payment_method": "card"
+}

@@ -1,0 +1,68 @@
+{
+  "doc_id": "cord_test_0053",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Kopi Legit",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Pecel Komplit + Nasi",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "42.000"
+      },
+      {
+        "name": "SOTO KUDUS",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "47.000"
+      },
+      {
+        "name": "Mineral Water",
+        "quantity": "2",
+        "unit_price": null,
+        "total_price": "18.000"
+      }
+    ],
+    "subtotal": "107.000",
+    "tax": "11.235",
+    "service_charge": "5.350",
+    "discount": null,
+    "total": "123.585",
+    "payment_method": "unknown"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Kopi Legit",
+      "total": "123.585",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Pecel Komplit + Nasi",
+          "quantity": 1,
+          "total_price": "42.000"
+        },
+        {
+          "name": "SOTO KUDUS",
+          "quantity": 1,
+          "total_price": "47.000"
+        },
+        {
+          "name": "Mineral Water",
+          "quantity": 2,
+          "total_price": "18.000"
+        }
+      ],
+      "subtotal": "107.000",
+      "service_charge": "5.350",
+      "tax": "11.235"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Kopi Legit\",\n  \"total\": \"123.585\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Pecel Komplit + Nasi\",\n      \"quantity\": 1,\n      \"total_price\": \"42.000\"\n    },\n    {\n      \"name\": \"SOTO KUDUS\",\n      \"quantity\": 1,\n      \"total_price\": \"47.000\"\n    },\n    {\n      \"name\": \"Mineral Water\",\n      \"quantity\": 2,\n      \"total_price\": \"18.000\"\n    }\n  ],\n  \"subtotal\": \"107.000\",\n  \"service_charge\": \"5.350\",\n  \"tax\": \"11.235\"\n}"
+}

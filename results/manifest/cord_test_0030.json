@@ -1,0 +1,69 @@
+{
+  "doc_id": "cord_test_0030",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Unknown",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Kupon 3",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "28636"
+      }
+    ],
+    "subtotal": "28636",
+    "tax": "2864",
+    "service_charge": null,
+    "discount": null,
+    "total": "31500",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "total": "31500",
+      "items": [
+        {
+          "name": "Kupon 3",
+          "total_price": "28636"
+        }
+      ],
+      "subtotal": "28636",
+      "tax": "2864",
+      "payment_method": "cash"
+    },
+    {
+      "store_name": null,
+      "total": "31500",
+      "items": [
+        {
+          "name": "Kupon 3",
+          "total_price": "28636"
+        }
+      ],
+      "subtotal": "28636",
+      "tax": "2864",
+      "payment_method": "cash"
+    },
+    {
+      "store_name": "Unknown",
+      "total": "31500",
+      "items": [
+        {
+          "name": "Kupon 3",
+          "total_price": "28636"
+        }
+      ],
+      "subtotal": "28636",
+      "tax": "2864",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 2,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Unknown\",\n  \"total\": \"31500\",\n  \"items\": [\n    {\n      \"name\": \"Kupon 3\",\n      \"total_price\": \"28636\"\n    }\n  ],\n  \"subtotal\": \"28636\",\n  \"tax\": \"2864\",\n  \"payment_method\": \"cash\"\n}"
+}

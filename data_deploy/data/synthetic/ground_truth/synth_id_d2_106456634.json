@@ -1,0 +1,22 @@
+{
+  "store_name": "Kopi Kenangan",
+  "store_address": "Jl. Gajah Mada No.20",
+  "store_phone": "04756438221",
+  "date": "2025-08-26",
+  "time": "21:25",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Mie Goreng",
+      "quantity": "2",
+      "unit_price": "30785",
+      "total_price": "61570"
+    }
+  ],
+  "subtotal": "61570",
+  "tax": "6157",
+  "service_charge": "3079",
+  "discount": null,
+  "total": "70806",
+  "payment_method": "cash"
+}

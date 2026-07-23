@@ -1,0 +1,34 @@
+{
+  "store_name": "AYAM GEPREK JOSS",
+  "store_address": "Jl. Sudirman Kav.5",
+  "store_phone": "09363585620",
+  "date": "2024-10-29",
+  "time": "14:25",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Nasi Campur",
+      "quantity": "3",
+      "unit_price": "42451",
+      "total_price": "127353"
+    },
+    {
+      "name": "Gado-Gado",
+      "quantity": "3",
+      "unit_price": "29458",
+      "total_price": "88374"
+    },
+    {
+      "name": "Gado-Gado",
+      "quantity": "1",
+      "unit_price": "32916",
+      "total_price": "32916"
+    }
+  ],
+  "subtotal": "248643",
+  "tax": "24864",
+  "service_charge": "12432",
+  "discount": null,
+  "total": "285939",
+  "payment_method": "card"
+}

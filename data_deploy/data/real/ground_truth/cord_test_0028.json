@@ -1,0 +1,34 @@
+{
+  "store_name": "CORD receipt",
+  "store_address": null,
+  "store_phone": null,
+  "date": null,
+  "time": null,
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "SAMGYOPSAL",
+      "quantity": "2",
+      "unit_price": null,
+      "total_price": "194000"
+    },
+    {
+      "name": "SUL LUNG TANG",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "75000"
+    },
+    {
+      "name": "MAKOLI",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "100000"
+    }
+  ],
+  "subtotal": "369000",
+  "tax": "38745",
+  "service_charge": null,
+  "discount": "0",
+  "total": "426195",
+  "payment_method": "unknown"
+}

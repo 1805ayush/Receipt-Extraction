@@ -1,0 +1,52 @@
+{
+  "doc_id": "synth_id_d1_1274350418",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "BAKMI GADJAH MADA",
+    "store_address": "Jl. Legian No.112",
+    "store_phone": "07867247791",
+    "date": "2025-02-07",
+    "time": "20:12:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Kerupuk",
+        "quantity": "1",
+        "unit_price": "4589",
+        "total_price": "4589"
+      }
+    ],
+    "subtotal": "4589",
+    "tax": "459",
+    "service_charge": "229",
+    "discount": null,
+    "total": "5277",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "BAKMI GADJAH MADA",
+      "total": "5277",
+      "store_address": "Jl. Legian No.112",
+      "store_phone": "07867247791",
+      "date": "2025-02-07",
+      "time": "20:12",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Kerupuk",
+          "quantity": 1,
+          "unit_price": "4589",
+          "total_price": "4589"
+        }
+      ],
+      "subtotal": "4589",
+      "tax": "459",
+      "service_charge": "229",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"BAKMI GADJAH MADA\",\n  \"total\": \"5277\",\n  \"store_address\": \"Jl. Legian No.112\",\n  \"store_phone\": \"07867247791\",\n  \"date\": \"2025-02-07\",\n  \"time\": \"20:12\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Kerupuk\",\n      \"quantity\": 1,\n      \"unit_price\": \"4589\",\n      \"total_price\": \"4589\"\n    }\n  ],\n  \"subtotal\": \"4589\",\n  \"tax\": \"459\",\n  \"service_charge\": \"229\",\n  \"payment_method\": \"cash\"\n}"
+}

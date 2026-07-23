@@ -1,0 +1,90 @@
+{
+  "doc_id": "cord_test_0063",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Kopi di bawah tangga",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Kopi Susu Kampung. Ice",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "19000"
+      },
+      {
+        "name": "Kopi Susu Kampung - Less Ice",
+        "quantity": "0",
+        "unit_price": null,
+        "total_price": "0"
+      },
+      {
+        "name": "Kopi Susu Kampung. Ice",
+        "quantity": "2",
+        "unit_price": null,
+        "total_price": "38000"
+      }
+    ],
+    "subtotal": "57000",
+    "tax": null,
+    "service_charge": null,
+    "discount": null,
+    "total": "57000",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Kopi di bawah tangga",
+      "total": "57000",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Kopi Susu Kampung. Ice",
+          "quantity": 1,
+          "total_price": "19000"
+        },
+        {
+          "name": "Kopi Susu Kampung - Less Ice",
+          "quantity": 0
+        },
+        {
+          "name": "Kopi Susu Kampung. Ice",
+          "quantity": 2,
+          "total_price": "38000"
+        }
+      ],
+      "subtotal": "57000",
+      "payment_method": "cash"
+    },
+    {
+      "store_name": "Kopi di bawah tangga",
+      "total": "57000",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Kopi Susu Kampung. Ice",
+          "quantity": 1,
+          "total_price": "19000"
+        },
+        {
+          "name": "Kopi Susu Kampung - Less Ice",
+          "quantity": 0,
+          "total_price": "0"
+        },
+        {
+          "name": "Kopi Susu Kampung. Ice",
+          "quantity": 2,
+          "total_price": "38000"
+        }
+      ],
+      "subtotal": "57000",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 1,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Kopi di bawah tangga\",\n  \"total\": \"57000\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Kopi Susu Kampung. Ice\",\n      \"quantity\": 1,\n      \"total_price\": \"19000\"\n    },\n    {\n      \"name\": \"Kopi Susu Kampung - Less Ice\",\n      \"quantity\": 0,\n      \"total_price\": \"0\"\n    },\n    {\n      \"name\": \"Kopi Susu Kampung. Ice\",\n      \"quantity\": 2,\n      \"total_price\": \"38000\"\n    }\n  ],\n  \"subtotal\": \"57000\",\n  \"payment_method\": \"cash\"\n}"
+}

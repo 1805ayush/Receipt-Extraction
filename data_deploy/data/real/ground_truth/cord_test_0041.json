@@ -1,0 +1,76 @@
+{
+  "store_name": "CORD receipt",
+  "store_address": null,
+  "store_phone": null,
+  "date": null,
+  "time": null,
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Chicken Maryland",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "4761900"
+    },
+    {
+      "name": "Cappucino (Hot/Iced)",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "3030300"
+    },
+    {
+      "name": "Naga Lychee Juice",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "3463200"
+    },
+    {
+      "name": "Cafe Latte",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "3030300"
+    },
+    {
+      "name": "Hot Chocolate Marshmallo",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "3030300"
+    },
+    {
+      "name": "Chicken Cesar Salad",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "4329000"
+    },
+    {
+      "name": "Mineral Water",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "1298700"
+    },
+    {
+      "name": "Mineral Water",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "1298700"
+    },
+    {
+      "name": "Lychee/Peach/Lemon/Mango",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "2597400"
+    },
+    {
+      "name": "Chicken Maryland",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "4761900"
+    }
+  ],
+  "subtotal": "31601700",
+  "tax": null,
+  "service_charge": null,
+  "discount": null,
+  "total": "36500000",
+  "payment_method": "unknown"
+}

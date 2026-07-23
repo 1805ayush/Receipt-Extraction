@@ -1,0 +1,135 @@
+{
+  "doc_id": "synth_us_d1_2144181937",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "MAPLE & MAIN BOOKS",
+    "store_address": "88 Harbor St",
+    "store_phone": "(353) 909-1994",
+    "date": "2025-02-05",
+    "time": "21:49:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Cheddar 8oz",
+        "quantity": "1",
+        "unit_price": "3.68",
+        "total_price": "3.68"
+      },
+      {
+        "name": "Dish Soap",
+        "quantity": "1",
+        "unit_price": "3.05",
+        "total_price": "3.05"
+      },
+      {
+        "name": "Trail Mix",
+        "quantity": "1",
+        "unit_price": "6.25",
+        "total_price": "6.25"
+      },
+      {
+        "name": "Ground Coffee 12oz",
+        "quantity": "3",
+        "unit_price": "8.05",
+        "total_price": "24.15"
+      },
+      {
+        "name": "Sparkling Water 6pk",
+        "quantity": "1",
+        "unit_price": "5.62",
+        "total_price": "5.62"
+      },
+      {
+        "name": "Cold Brew 16oz",
+        "quantity": "1",
+        "unit_price": "4.81",
+        "total_price": "4.81"
+      },
+      {
+        "name": "Dish Soap",
+        "quantity": "2",
+        "unit_price": "3.64",
+        "total_price": "7.28"
+      },
+      {
+        "name": "Paper Towels",
+        "quantity": "2",
+        "unit_price": "6.39",
+        "total_price": "12.78"
+      }
+    ],
+    "subtotal": "67.62",
+    "tax": "5.58",
+    "service_charge": null,
+    "discount": null,
+    "total": "73.20",
+    "payment_method": "mobile"
+  },
+  "raw_samples": [
+    {
+      "store_name": "MAPLE & MAIN BOOKS",
+      "total": "73.20",
+      "store_address": "88 Harbor St",
+      "store_phone": "(353) 909-1994",
+      "date": "2025-02-05",
+      "time": "21:49",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Cheddar 8oz",
+          "quantity": 1,
+          "unit_price": "3.68",
+          "total_price": "3.68"
+        },
+        {
+          "name": "Dish Soap",
+          "quantity": 1,
+          "unit_price": "3.05",
+          "total_price": "3.05"
+        },
+        {
+          "name": "Trail Mix",
+          "quantity": 1,
+          "unit_price": "6.25",
+          "total_price": "6.25"
+        },
+        {
+          "name": "Ground Coffee 12oz",
+          "quantity": 3,
+          "unit_price": "8.05",
+          "total_price": "24.15"
+        },
+        {
+          "name": "Sparkling Water 6pk",
+          "quantity": 1,
+          "unit_price": "5.62",
+          "total_price": "5.62"
+        },
+        {
+          "name": "Cold Brew 16oz",
+          "quantity": 1,
+          "unit_price": "4.81",
+          "total_price": "4.81"
+        },
+        {
+          "name": "Dish Soap",
+          "quantity": 2,
+          "unit_price": "3.64",
+          "total_price": "7.28"
+        },
+        {
+          "name": "Paper Towels",
+          "quantity": 2,
+          "unit_price": "6.39",
+          "total_price": "12.78"
+        }
+      ],
+      "subtotal": "67.62",
+      "tax": "5.58",
+      "payment_method": "mobile"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"MAPLE & MAIN BOOKS\",\n  \"total\": \"73.20\",\n  \"store_address\": \"88 Harbor St\",\n  \"store_phone\": \"(353) 909-1994\",\n  \"date\": \"2025-02-05\",\n  \"time\": \"21:49\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Cheddar 8oz\",\n      \"quantity\": 1,\n      \"unit_price\": \"3.68\",\n      \"total_price\": \"3.68\"\n    },\n    {\n      \"name\": \"Dish Soap\",\n      \"quantity\": 1,\n      \"unit_price\": \"3.05\",\n      \"total_price\": \"3.05\"\n    },\n    {\n      \"name\": \"Trail Mix\",\n      \"quantity\": 1,\n      \"unit_price\": \"6.25\",\n      \"total_price\": \"6.25\"\n    },\n    {\n      \"name\": \"Ground Coffee 12oz\",\n      \"quantity\": 3,\n      \"unit_price\": \"8.05\",\n      \"total_price\": \"24.15\"\n    },\n    {\n      \"name\": \"Sparkling Water 6pk\",\n      \"quantity\": 1,\n      \"unit_price\": \"5.62\",\n      \"total_price\": \"5.62\"\n    },\n    {\n      \"name\": \"Cold Brew 16oz\",\n      \"quantity\": 1,\n      \"unit_price\": \"4.81\",\n      \"total_price\": \"4.81\"\n    },\n    {\n      \"name\": \"Dish Soap\",\n      \"quantity\": 2,\n      \"unit_price\": \"3.64\",\n      \"total_price\": \"7.28\"\n    },\n    {\n      \"name\": \"Paper Towels\",\n      \"quantity\": 2,\n      \"unit_price\": \"6.39\",\n      \"total_price\": \"12.78\"\n    }\n  ],\n  \"subtotal\": \"67.62\",\n  \"tax\": \"5.58\",\n  \"payment_method\": \"mobile\"\n}"
+}

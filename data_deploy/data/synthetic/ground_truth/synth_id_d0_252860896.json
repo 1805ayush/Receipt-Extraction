@@ -1,0 +1,52 @@
+{
+  "store_name": "WARUNG BALI SARI",
+  "store_address": "Jl. Raya Ubud No.44",
+  "store_phone": "03648863364",
+  "date": "2025-05-28",
+  "time": "16:59",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Nasi Putih",
+      "quantity": "1",
+      "unit_price": "6892",
+      "total_price": "6892"
+    },
+    {
+      "name": "Nasi Putih",
+      "quantity": "2",
+      "unit_price": "6355",
+      "total_price": "12710"
+    },
+    {
+      "name": "Mie Goreng",
+      "quantity": "1",
+      "unit_price": "21265",
+      "total_price": "21265"
+    },
+    {
+      "name": "Nasi Campur",
+      "quantity": "3",
+      "unit_price": "58022",
+      "total_price": "174066"
+    },
+    {
+      "name": "Kopi Susu",
+      "quantity": "1",
+      "unit_price": "29565",
+      "total_price": "29565"
+    },
+    {
+      "name": "Kerupuk",
+      "quantity": "1",
+      "unit_price": "4153",
+      "total_price": "4153"
+    }
+  ],
+  "subtotal": "248651",
+  "tax": "24865",
+  "service_charge": "12433",
+  "discount": null,
+  "total": "285949",
+  "payment_method": "card"
+}

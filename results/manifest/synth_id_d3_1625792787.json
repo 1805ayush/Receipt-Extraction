@@ -1,0 +1,101 @@
+{
+  "doc_id": "synth_id_d3_1625792787",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "BAKMI GADJAH MADA",
+    "store_address": "Jl. Malioboro No.7",
+    "store_phone": "02486460715",
+    "date": "2024-03-23",
+    "time": "12:26:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Kopi Susu",
+        "quantity": "1",
+        "unit_price": "26413",
+        "total_price": "26413"
+      },
+      {
+        "name": "Gado-Gado",
+        "quantity": "2",
+        "unit_price": "36423",
+        "total_price": "72846"
+      },
+      {
+        "name": "Mie Goreng",
+        "quantity": "2",
+        "unit_price": "32734",
+        "total_price": "65468"
+      },
+      {
+        "name": "Kerupuk",
+        "quantity": "1",
+        "unit_price": "5683",
+        "total_price": "5683"
+      },
+      {
+        "name": "Mie Goreng",
+        "quantity": "1",
+        "unit_price": "31366",
+        "total_price": "31366"
+      }
+    ],
+    "subtotal": "201776",
+    "tax": "20178",
+    "service_charge": "10089",
+    "discount": "10089",
+    "total": "221954",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "BAKMI GADJAH MADA",
+      "total": "221954",
+      "store_address": "Jl. Malioboro No.7",
+      "store_phone": "02486460715",
+      "date": "2024-03-23",
+      "time": "12:26",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Kopi Susu",
+          "quantity": 1,
+          "unit_price": "26413",
+          "total_price": "26413"
+        },
+        {
+          "name": "Gado-Gado",
+          "quantity": 2,
+          "unit_price": "36423",
+          "total_price": "72846"
+        },
+        {
+          "name": "Mie Goreng",
+          "quantity": 2,
+          "unit_price": "32734",
+          "total_price": "65468"
+        },
+        {
+          "name": "Kerupuk",
+          "quantity": 1,
+          "unit_price": "5683",
+          "total_price": "5683"
+        },
+        {
+          "name": "Mie Goreng",
+          "quantity": 1,
+          "unit_price": "31366",
+          "total_price": "31366"
+        }
+      ],
+      "subtotal": "201776",
+      "tax": "20178",
+      "service_charge": "10089",
+      "discount": "10089",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"BAKMI GADJAH MADA\",\n  \"total\": \"221954\",\n  \"store_address\": \"Jl. Malioboro No.7\",\n  \"store_phone\": \"02486460715\",\n  \"date\": \"2024-03-23\",\n  \"time\": \"12:26\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Kopi Susu\",\n      \"quantity\": 1,\n      \"unit_price\": \"26413\",\n      \"total_price\": \"26413\"\n    },\n    {\n      \"name\": \"Gado-Gado\",\n      \"quantity\": 2,\n      \"unit_price\": \"36423\",\n      \"total_price\": \"72846\"\n    },\n    {\n      \"name\": \"Mie Goreng\",\n      \"quantity\": 2,\n      \"unit_price\": \"32734\",\n      \"total_price\": \"65468\"\n    },\n    {\n      \"name\": \"Kerupuk\",\n      \"quantity\": 1,\n      \"unit_price\": \"5683\",\n      \"total_price\": \"5683\"\n    },\n    {\n      \"name\": \"Mie Goreng\",\n      \"quantity\": 1,\n      \"unit_price\": \"31366\",\n      \"total_price\": \"31366\"\n    }\n  ],\n  \"subtotal\": \"201776\",\n  \"tax\": \"20178\",\n  \"service_charge\": \"10089\",\n  \"discount\": \"10089\",\n  \"payment_method\": \"card\"\n}"
+}

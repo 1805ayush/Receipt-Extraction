@@ -1,0 +1,75 @@
+{
+  "doc_id": "synth_us_d2_1198832728",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "MAPLE & MAIN BOOKS",
+    "store_address": "12 Market Square",
+    "store_phone": "(489) 911-3114",
+    "date": "2025-09-21",
+    "time": "19:11:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Dish Soap",
+        "quantity": "2",
+        "unit_price": "2.79",
+        "total_price": "5.58"
+      },
+      {
+        "name": "Bananas /lb",
+        "quantity": "2",
+        "unit_price": "0.76",
+        "total_price": "1.52"
+      },
+      {
+        "name": "AA Batteries 4pk",
+        "quantity": "1",
+        "unit_price": "7.47",
+        "total_price": "7.47"
+      }
+    ],
+    "subtotal": "14.57",
+    "tax": "1.20",
+    "service_charge": null,
+    "discount": null,
+    "total": "15.77",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "MAPLE & MAIN BOOKS",
+      "total": "15.77",
+      "store_address": "12 Market Square",
+      "store_phone": "(489) 911-3114",
+      "date": "2025-09-21",
+      "time": "19:11",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Dish Soap",
+          "quantity": 2,
+          "unit_price": "2.79",
+          "total_price": "5.58"
+        },
+        {
+          "name": "Bananas /lb",
+          "quantity": 2,
+          "unit_price": "0.76",
+          "total_price": "1.52"
+        },
+        {
+          "name": "AA Batteries 4pk",
+          "quantity": 1,
+          "unit_price": "7.47",
+          "total_price": "7.47"
+        }
+      ],
+      "subtotal": "14.57",
+      "tax": "1.20",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"MAPLE & MAIN BOOKS\",\n  \"total\": \"15.77\",\n  \"store_address\": \"12 Market Square\",\n  \"store_phone\": \"(489) 911-3114\",\n  \"date\": \"2025-09-21\",\n  \"time\": \"19:11\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Dish Soap\",\n      \"quantity\": 2,\n      \"unit_price\": \"2.79\",\n      \"total_price\": \"5.58\"\n    },\n    {\n      \"name\": \"Bananas /lb\",\n      \"quantity\": 2,\n      \"unit_price\": \"0.76\",\n      \"total_price\": \"1.52\"\n    },\n    {\n      \"name\": \"AA Batteries 4pk\",\n      \"quantity\": 1,\n      \"unit_price\": \"7.47\",\n      \"total_price\": \"7.47\"\n    }\n  ],\n  \"subtotal\": \"14.57\",\n  \"tax\": \"1.20\",\n  \"payment_method\": \"card\"\n}"
+}

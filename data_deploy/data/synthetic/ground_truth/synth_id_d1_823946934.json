@@ -1,0 +1,64 @@
+{
+  "store_name": "Nasi Padang Sederhana",
+  "store_address": "Jl. Sudirman Kav.5",
+  "store_phone": "07648267688",
+  "date": "2025-07-26",
+  "time": "21:16",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Mie Goreng",
+      "quantity": "2",
+      "unit_price": "21720",
+      "total_price": "43440"
+    },
+    {
+      "name": "Es Teh Manis",
+      "quantity": "1",
+      "unit_price": "9038",
+      "total_price": "9038"
+    },
+    {
+      "name": "Sate Ayam 10",
+      "quantity": "1",
+      "unit_price": "56949",
+      "total_price": "56949"
+    },
+    {
+      "name": "Sate Ayam 10",
+      "quantity": "1",
+      "unit_price": "33105",
+      "total_price": "33105"
+    },
+    {
+      "name": "Gado-Gado",
+      "quantity": "1",
+      "unit_price": "37202",
+      "total_price": "37202"
+    },
+    {
+      "name": "Ayam Bakar",
+      "quantity": "1",
+      "unit_price": "35617",
+      "total_price": "35617"
+    },
+    {
+      "name": "Kopi Susu",
+      "quantity": "1",
+      "unit_price": "19740",
+      "total_price": "19740"
+    },
+    {
+      "name": "Nasi Campur",
+      "quantity": "1",
+      "unit_price": "55572",
+      "total_price": "55572"
+    }
+  ],
+  "subtotal": "290663",
+  "tax": "29066",
+  "service_charge": "14533",
+  "discount": null,
+  "total": "334262",
+  "payment_method": "cash"
+}

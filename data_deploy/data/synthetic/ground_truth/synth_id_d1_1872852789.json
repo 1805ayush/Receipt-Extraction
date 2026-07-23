@@ -1,0 +1,46 @@
+{
+  "store_name": "Nasi Padang Sederhana",
+  "store_address": "Jl. Legian No.112",
+  "store_phone": "03163406161",
+  "date": "2024-02-08",
+  "time": "16:32",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Nasi Putih",
+      "quantity": "1",
+      "unit_price": "8665",
+      "total_price": "8665"
+    },
+    {
+      "name": "Nasi Campur",
+      "quantity": "2",
+      "unit_price": "61676",
+      "total_price": "123352"
+    },
+    {
+      "name": "Gado-Gado",
+      "quantity": "1",
+      "unit_price": "37954",
+      "total_price": "37954"
+    },
+    {
+      "name": "Ayam Bakar",
+      "quantity": "1",
+      "unit_price": "35966",
+      "total_price": "35966"
+    },
+    {
+      "name": "Gado-Gado",
+      "quantity": "1",
+      "unit_price": "34533",
+      "total_price": "34533"
+    }
+  ],
+  "subtotal": "240470",
+  "tax": "24047",
+  "service_charge": "12024",
+  "discount": null,
+  "total": "276541",
+  "payment_method": "card"
+}

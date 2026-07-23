@@ -1,0 +1,22 @@
+{
+  "store_name": "CORD receipt",
+  "store_address": null,
+  "store_phone": null,
+  "date": null,
+  "time": null,
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "DONAT GULA",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "11000"
+    }
+  ],
+  "subtotal": "11000",
+  "tax": null,
+  "service_charge": null,
+  "discount": null,
+  "total": "11000",
+  "payment_method": "unknown"
+}

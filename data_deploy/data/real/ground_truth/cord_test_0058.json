@@ -1,0 +1,22 @@
+{
+  "store_name": "CORD receipt",
+  "store_address": null,
+  "store_phone": null,
+  "date": null,
+  "time": null,
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "PHO BO TAI",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "55000"
+    }
+  ],
+  "subtotal": "55000",
+  "tax": "5500",
+  "service_charge": null,
+  "discount": null,
+  "total": "60500",
+  "payment_method": "unknown"
+}

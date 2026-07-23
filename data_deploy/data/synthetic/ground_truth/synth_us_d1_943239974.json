@@ -1,0 +1,58 @@
+{
+  "store_name": "RIVERSIDE DELI",
+  "store_address": "701 Lakeview Blvd",
+  "store_phone": "(932) 268-2775",
+  "date": "2024-11-13",
+  "time": "11:19",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Paper Towels",
+      "quantity": "1",
+      "unit_price": "6.63",
+      "total_price": "6.63"
+    },
+    {
+      "name": "Ground Coffee 12oz",
+      "quantity": "2",
+      "unit_price": "9.14",
+      "total_price": "18.28"
+    },
+    {
+      "name": "Whole Milk 1gal",
+      "quantity": "1",
+      "unit_price": "4.39",
+      "total_price": "4.39"
+    },
+    {
+      "name": "Bananas /lb",
+      "quantity": "1",
+      "unit_price": "0.56",
+      "total_price": "0.56"
+    },
+    {
+      "name": "Cheddar 8oz",
+      "quantity": "1",
+      "unit_price": "4.34",
+      "total_price": "4.34"
+    },
+    {
+      "name": "Bananas /lb",
+      "quantity": "1",
+      "unit_price": "0.75",
+      "total_price": "0.75"
+    },
+    {
+      "name": "Dish Soap",
+      "quantity": "1",
+      "unit_price": "3.74",
+      "total_price": "3.74"
+    }
+  ],
+  "subtotal": "38.69",
+  "tax": "3.19",
+  "service_charge": null,
+  "discount": null,
+  "total": "41.88",
+  "payment_method": "cash"
+}

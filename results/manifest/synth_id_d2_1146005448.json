@@ -1,0 +1,76 @@
+{
+  "doc_id": "synth_id_d2_1146005448",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "BAKMI GADJAH MADA",
+    "store_address": "Jl. Legian No.112",
+    "store_phone": "05958949388",
+    "date": "2025-03-28",
+    "time": "22:24:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Ayam Bakar",
+        "quantity": "3",
+        "unit_price": "45052",
+        "total_price": "135156"
+      },
+      {
+        "name": "Kerupuk",
+        "quantity": "1",
+        "unit_price": "4358",
+        "total_price": "4358"
+      },
+      {
+        "name": "Nasi Putih",
+        "quantity": "1",
+        "unit_price": "6333",
+        "total_price": "6333"
+      }
+    ],
+    "subtotal": "145847",
+    "tax": "14585",
+    "service_charge": "7292",
+    "discount": null,
+    "total": "167724",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "BAKMI GADJAH MADA",
+      "store_address": "Jl. Legian No.112",
+      "store_phone": "05958949388",
+      "date": "2025-03-28",
+      "time": "22:24",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Ayam Bakar",
+          "quantity": 3,
+          "unit_price": "45052",
+          "total_price": "135156"
+        },
+        {
+          "name": "Kerupuk",
+          "quantity": 1,
+          "unit_price": "4358",
+          "total_price": "4358"
+        },
+        {
+          "name": "Nasi Putih",
+          "quantity": 1,
+          "unit_price": "6333",
+          "total_price": "6333"
+        }
+      ],
+      "subtotal": "145847",
+      "tax": "14585",
+      "service_charge": "7292",
+      "total": "167724",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"BAKMI GADJAH MADA\",\n  \"store_address\": \"Jl. Legian No.112\",\n  \"store_phone\": \"05958949388\",\n  \"date\": \"2025-03-28\",\n  \"time\": \"22:24\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Ayam Bakar\",\n      \"quantity\": 3,\n      \"unit_price\": \"45052\",\n      \"total_price\": \"135156\"\n    },\n    {\n      \"name\": \"Kerupuk\",\n      \"quantity\": 1,\n      \"unit_price\": \"4358\",\n      \"total_price\": \"4358\"\n    },\n    {\n      \"name\": \"Nasi Putih\",\n      \"quantity\": 1,\n      \"unit_price\": \"6333\",\n      \"total_price\": \"6333\"\n    }\n  ],\n  \"subtotal\": \"145847\",\n  \"tax\": \"14585\",\n  \"service_charge\": \"7292\",\n  \"total\": \"167724\",\n  \"payment_method\": \"card\"\n}"
+}

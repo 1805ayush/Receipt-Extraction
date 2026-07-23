@@ -1,0 +1,114 @@
+{
+  "doc_id": "cord_test_0004",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Kopi Kenangan",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "USD",
+    "items": [
+      {
+        "name": "ICE BLACKCOFFE",
+        "quantity": "2",
+        "unit_price": null,
+        "total_price": "82000"
+      },
+      {
+        "name": "AVOCADO COFFEE",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "61000"
+      },
+      {
+        "name": "CHIKEN KATSU FF",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "51000"
+      }
+    ],
+    "subtotal": "194000",
+    "tax": null,
+    "service_charge": null,
+    "discount": "19400",
+    "total": "174600",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "total": "174600",
+      "items": [
+        {
+          "name": "ICE BLACKCOFFE",
+          "quantity": 2,
+          "total_price": "82000"
+        },
+        {
+          "name": "AVOCADO COFFEE",
+          "quantity": 1,
+          "total_price": "61000"
+        },
+        {
+          "name": "CHIKEN KATSU FF",
+          "quantity": 1,
+          "total_price": "51000"
+        }
+      ],
+      "subtotal": "194000",
+      "discount": "19400",
+      "payment_method": "cash"
+    },
+    {
+      "store_name": null,
+      "total": "174600",
+      "items": [
+        {
+          "name": "ICE BLACKCOFFE",
+          "quantity": 2,
+          "total_price": "82000"
+        },
+        {
+          "name": "AVOCADO COFFEE",
+          "quantity": 1,
+          "total_price": "61000"
+        },
+        {
+          "name": "CHIKEN KATSU FF",
+          "quantity": 1,
+          "total_price": "51000"
+        }
+      ],
+      "subtotal": "194000",
+      "discount": "19400",
+      "payment_method": "cash"
+    },
+    {
+      "store_name": "Kopi Kenangan",
+      "total": "174600",
+      "items": [
+        {
+          "name": "ICE BLACKCOFFE",
+          "quantity": 2,
+          "total_price": "82000"
+        },
+        {
+          "name": "AVOCADO COFFEE",
+          "quantity": 1,
+          "total_price": "61000"
+        },
+        {
+          "name": "CHIKEN KATSU FF",
+          "quantity": 1,
+          "total_price": "51000"
+        }
+      ],
+      "subtotal": "194000",
+      "discount": "19400",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 2,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Kopi Kenangan\",\n  \"total\": \"174600\",\n  \"items\": [\n    {\n      \"name\": \"ICE BLACKCOFFE\",\n      \"quantity\": 2,\n      \"total_price\": \"82000\"\n    },\n    {\n      \"name\": \"AVOCADO COFFEE\",\n      \"quantity\": 1,\n      \"total_price\": \"61000\"\n    },\n    {\n      \"name\": \"CHIKEN KATSU FF\",\n      \"quantity\": 1,\n      \"total_price\": \"51000\"\n    }\n  ],\n  \"subtotal\": \"194000\",\n  \"discount\": \"19400\",\n  \"payment_method\": \"cash\"\n}"
+}

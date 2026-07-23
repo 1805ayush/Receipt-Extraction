@@ -1,0 +1,112 @@
+{
+  "doc_id": "synth_id_d1_166320906",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Kopi Kenangan",
+    "store_address": "Jl. Gajah Mada No.20",
+    "store_phone": "09533260009",
+    "date": "2024-09-03",
+    "time": "11:41:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Jus Alpukat",
+        "quantity": "3",
+        "unit_price": "27481",
+        "total_price": "82443"
+      },
+      {
+        "name": "Es Teh Manis",
+        "quantity": "2",
+        "unit_price": "13631",
+        "total_price": "27262"
+      },
+      {
+        "name": "Es Teh Manis",
+        "quantity": "2",
+        "unit_price": "16900",
+        "total_price": "33800"
+      },
+      {
+        "name": "Nasi Campur",
+        "quantity": "1",
+        "unit_price": "74490",
+        "total_price": "74490"
+      },
+      {
+        "name": "Nasi Putih",
+        "quantity": "2",
+        "unit_price": "8248",
+        "total_price": "16496"
+      },
+      {
+        "name": "Ayam Bakar",
+        "quantity": "1",
+        "unit_price": "46398",
+        "total_price": "46398"
+      }
+    ],
+    "subtotal": "280889",
+    "tax": "28089",
+    "service_charge": "14044",
+    "discount": null,
+    "total": "323022",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Kopi Kenangan",
+      "total": "323022",
+      "store_address": "Jl. Gajah Mada No.20",
+      "store_phone": "09533260009",
+      "date": "2024-09-03",
+      "time": "11:41",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Jus Alpukat",
+          "quantity": 3,
+          "unit_price": "27481",
+          "total_price": "82443"
+        },
+        {
+          "name": "Es Teh Manis",
+          "quantity": 2,
+          "unit_price": "13631",
+          "total_price": "27262"
+        },
+        {
+          "name": "Es Teh Manis",
+          "quantity": 2,
+          "unit_price": "16900",
+          "total_price": "33800"
+        },
+        {
+          "name": "Nasi Campur",
+          "quantity": 1,
+          "unit_price": "74490",
+          "total_price": "74490"
+        },
+        {
+          "name": "Nasi Putih",
+          "quantity": 2,
+          "unit_price": "8248",
+          "total_price": "16496"
+        },
+        {
+          "name": "Ayam Bakar",
+          "quantity": 1,
+          "unit_price": "46398",
+          "total_price": "46398"
+        }
+      ],
+      "subtotal": "280889",
+      "tax": "28089",
+      "service_charge": "14044",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Kopi Kenangan\",\n  \"total\": \"323022\",\n  \"store_address\": \"Jl. Gajah Mada No.20\",\n  \"store_phone\": \"09533260009\",\n  \"date\": \"2024-09-03\",\n  \"time\": \"11:41\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Jus Alpukat\",\n      \"quantity\": 3,\n      \"unit_price\": \"27481\",\n      \"total_price\": \"82443\"\n    },\n    {\n      \"name\": \"Es Teh Manis\",\n      \"quantity\": 2,\n      \"unit_price\": \"13631\",\n      \"total_price\": \"27262\"\n    },\n    {\n      \"name\": \"Es Teh Manis\",\n      \"quantity\": 2,\n      \"unit_price\": \"16900\",\n      \"total_price\": \"33800\"\n    },\n    {\n      \"name\": \"Nasi Campur\",\n      \"quantity\": 1,\n      \"unit_price\": \"74490\",\n      \"total_price\": \"74490\"\n    },\n    {\n      \"name\": \"Nasi Putih\",\n      \"quantity\": 2,\n      \"unit_price\": \"8248\",\n      \"total_price\": \"16496\"\n    },\n    {\n      \"name\": \"Ayam Bakar\",\n      \"quantity\": 1,\n      \"unit_price\": \"46398\",\n      \"total_price\": \"46398\"\n    }\n  ],\n  \"subtotal\": \"280889\",\n  \"tax\": \"28089\",\n  \"service_charge\": \"14044\",\n  \"payment_method\": \"cash\"\n}"
+}

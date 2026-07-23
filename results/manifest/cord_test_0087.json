@@ -1,0 +1,45 @@
+{
+  "doc_id": "cord_test_0087",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "VIETNAMESE PHO NOODLE",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "USD",
+    "items": [
+      {
+        "name": "PHO TAI CHIN",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "36500"
+      }
+    ],
+    "subtotal": "36500",
+    "tax": "3650",
+    "service_charge": null,
+    "discount": null,
+    "total": "40150",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "VIETNAMESE PHO NOODLE",
+      "total": "40150",
+      "items": [
+        {
+          "name": "PHO TAI CHIN",
+          "quantity": 1,
+          "total_price": "36500"
+        }
+      ],
+      "subtotal": "36500",
+      "tax": "3650",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"VIETNAMESE PHO NOODLE\",\n  \"total\": \"40150\",\n  \"items\": [\n    {\n      \"name\": \"PHO TAI CHIN\",\n      \"quantity\": 1,\n      \"total_price\": \"36500\"\n    }\n  ],\n  \"subtotal\": \"36500\",\n  \"tax\": \"3650\",\n  \"payment_method\": \"card\"\n}"
+}

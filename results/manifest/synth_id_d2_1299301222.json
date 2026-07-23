@@ -1,0 +1,88 @@
+{
+  "doc_id": "synth_id_d2_1299301222",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Sate Khas Senayan",
+    "store_address": "Jl. Sudirman Kav.5",
+    "store_phone": "03842752084",
+    "date": "2025-02-07",
+    "time": "20:31:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Kerupuk",
+        "quantity": "2",
+        "unit_price": "5635",
+        "total_price": "11270"
+      },
+      {
+        "name": "Kopi Susu",
+        "quantity": "1",
+        "unit_price": "24856",
+        "total_price": "24856"
+      },
+      {
+        "name": "Gado-Gado",
+        "quantity": "1",
+        "unit_price": "32059",
+        "total_price": "32059"
+      },
+      {
+        "name": "Es Teh Manis",
+        "quantity": "1",
+        "unit_price": "13120",
+        "total_price": "13120"
+      }
+    ],
+    "subtotal": "81305",
+    "tax": "8131",
+    "service_charge": "4065",
+    "discount": null,
+    "total": "93501",
+    "payment_method": "mobile"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Sate Khas Senayan",
+      "store_address": "Jl. Sudirman Kav.5",
+      "store_phone": "03842752084",
+      "date": "2025-02-07",
+      "time": "20:31",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Kerupuk",
+          "quantity": 2,
+          "unit_price": "5635",
+          "total_price": "11270"
+        },
+        {
+          "name": "Kopi Susu",
+          "quantity": 1,
+          "unit_price": "24856",
+          "total_price": "24856"
+        },
+        {
+          "name": "Gado-Gado",
+          "quantity": 1,
+          "unit_price": "32059",
+          "total_price": "32059"
+        },
+        {
+          "name": "Es Teh Manis",
+          "quantity": 1,
+          "unit_price": "13120",
+          "total_price": "13120"
+        }
+      ],
+      "subtotal": "81305",
+      "tax": "8131",
+      "service_charge": "4065",
+      "total": "93501",
+      "payment_method": "mobile"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Sate Khas Senayan\",\n  \"store_address\": \"Jl. Sudirman Kav.5\",\n  \"store_phone\": \"03842752084\",\n  \"date\": \"2025-02-07\",\n  \"time\": \"20:31\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Kerupuk\",\n      \"quantity\": 2,\n      \"unit_price\": \"5635\",\n      \"total_price\": \"11270\"\n    },\n    {\n      \"name\": \"Kopi Susu\",\n      \"quantity\": 1,\n      \"unit_price\": \"24856\",\n      \"total_price\": \"24856\"\n    },\n    {\n      \"name\": \"Gado-Gado\",\n      \"quantity\": 1,\n      \"unit_price\": \"32059\",\n      \"total_price\": \"32059\"\n    },\n    {\n      \"name\": \"Es Teh Manis\",\n      \"quantity\": 1,\n      \"unit_price\": \"13120\",\n      \"total_price\": \"13120\"\n    }\n  ],\n  \"subtotal\": \"81305\",\n  \"tax\": \"8131\",\n  \"service_charge\": \"4065\",\n  \"total\": \"93501\",\n  \"payment_method\": \"mobile\"\n}"
+}

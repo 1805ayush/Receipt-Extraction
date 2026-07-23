@@ -1,0 +1,136 @@
+{
+  "doc_id": "synth_id_d2_854316681",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Sate Khas Senayan",
+    "store_address": "Jl. Raya Ubud No.44",
+    "store_phone": "08279947288",
+    "date": "2024-03-16",
+    "time": "17:55:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Ayam Bakar",
+        "quantity": "2",
+        "unit_price": "46424",
+        "total_price": "92828"
+      },
+      {
+        "name": "Es Teh Mahis",
+        "quantity": "3",
+        "unit_price": "15951",
+        "total_price": "47853"
+      },
+      {
+        "name": "Jus Alpukat",
+        "quantity": "2",
+        "unit_price": "24947",
+        "total_price": "49894"
+      },
+      {
+        "name": "Nasi Campur",
+        "quantity": "1",
+        "unit_price": "66957",
+        "total_price": "66957"
+      },
+      {
+        "name": "Nasi Campur",
+        "quantity": "2",
+        "unit_price": "35120",
+        "total_price": "70240"
+      },
+      {
+        "name": "Es Teh Manis",
+        "quantity": "2",
+        "unit_price": "9098",
+        "total_price": "18196"
+      },
+      {
+        "name": "Es Teh Manis",
+        "quantity": "2",
+        "unit_price": "17271",
+        "total_price": "34542"
+      },
+      {
+        "name": "Kerupuk",
+        "quantity": "1",
+        "unit_price": "3671",
+        "total_price": "3671"
+      }
+    ],
+    "subtotal": "384181",
+    "tax": "38418",
+    "service_charge": "19209",
+    "discount": null,
+    "total": "441808",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Sate Khas Senayan",
+      "store_address": "Jl. Raya Ubud No.44",
+      "store_phone": "08279947288",
+      "date": "2024-03-16",
+      "time": "17:55",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Ayam Bakar",
+          "quantity": 2,
+          "unit_price": "46424",
+          "total_price": "92828"
+        },
+        {
+          "name": "Es Teh Mahis",
+          "quantity": 3,
+          "unit_price": "15951",
+          "total_price": "47853"
+        },
+        {
+          "name": "Jus Alpukat",
+          "quantity": 2,
+          "unit_price": "24947",
+          "total_price": "49894"
+        },
+        {
+          "name": "Nasi Campur",
+          "quantity": 1,
+          "unit_price": "66957",
+          "total_price": "66957"
+        },
+        {
+          "name": "Nasi Campur",
+          "quantity": 2,
+          "unit_price": "35120",
+          "total_price": "70240"
+        },
+        {
+          "name": "Es Teh Manis",
+          "quantity": 2,
+          "unit_price": "9098",
+          "total_price": "18196"
+        },
+        {
+          "name": "Es Teh Manis",
+          "quantity": 2,
+          "unit_price": "17271",
+          "total_price": "34542"
+        },
+        {
+          "name": "Kerupuk",
+          "quantity": 1,
+          "unit_price": "3671",
+          "total_price": "3671"
+        }
+      ],
+      "subtotal": "384181",
+      "tax": "38418",
+      "service_charge": "19209",
+      "total": "441808",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Sate Khas Senayan\",\n  \"store_address\": \"Jl. Raya Ubud No.44\",\n  \"store_phone\": \"08279947288\",\n  \"date\": \"2024-03-16\",\n  \"time\": \"17:55\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Ayam Bakar\",\n      \"quantity\": 2,\n      \"unit_price\": \"46424\",\n      \"total_price\": \"92828\"\n    },\n    {\n      \"name\": \"Es Teh Mahis\",\n      \"quantity\": 3,\n      \"unit_price\": \"15951\",\n      \"total_price\": \"47853\"\n    },\n    {\n      \"name\": \"Jus Alpukat\",\n      \"quantity\": 2,\n      \"unit_price\": \"24947\",\n      \"total_price\": \"49894\"\n    },\n    {\n      \"name\": \"Nasi Campur\",\n      \"quantity\": 1,\n      \"unit_price\": \"66957\",\n      \"total_price\": \"66957\"\n    },\n    {\n      \"name\": \"Nasi Campur\",\n      \"quantity\": 2,\n      \"unit_price\": \"35120\",\n      \"total_price\": \"70240\"\n    },\n    {\n      \"name\": \"Es Teh Manis\",\n      \"quantity\": 2,\n      \"unit_price\": \"9098\",\n      \"total_price\": \"18196\"\n    },\n    {\n      \"name\": \"Es Teh Manis\",\n      \"quantity\": 2,\n      \"unit_price\": \"17271\",\n      \"total_price\": \"34542\"\n    },\n    {\n      \"name\": \"Kerupuk\",\n      \"quantity\": 1,\n      \"unit_price\": \"3671\",\n      \"total_price\": \"3671\"\n    }\n  ],\n  \"subtotal\": \"384181\",\n  \"tax\": \"38418\",\n  \"service_charge\": \"19209\",\n  \"total\": \"441808\",\n  \"payment_method\": \"card\"\n}"
+}

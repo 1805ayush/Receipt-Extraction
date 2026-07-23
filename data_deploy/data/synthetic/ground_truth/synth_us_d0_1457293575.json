@@ -1,0 +1,40 @@
+{
+  "store_name": "SUNRISE CAFE",
+  "store_address": "701 Lakeview Blvd",
+  "store_phone": "(787) 938-3994",
+  "date": "2025-08-30",
+  "time": "19:42",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Trail Mix",
+      "quantity": "1",
+      "unit_price": "5.66",
+      "total_price": "5.66"
+    },
+    {
+      "name": "Sourdough Loaf",
+      "quantity": "1",
+      "unit_price": "5.01",
+      "total_price": "5.01"
+    },
+    {
+      "name": "Paper Towels",
+      "quantity": "3",
+      "unit_price": "7.52",
+      "total_price": "22.56"
+    },
+    {
+      "name": "Sparkling Water 6pk",
+      "quantity": "1",
+      "unit_price": "6.74",
+      "total_price": "6.74"
+    }
+  ],
+  "subtotal": "39.97",
+  "tax": "3.30",
+  "service_charge": null,
+  "discount": null,
+  "total": "43.27",
+  "payment_method": "cash"
+}

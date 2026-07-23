@@ -1,0 +1,22 @@
+{
+  "store_name": "CORD receipt",
+  "store_address": null,
+  "store_phone": null,
+  "date": null,
+  "time": null,
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "COOKIES AND CREAM",
+      "quantity": "1",
+      "unit_price": null,
+      "total_price": "20909"
+    }
+  ],
+  "subtotal": "20909",
+  "tax": "2091",
+  "service_charge": null,
+  "discount": null,
+  "total": "23000",
+  "payment_method": "unknown"
+}

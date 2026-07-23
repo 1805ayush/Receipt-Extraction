@@ -1,0 +1,76 @@
+{
+  "doc_id": "synth_id_d0_2087313121",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "AYAM GEPREK JOSS",
+    "store_address": "Jl. Sudirman Kav.5",
+    "store_phone": "09363585620",
+    "date": "2024-10-29",
+    "time": "14:25:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Nasi Campur",
+        "quantity": "3",
+        "unit_price": "42451",
+        "total_price": "127353"
+      },
+      {
+        "name": "Gado-Gado",
+        "quantity": "3",
+        "unit_price": "29458",
+        "total_price": "88374"
+      },
+      {
+        "name": "Gado-Gado",
+        "quantity": "1",
+        "unit_price": "32916",
+        "total_price": "32916"
+      }
+    ],
+    "subtotal": "248643",
+    "tax": "24864",
+    "service_charge": "12432",
+    "discount": null,
+    "total": "285939",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "AYAM GEPREK JOSS",
+      "total": "285939",
+      "store_address": "Jl. Sudirman Kav.5",
+      "store_phone": "09363585620",
+      "date": "2024-10-29",
+      "time": "14:25",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Nasi Campur",
+          "quantity": "3",
+          "unit_price": "42451",
+          "total_price": "127353"
+        },
+        {
+          "name": "Gado-Gado",
+          "quantity": "3",
+          "unit_price": "29458",
+          "total_price": "88374"
+        },
+        {
+          "name": "Gado-Gado",
+          "quantity": "1",
+          "unit_price": "32916",
+          "total_price": "32916"
+        }
+      ],
+      "subtotal": "248643",
+      "tax": "24864",
+      "service_charge": "12432",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"AYAM GEPREK JOSS\",\n  \"total\": \"285939\",\n  \"store_address\": \"Jl. Sudirman Kav.5\",\n  \"store_phone\": \"09363585620\",\n  \"date\": \"2024-10-29\",\n  \"time\": \"14:25\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Nasi Campur\",\n      \"quantity\": \"3\",\n      \"unit_price\": \"42451\",\n      \"total_price\": \"127353\"\n    },\n    {\n      \"name\": \"Gado-Gado\",\n      \"quantity\": \"3\",\n      \"unit_price\": \"29458\",\n      \"total_price\": \"88374\"\n    },\n    {\n      \"name\": \"Gado-Gado\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"32916\",\n      \"total_price\": \"32916\"\n    }\n  ],\n  \"subtotal\": \"248643\",\n  \"tax\": \"24864\",\n  \"service_charge\": \"12432\",\n  \"payment_method\": \"card\"\n}"
+}

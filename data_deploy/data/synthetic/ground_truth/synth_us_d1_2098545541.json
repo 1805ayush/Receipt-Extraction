@@ -1,0 +1,52 @@
+{
+  "store_name": "The Daily Grind",
+  "store_address": "88 Harbor St",
+  "store_phone": "(639) 784-5584",
+  "date": "2024-10-14",
+  "time": "08:16",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Ground Coffee 12oz",
+      "quantity": "1",
+      "unit_price": "12.99",
+      "total_price": "12.99"
+    },
+    {
+      "name": "Whole Milk 1gal",
+      "quantity": "2",
+      "unit_price": "3.92",
+      "total_price": "7.84"
+    },
+    {
+      "name": "Cold Brew 16oz",
+      "quantity": "2",
+      "unit_price": "4.33",
+      "total_price": "8.66"
+    },
+    {
+      "name": "Ground Coffee 12oz",
+      "quantity": "3",
+      "unit_price": "11.22",
+      "total_price": "33.66"
+    },
+    {
+      "name": "Whole Milk 1gal",
+      "quantity": "1",
+      "unit_price": "4.68",
+      "total_price": "4.68"
+    },
+    {
+      "name": "Bananas /lb",
+      "quantity": "1",
+      "unit_price": "0.76",
+      "total_price": "0.76"
+    }
+  ],
+  "subtotal": "68.59",
+  "tax": "5.66",
+  "service_charge": null,
+  "discount": "6.86",
+  "total": "67.39",
+  "payment_method": "card"
+}

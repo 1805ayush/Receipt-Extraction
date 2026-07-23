@@ -1,0 +1,75 @@
+{
+  "doc_id": "synth_us_d0_63384488",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "QuickStop #4417",
+    "store_address": "701 Lakeview Blvd",
+    "store_phone": "(321) 428-7954",
+    "date": "2024-07-11",
+    "time": "22:34:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Turkey Sandwich",
+        "quantity": "1",
+        "unit_price": "6.85",
+        "total_price": "6.85"
+      },
+      {
+        "name": "Cheddar 8oz",
+        "quantity": "1",
+        "unit_price": "3.48",
+        "total_price": "3.48"
+      },
+      {
+        "name": "Ground Coffee 12oz",
+        "quantity": "2",
+        "unit_price": "8.56",
+        "total_price": "17.12"
+      }
+    ],
+    "subtotal": "27.45",
+    "tax": "2.26",
+    "service_charge": null,
+    "discount": null,
+    "total": "29.71",
+    "payment_method": "mobile"
+  },
+  "raw_samples": [
+    {
+      "store_name": "QuickStop #4417",
+      "total": "29.71",
+      "store_address": "701 Lakeview Blvd",
+      "store_phone": "(321) 428-7954",
+      "date": "2024-07-11",
+      "time": "22:34",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Turkey Sandwich",
+          "quantity": 1,
+          "unit_price": "6.85",
+          "total_price": "6.85"
+        },
+        {
+          "name": "Cheddar 8oz",
+          "quantity": 1,
+          "unit_price": "3.48",
+          "total_price": "3.48"
+        },
+        {
+          "name": "Ground Coffee 12oz",
+          "quantity": 2,
+          "unit_price": "8.56",
+          "total_price": "17.12"
+        }
+      ],
+      "subtotal": "27.45",
+      "tax": "2.26",
+      "payment_method": "mobile"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"QuickStop #4417\",\n  \"total\": \"29.71\",\n  \"store_address\": \"701 Lakeview Blvd\",\n  \"store_phone\": \"(321) 428-7954\",\n  \"date\": \"2024-07-11\",\n  \"time\": \"22:34\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Turkey Sandwich\",\n      \"quantity\": 1,\n      \"unit_price\": \"6.85\",\n      \"total_price\": \"6.85\"\n    },\n    {\n      \"name\": \"Cheddar 8oz\",\n      \"quantity\": 1,\n      \"unit_price\": \"3.48\",\n      \"total_price\": \"3.48\"\n    },\n    {\n      \"name\": \"Ground Coffee 12oz\",\n      \"quantity\": 2,\n      \"unit_price\": \"8.56\",\n      \"total_price\": \"17.12\"\n    }\n  ],\n  \"subtotal\": \"27.45\",\n  \"tax\": \"2.26\",\n  \"payment_method\": \"mobile\"\n}"
+}

@@ -1,0 +1,88 @@
+{
+  "doc_id": "synth_id_d1_2030106617",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Sate Khas Senayan",
+    "store_address": "Jl. Raya Ubud No.44",
+    "store_phone": "04337551403",
+    "date": "2025-03-30",
+    "time": "14:03:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Nasi Campur",
+        "quantity": "1",
+        "unit_price": "44547",
+        "total_price": "44547"
+      },
+      {
+        "name": "Nasi Campur",
+        "quantity": "1",
+        "unit_price": "36587",
+        "total_price": "36587"
+      },
+      {
+        "name": "Kopi Susu",
+        "quantity": "1",
+        "unit_price": "20874",
+        "total_price": "20874"
+      },
+      {
+        "name": "Jus Alpukat",
+        "quantity": "3",
+        "unit_price": "23491",
+        "total_price": "70473"
+      }
+    ],
+    "subtotal": "172481",
+    "tax": "17248",
+    "service_charge": "8624",
+    "discount": null,
+    "total": "198353",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Sate Khas Senayan",
+      "total": "198353",
+      "store_address": "Jl. Raya Ubud No.44",
+      "store_phone": "04337551403",
+      "date": "2025-03-30",
+      "time": "14:03",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Nasi Campur",
+          "quantity": 1,
+          "unit_price": "44547",
+          "total_price": "44547"
+        },
+        {
+          "name": "Nasi Campur",
+          "quantity": 1,
+          "unit_price": "36587",
+          "total_price": "36587"
+        },
+        {
+          "name": "Kopi Susu",
+          "quantity": 1,
+          "unit_price": "20874",
+          "total_price": "20874"
+        },
+        {
+          "name": "Jus Alpukat",
+          "quantity": 3,
+          "unit_price": "23491",
+          "total_price": "70473"
+        }
+      ],
+      "subtotal": "172481",
+      "tax": "17248",
+      "service_charge": "8624",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Sate Khas Senayan\",\n  \"total\": \"198353\",\n  \"store_address\": \"Jl. Raya Ubud No.44\",\n  \"store_phone\": \"04337551403\",\n  \"date\": \"2025-03-30\",\n  \"time\": \"14:03\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Nasi Campur\",\n      \"quantity\": 1,\n      \"unit_price\": \"44547\",\n      \"total_price\": \"44547\"\n    },\n    {\n      \"name\": \"Nasi Campur\",\n      \"quantity\": 1,\n      \"unit_price\": \"36587\",\n      \"total_price\": \"36587\"\n    },\n    {\n      \"name\": \"Kopi Susu\",\n      \"quantity\": 1,\n      \"unit_price\": \"20874\",\n      \"total_price\": \"20874\"\n    },\n    {\n      \"name\": \"Jus Alpukat\",\n      \"quantity\": 3,\n      \"unit_price\": \"23491\",\n      \"total_price\": \"70473\"\n    }\n  ],\n  \"subtotal\": \"172481\",\n  \"tax\": \"17248\",\n  \"service_charge\": \"8624\",\n  \"payment_method\": \"card\"\n}"
+}

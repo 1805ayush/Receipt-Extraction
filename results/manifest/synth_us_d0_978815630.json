@@ -1,0 +1,51 @@
+{
+  "doc_id": "synth_us_d0_978815630",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "QuickStop #4417",
+    "store_address": "3305 Twin Oaks Rd",
+    "store_phone": "(693) 369-7451",
+    "date": "2024-06-12",
+    "time": "07:29:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Trail Mix",
+        "quantity": "1",
+        "unit_price": "5.72",
+        "total_price": "5.72"
+      }
+    ],
+    "subtotal": "5.72",
+    "tax": "0.47",
+    "service_charge": null,
+    "discount": null,
+    "total": "6.19",
+    "payment_method": "mobile"
+  },
+  "raw_samples": [
+    {
+      "store_name": "QuickStop #4417",
+      "total": "6.19",
+      "store_address": "3305 Twin Oaks Rd",
+      "store_phone": "(693) 369-7451",
+      "date": "2024-06-12",
+      "time": "07:29",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Trail Mix",
+          "quantity": 1,
+          "unit_price": "5.72",
+          "total_price": "5.72"
+        }
+      ],
+      "subtotal": "5.72",
+      "tax": "0.47",
+      "payment_method": "mobile"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"QuickStop #4417\",\n  \"total\": \"6.19\",\n  \"store_address\": \"3305 Twin Oaks Rd\",\n  \"store_phone\": \"(693) 369-7451\",\n  \"date\": \"2024-06-12\",\n  \"time\": \"07:29\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Trail Mix\",\n      \"quantity\": 1,\n      \"unit_price\": \"5.72\",\n      \"total_price\": \"5.72\"\n    }\n  ],\n  \"subtotal\": \"5.72\",\n  \"tax\": \"0.47\",\n  \"payment_method\": \"mobile\"\n}"
+}

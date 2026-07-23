@@ -1,0 +1,52 @@
+{
+  "store_name": "AYAM GEPREK JOSS",
+  "store_address": "Jl. Legian No.112",
+  "store_phone": "04390370770",
+  "date": "2025-05-04",
+  "time": "20:39",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Ayam Bakar",
+      "quantity": "3",
+      "unit_price": "48895",
+      "total_price": "146685"
+    },
+    {
+      "name": "Ayam Bakar",
+      "quantity": "3",
+      "unit_price": "49136",
+      "total_price": "147408"
+    },
+    {
+      "name": "Ayam Bakar",
+      "quantity": "2",
+      "unit_price": "50172",
+      "total_price": "100344"
+    },
+    {
+      "name": "Nasi Campur",
+      "quantity": "1",
+      "unit_price": "52002",
+      "total_price": "52002"
+    },
+    {
+      "name": "Gado-Gado",
+      "quantity": "3",
+      "unit_price": "26674",
+      "total_price": "80022"
+    },
+    {
+      "name": "Mie Goreng",
+      "quantity": "1",
+      "unit_price": "23243",
+      "total_price": "23243"
+    }
+  ],
+  "subtotal": "549704",
+  "tax": "54970",
+  "service_charge": "27485",
+  "discount": null,
+  "total": "632159",
+  "payment_method": "mobile"
+}

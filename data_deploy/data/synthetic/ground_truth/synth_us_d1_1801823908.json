@@ -1,0 +1,40 @@
+{
+  "store_name": "Harbor Fuel & Go",
+  "store_address": "88 Harbor St",
+  "store_phone": "(476) 592-1293",
+  "date": "2024-08-05",
+  "time": "20:04",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Bananas /lb",
+      "quantity": "2",
+      "unit_price": "0.60",
+      "total_price": "1.20"
+    },
+    {
+      "name": "Cold Brew 16oz",
+      "quantity": "1",
+      "unit_price": "4.64",
+      "total_price": "4.64"
+    },
+    {
+      "name": "Ground Coffee 12oz",
+      "quantity": "1",
+      "unit_price": "10.83",
+      "total_price": "10.83"
+    },
+    {
+      "name": "Trail Mix",
+      "quantity": "1",
+      "unit_price": "5.55",
+      "total_price": "5.55"
+    }
+  ],
+  "subtotal": "22.22",
+  "tax": "1.83",
+  "service_charge": null,
+  "discount": null,
+  "total": "24.05",
+  "payment_method": "cash"
+}

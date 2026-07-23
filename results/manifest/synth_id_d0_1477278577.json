@@ -1,0 +1,100 @@
+{
+  "doc_id": "synth_id_d0_1477278577",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Toko Sembako Makmur",
+    "store_address": "Jl. Legian No.112",
+    "store_phone": "03489211531",
+    "date": "2024-01-30",
+    "time": "07:00:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Gado-Gado",
+        "quantity": "1",
+        "unit_price": "34892",
+        "total_price": "34892"
+      },
+      {
+        "name": "Kerupuk",
+        "quantity": "2",
+        "unit_price": "4429",
+        "total_price": "8858"
+      },
+      {
+        "name": "Nasi Campur",
+        "quantity": "2",
+        "unit_price": "63961",
+        "total_price": "127922"
+      },
+      {
+        "name": "Es Teh Manis",
+        "quantity": "1",
+        "unit_price": "14921",
+        "total_price": "14921"
+      },
+      {
+        "name": "Kerupuk",
+        "quantity": "3",
+        "unit_price": "7140",
+        "total_price": "21420"
+      }
+    ],
+    "subtotal": "208013",
+    "tax": "20801",
+    "service_charge": "10401",
+    "discount": null,
+    "total": "239215",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Toko Sembako Makmur",
+      "total": "239215",
+      "store_address": "Jl. Legian No.112",
+      "store_phone": "03489211531",
+      "date": "2024-01-30",
+      "time": "07:00",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Gado-Gado",
+          "quantity": 1,
+          "unit_price": "34892",
+          "total_price": "34892"
+        },
+        {
+          "name": "Kerupuk",
+          "quantity": 2,
+          "unit_price": "4429",
+          "total_price": "8858"
+        },
+        {
+          "name": "Nasi Campur",
+          "quantity": 2,
+          "unit_price": "63961",
+          "total_price": "127922"
+        },
+        {
+          "name": "Es Teh Manis",
+          "quantity": 1,
+          "unit_price": "14921",
+          "total_price": "14921"
+        },
+        {
+          "name": "Kerupuk",
+          "quantity": 3,
+          "unit_price": "7140",
+          "total_price": "21420"
+        }
+      ],
+      "subtotal": "208013",
+      "tax": "20801",
+      "service_charge": "10401",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Toko Sembako Makmur\",\n  \"total\": \"239215\",\n  \"store_address\": \"Jl. Legian No.112\",\n  \"store_phone\": \"03489211531\",\n  \"date\": \"2024-01-30\",\n  \"time\": \"07:00\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Gado-Gado\",\n      \"quantity\": 1,\n      \"unit_price\": \"34892\",\n      \"total_price\": \"34892\"\n    },\n    {\n      \"name\": \"Kerupuk\",\n      \"quantity\": 2,\n      \"unit_price\": \"4429\",\n      \"total_price\": \"8858\"\n    },\n    {\n      \"name\": \"Nasi Campur\",\n      \"quantity\": 2,\n      \"unit_price\": \"63961\",\n      \"total_price\": \"127922\"\n    },\n    {\n      \"name\": \"Es Teh Manis\",\n      \"quantity\": 1,\n      \"unit_price\": \"14921\",\n      \"total_price\": \"14921\"\n    },\n    {\n      \"name\": \"Kerupuk\",\n      \"quantity\": 3,\n      \"unit_price\": \"7140\",\n      \"total_price\": \"21420\"\n    }\n  ],\n  \"subtotal\": \"208013\",\n  \"tax\": \"20801\",\n  \"service_charge\": \"10401\",\n  \"payment_method\": \"card\"\n}"
+}

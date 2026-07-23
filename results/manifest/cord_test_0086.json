@@ -1,0 +1,55 @@
+{
+  "doc_id": "cord_test_0086",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "BreadLife",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Chcezemania",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "9500"
+      },
+      {
+        "name": "Mamamia",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "12500"
+      }
+    ],
+    "subtotal": "22000",
+    "tax": null,
+    "service_charge": null,
+    "discount": null,
+    "total": "22000",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "BreadLife",
+      "total": "22000",
+      "items": [
+        {
+          "name": "Chcezemania",
+          "quantity": 1,
+          "total_price": "9500"
+        },
+        {
+          "name": "Mamamia",
+          "quantity": 1,
+          "total_price": "12500"
+        }
+      ],
+      "subtotal": "22000",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"BreadLife\",\n  \"total\": \"22000\",\n  \"items\": [\n    {\n      \"name\": \"Chcezemania\",\n      \"quantity\": 1,\n      \"total_price\": \"9500\"\n    },\n    {\n      \"name\": \"Mamamia\",\n      \"quantity\": 1,\n      \"total_price\": \"12500\"\n    }\n  ],\n  \"subtotal\": \"22000\",\n  \"payment_method\": \"cash\"\n}"
+}

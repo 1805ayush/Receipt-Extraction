@@ -1,0 +1,109 @@
+{
+  "doc_id": "synth_id_d3_767303988",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Toko Sembako Makmur",
+    "store_address": "Jl. Raya Uluwatu No.44",
+    "store_phone": "07720587984",
+    "date": "2023-08-19",
+    "time": "17:37:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Jus Alpukat",
+        "quantity": "1",
+        "unit_price": "20789",
+        "total_price": "20789"
+      },
+      {
+        "name": "Nasi Putih",
+        "quantity": "1",
+        "unit_price": "6874",
+        "total_price": "6874"
+      },
+      {
+        "name": "Es Teh Manis",
+        "quantity": "1",
+        "unit_price": "9501",
+        "total_price": "9501"
+      },
+      {
+        "name": "Nasi Putih",
+        "quantity": "1",
+        "unit_price": "7842",
+        "total_price": "7842"
+      },
+      {
+        "name": "Sate Ayam 10",
+        "quantity": "1",
+        "unit_price": "44146",
+        "total_price": "44146"
+      },
+      {
+        "name": "Ayam Bakar",
+        "quantity": "2",
+        "unit_price": "35270",
+        "total_price": "70540"
+      }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "service_charge": null,
+    "discount": null,
+    "total": "183393",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Toko Sembako Makmur",
+      "store_address": "Jl. Raya Uluwatu No.44",
+      "store_phone": "07720587984",
+      "date": "2023-08-19",
+      "time": "17:37",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Jus Alpukat",
+          "quantity": 1,
+          "unit_price": "20789",
+          "total_price": "20789"
+        },
+        {
+          "name": "Nasi Putih",
+          "quantity": 1,
+          "unit_price": "6874",
+          "total_price": "6874"
+        },
+        {
+          "name": "Es Teh Manis",
+          "quantity": 1,
+          "unit_price": "9501",
+          "total_price": "9501"
+        },
+        {
+          "name": "Nasi Putih",
+          "quantity": 1,
+          "unit_price": "7842",
+          "total_price": "7842"
+        },
+        {
+          "name": "Sate Ayam 10",
+          "quantity": 1,
+          "unit_price": "44146",
+          "total_price": "44146"
+        },
+        {
+          "name": "Ayam Bakar",
+          "quantity": 2,
+          "unit_price": "35270",
+          "total_price": "70540"
+        }
+      ],
+      "total": "183393",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Toko Sembako Makmur\",\n  \"store_address\": \"Jl. Raya Uluwatu No.44\",\n  \"store_phone\": \"07720587984\",\n  \"date\": \"2023-08-19\",\n  \"time\": \"17:37\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Jus Alpukat\",\n      \"quantity\": 1,\n      \"unit_price\": \"20789\",\n      \"total_price\": \"20789\"\n    },\n    {\n      \"name\": \"Nasi Putih\",\n      \"quantity\": 1,\n      \"unit_price\": \"6874\",\n      \"total_price\": \"6874\"\n    },\n    {\n      \"name\": \"Es Teh Manis\",\n      \"quantity\": 1,\n      \"unit_price\": \"9501\",\n      \"total_price\": \"9501\"\n    },\n    {\n      \"name\": \"Nasi Putih\",\n      \"quantity\": 1,\n      \"unit_price\": \"7842\",\n      \"total_price\": \"7842\"\n    },\n    {\n      \"name\": \"Sate Ayam 10\",\n      \"quantity\": 1,\n      \"unit_price\": \"44146\",\n      \"total_price\": \"44146\"\n    },\n    {\n      \"name\": \"Ayam Bakar\",\n      \"quantity\": 2,\n      \"unit_price\": \"35270\",\n      \"total_price\": \"70540\"\n    }\n  ],\n  \"total\": \"183393\",\n  \"payment_method\": \"card\"\n}"
+}

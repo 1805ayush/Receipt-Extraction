@@ -1,0 +1,100 @@
+{
+  "doc_id": "synth_id_d2_240251661",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "WARUNG BALI SARI",
+    "store_address": "Jl. Raya Ubud No.44",
+    "store_phone": "00948873241",
+    "date": "2024-09-24",
+    "time": "07:38:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Kerupuk",
+        "quantity": "2",
+        "unit_price": "3876",
+        "total_price": "7752"
+      },
+      {
+        "name": "Mie Goreng",
+        "quantity": "2",
+        "unit_price": "35525",
+        "total_price": "71050"
+      },
+      {
+        "name": "Ayam Bakar",
+        "quantity": "2",
+        "unit_price": "46355",
+        "total_price": "92710"
+      },
+      {
+        "name": "Nasi Campur",
+        "quantity": "3",
+        "unit_price": "57817",
+        "total_price": "173451"
+      },
+      {
+        "name": "Nasi Campur",
+        "quantity": "2",
+        "unit_price": "71737",
+        "total_price": "143474"
+      }
+    ],
+    "subtotal": "488437",
+    "tax": "48844",
+    "service_charge": "24422",
+    "discount": null,
+    "total": "561703",
+    "payment_method": "mobile"
+  },
+  "raw_samples": [
+    {
+      "store_name": "WARUNG BALI SARI",
+      "total": "561703",
+      "store_address": "Jl. Raya Ubud No.44",
+      "store_phone": "00948873241",
+      "date": "2024-09-24",
+      "time": "07:38",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Kerupuk",
+          "quantity": 2,
+          "unit_price": "3876",
+          "total_price": "7752"
+        },
+        {
+          "name": "Mie Goreng",
+          "quantity": 2,
+          "unit_price": "35525",
+          "total_price": "71050"
+        },
+        {
+          "name": "Ayam Bakar",
+          "quantity": 2,
+          "unit_price": "46355",
+          "total_price": "92710"
+        },
+        {
+          "name": "Nasi Campur",
+          "quantity": 3,
+          "unit_price": "57817",
+          "total_price": "173451"
+        },
+        {
+          "name": "Nasi Campur",
+          "quantity": 2,
+          "unit_price": "71737",
+          "total_price": "143474"
+        }
+      ],
+      "subtotal": "488437",
+      "tax": "48844",
+      "service_charge": "24422",
+      "payment_method": "mobile"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"WARUNG BALI SARI\",\n  \"total\": \"561703\",\n  \"store_address\": \"Jl. Raya Ubud No.44\",\n  \"store_phone\": \"00948873241\",\n  \"date\": \"2024-09-24\",\n  \"time\": \"07:38\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Kerupuk\",\n      \"quantity\": 2,\n      \"unit_price\": \"3876\",\n      \"total_price\": \"7752\"\n    },\n    {\n      \"name\": \"Mie Goreng\",\n      \"quantity\": 2,\n      \"unit_price\": \"35525\",\n      \"total_price\": \"71050\"\n    },\n    {\n      \"name\": \"Ayam Bakar\",\n      \"quantity\": 2,\n      \"unit_price\": \"46355\",\n      \"total_price\": \"92710\"\n    },\n    {\n      \"name\": \"Nasi Campur\",\n      \"quantity\": 3,\n      \"unit_price\": \"57817\",\n      \"total_price\": \"173451\"\n    },\n    {\n      \"name\": \"Nasi Campur\",\n      \"quantity\": 2,\n      \"unit_price\": \"71737\",\n      \"total_price\": \"143474\"\n    }\n  ],\n  \"subtotal\": \"488437\",\n  \"tax\": \"48844\",\n  \"service_charge\": \"24422\",\n  \"payment_method\": \"mobile\"\n}"
+}

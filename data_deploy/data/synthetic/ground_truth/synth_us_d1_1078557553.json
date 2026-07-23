@@ -1,0 +1,52 @@
+{
+  "store_name": "The Daily Grind",
+  "store_address": "701 Lakeview Blvd",
+  "store_phone": "(892) 719-4706",
+  "date": "2024-01-26",
+  "time": "13:37",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Sparkling Water 6pk",
+      "quantity": "2",
+      "unit_price": "4.85",
+      "total_price": "9.70"
+    },
+    {
+      "name": "Bananas /lb",
+      "quantity": "2",
+      "unit_price": "0.51",
+      "total_price": "1.02"
+    },
+    {
+      "name": "Dish Soap",
+      "quantity": "1",
+      "unit_price": "3.48",
+      "total_price": "3.48"
+    },
+    {
+      "name": "Sparkling Water 6pk",
+      "quantity": "1",
+      "unit_price": "6.20",
+      "total_price": "6.20"
+    },
+    {
+      "name": "Bananas /lb",
+      "quantity": "1",
+      "unit_price": "0.74",
+      "total_price": "0.74"
+    },
+    {
+      "name": "Turkey Sandwich",
+      "quantity": "2",
+      "unit_price": "8.96",
+      "total_price": "17.92"
+    }
+  ],
+  "subtotal": "39.06",
+  "tax": "3.22",
+  "service_charge": null,
+  "discount": null,
+  "total": "42.28",
+  "payment_method": "card"
+}

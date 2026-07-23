@@ -1,0 +1,79 @@
+{
+  "doc_id": "cord_test_0051",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "SOLARIA",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "(TA) NASI GORENG TERI MEDAN",
+        "quantity": "4",
+        "unit_price": null,
+        "total_price": "165460"
+      },
+      {
+        "name": "(TA) BIHUN GORENG SEAFOOD",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "40456"
+      },
+      {
+        "name": "(TA) KWETIAW SEAFOOD SIRAM",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "42274"
+      },
+      {
+        "name": "(TA) NASI GORENG",
+        "quantity": "2",
+        "unit_price": null,
+        "total_price": "55456"
+      }
+    ],
+    "subtotal": "303646",
+    "tax": "30365",
+    "service_charge": null,
+    "discount": null,
+    "total": "334000",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "SOLARIA",
+      "total": "334000",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "(TA) NASI GORENG TERI MEDAN",
+          "quantity": 4,
+          "total_price": "165460"
+        },
+        {
+          "name": "(TA) BIHUN GORENG SEAFOOD",
+          "quantity": 1,
+          "total_price": "40456"
+        },
+        {
+          "name": "(TA) KWETIAW SEAFOOD SIRAM",
+          "quantity": 1,
+          "total_price": "42274"
+        },
+        {
+          "name": "(TA) NASI GORENG",
+          "quantity": 2,
+          "total_price": "55456"
+        }
+      ],
+      "subtotal": "303646",
+      "tax": "30365",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"SOLARIA\",\n  \"total\": \"334000\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"(TA) NASI GORENG TERI MEDAN\",\n      \"quantity\": 4,\n      \"total_price\": \"165460\"\n    },\n    {\n      \"name\": \"(TA) BIHUN GORENG SEAFOOD\",\n      \"quantity\": 1,\n      \"total_price\": \"40456\"\n    },\n    {\n      \"name\": \"(TA) KWETIAW SEAFOOD SIRAM\",\n      \"quantity\": 1,\n      \"total_price\": \"42274\"\n    },\n    {\n      \"name\": \"(TA) NASI GORENG\",\n      \"quantity\": 2,\n      \"total_price\": \"55456\"\n    }\n  ],\n  \"subtotal\": \"303646\",\n  \"tax\": \"30365\",\n  \"payment_method\": \"card\"\n}"
+}

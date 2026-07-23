@@ -1,0 +1,22 @@
+{
+  "store_name": "QuickStop #4417",
+  "store_address": "12 Market Square",
+  "store_phone": "(985) 549-1684",
+  "date": "2025-05-31",
+  "time": "13:07",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Sparkling Water 6pk",
+      "quantity": "1",
+      "unit_price": "6.35",
+      "total_price": "6.35"
+    }
+  ],
+  "subtotal": "6.35",
+  "tax": "0.52",
+  "service_charge": null,
+  "discount": null,
+  "total": "6.87",
+  "payment_method": "card"
+}

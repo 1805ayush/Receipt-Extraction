@@ -1,0 +1,28 @@
+{
+  "store_name": "AYAM GEPREK JOSS",
+  "store_address": "Jl. Gajah Mada No.20",
+  "store_phone": "06155620138",
+  "date": "2024-01-27",
+  "time": "19:51",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Mie Goreng",
+      "quantity": "1",
+      "unit_price": "26939",
+      "total_price": "26939"
+    },
+    {
+      "name": "Jus Alpukat",
+      "quantity": "2",
+      "unit_price": "24687",
+      "total_price": "49374"
+    }
+  ],
+  "subtotal": "76313",
+  "tax": "7631",
+  "service_charge": "3816",
+  "discount": null,
+  "total": "87760",
+  "payment_method": "card"
+}

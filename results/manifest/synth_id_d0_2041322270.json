@@ -1,0 +1,101 @@
+{
+  "doc_id": "synth_id_d0_2041322270",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "WARUNG BALI SARI",
+    "store_address": "Jl. Malioboro No.7",
+    "store_phone": "01261575413",
+    "date": "2024-04-20",
+    "time": "15:08:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Nasi Putih",
+        "quantity": "2",
+        "unit_price": "5576",
+        "total_price": "11152"
+      },
+      {
+        "name": "Kerupuk",
+        "quantity": "1",
+        "unit_price": "6849",
+        "total_price": "6849"
+      },
+      {
+        "name": "Jus Alpukat",
+        "quantity": "1",
+        "unit_price": "26379",
+        "total_price": "26379"
+      },
+      {
+        "name": "Kopi Susu",
+        "quantity": "1",
+        "unit_price": "30670",
+        "total_price": "30670"
+      },
+      {
+        "name": "Gado-Gado",
+        "quantity": "2",
+        "unit_price": "38388",
+        "total_price": "76776"
+      }
+    ],
+    "subtotal": "151826",
+    "tax": "15183",
+    "service_charge": "7591",
+    "discount": "15183",
+    "total": "159417",
+    "payment_method": "mobile"
+  },
+  "raw_samples": [
+    {
+      "store_name": "WARUNG BALI SARI",
+      "total": "159417",
+      "store_address": "Jl. Malioboro No.7",
+      "store_phone": "01261575413",
+      "date": "2024-04-20",
+      "time": "15:08",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Nasi Putih",
+          "quantity": 2,
+          "unit_price": "5576",
+          "total_price": "11152"
+        },
+        {
+          "name": "Kerupuk",
+          "quantity": 1,
+          "unit_price": "6849",
+          "total_price": "6849"
+        },
+        {
+          "name": "Jus Alpukat",
+          "quantity": 1,
+          "unit_price": "26379",
+          "total_price": "26379"
+        },
+        {
+          "name": "Kopi Susu",
+          "quantity": 1,
+          "unit_price": "30670",
+          "total_price": "30670"
+        },
+        {
+          "name": "Gado-Gado",
+          "quantity": 2,
+          "unit_price": "38388",
+          "total_price": "76776"
+        }
+      ],
+      "subtotal": "151826",
+      "tax": "15183",
+      "service_charge": "7591",
+      "discount": "15183",
+      "payment_method": "mobile"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"WARUNG BALI SARI\",\n  \"total\": \"159417\",\n  \"store_address\": \"Jl. Malioboro No.7\",\n  \"store_phone\": \"01261575413\",\n  \"date\": \"2024-04-20\",\n  \"time\": \"15:08\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Nasi Putih\",\n      \"quantity\": 2,\n      \"unit_price\": \"5576\",\n      \"total_price\": \"11152\"\n    },\n    {\n      \"name\": \"Kerupuk\",\n      \"quantity\": 1,\n      \"unit_price\": \"6849\",\n      \"total_price\": \"6849\"\n    },\n    {\n      \"name\": \"Jus Alpukat\",\n      \"quantity\": 1,\n      \"unit_price\": \"26379\",\n      \"total_price\": \"26379\"\n    },\n    {\n      \"name\": \"Kopi Susu\",\n      \"quantity\": 1,\n      \"unit_price\": \"30670\",\n      \"total_price\": \"30670\"\n    },\n    {\n      \"name\": \"Gado-Gado\",\n      \"quantity\": 2,\n      \"unit_price\": \"38388\",\n      \"total_price\": \"76776\"\n    }\n  ],\n  \"subtotal\": \"151826\",\n  \"tax\": \"15183\",\n  \"service_charge\": \"7591\",\n  \"discount\": \"15183\",\n  \"payment_method\": \"mobile\"\n}"
+}

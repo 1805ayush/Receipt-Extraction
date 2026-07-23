@@ -1,0 +1,64 @@
+{
+  "doc_id": "synth_id_d1_902727745",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Sate Khas Senayan",
+    "store_address": "Jl. Malioboro No.7",
+    "store_phone": "09003723209",
+    "date": "2024-04-20",
+    "time": "14:55:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Nasi Putih",
+        "quantity": "1",
+        "unit_price": "9892",
+        "total_price": "9892"
+      },
+      {
+        "name": "Kopi Susu",
+        "quantity": "1",
+        "unit_price": "31160",
+        "total_price": "31160"
+      }
+    ],
+    "subtotal": "41052",
+    "tax": "4105",
+    "service_charge": "2053",
+    "discount": null,
+    "total": "47210",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Sate Khas Senayan",
+      "total": "47210",
+      "store_address": "Jl. Malioboro No.7",
+      "store_phone": "09003723209",
+      "date": "2024-04-20",
+      "time": "14:55",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Nasi Putih",
+          "quantity": 1,
+          "unit_price": "9892",
+          "total_price": "9892"
+        },
+        {
+          "name": "Kopi Susu",
+          "quantity": 1,
+          "unit_price": "31160",
+          "total_price": "31160"
+        }
+      ],
+      "subtotal": "41052",
+      "tax": "4105",
+      "service_charge": "2053",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Sate Khas Senayan\",\n  \"total\": \"47210\",\n  \"store_address\": \"Jl. Malioboro No.7\",\n  \"store_phone\": \"09003723209\",\n  \"date\": \"2024-04-20\",\n  \"time\": \"14:55\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Nasi Putih\",\n      \"quantity\": 1,\n      \"unit_price\": \"9892\",\n      \"total_price\": \"9892\"\n    },\n    {\n      \"name\": \"Kopi Susu\",\n      \"quantity\": 1,\n      \"unit_price\": \"31160\",\n      \"total_price\": \"31160\"\n    }\n  ],\n  \"subtotal\": \"41052\",\n  \"tax\": \"4105\",\n  \"service_charge\": \"2053\",\n  \"payment_method\": \"card\"\n}"
+}

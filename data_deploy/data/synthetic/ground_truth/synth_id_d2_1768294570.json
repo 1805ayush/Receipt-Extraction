@@ -1,0 +1,58 @@
+{
+  "store_name": "MIE ACEH TITI",
+  "store_address": "Jl. Gajah Mada No.20",
+  "store_phone": "05297095789",
+  "date": "2025-08-04",
+  "time": "14:35",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Es Teh Manis",
+      "quantity": "1",
+      "unit_price": "8828",
+      "total_price": "8828"
+    },
+    {
+      "name": "Mie Goreng",
+      "quantity": "1",
+      "unit_price": "37912",
+      "total_price": "37912"
+    },
+    {
+      "name": "Nasi Putih",
+      "quantity": "1",
+      "unit_price": "6259",
+      "total_price": "6259"
+    },
+    {
+      "name": "Es Teh Manis",
+      "quantity": "1",
+      "unit_price": "15401",
+      "total_price": "15401"
+    },
+    {
+      "name": "Kopi Susu",
+      "quantity": "3",
+      "unit_price": "27168",
+      "total_price": "81504"
+    },
+    {
+      "name": "Sate Ayam 10",
+      "quantity": "3",
+      "unit_price": "42504",
+      "total_price": "127512"
+    },
+    {
+      "name": "Gado-Gado",
+      "quantity": "3",
+      "unit_price": "36661",
+      "total_price": "109983"
+    }
+  ],
+  "subtotal": "387399",
+  "tax": "38740",
+  "service_charge": "19370",
+  "discount": null,
+  "total": "445509",
+  "payment_method": "card"
+}

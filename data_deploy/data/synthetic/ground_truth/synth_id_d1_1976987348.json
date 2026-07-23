@@ -1,0 +1,40 @@
+{
+  "store_name": "BAKMI GADJAH MADA",
+  "store_address": "Jl. Raya Ubud No.44",
+  "store_phone": "01102524043",
+  "date": "2024-09-16",
+  "time": "17:32",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Nasi Campur",
+      "quantity": "1",
+      "unit_price": "37443",
+      "total_price": "37443"
+    },
+    {
+      "name": "Nasi Campur",
+      "quantity": "1",
+      "unit_price": "55255",
+      "total_price": "55255"
+    },
+    {
+      "name": "Mie Goreng",
+      "quantity": "1",
+      "unit_price": "32254",
+      "total_price": "32254"
+    },
+    {
+      "name": "Gado-Gado",
+      "quantity": "1",
+      "unit_price": "23534",
+      "total_price": "23534"
+    }
+  ],
+  "subtotal": "148486",
+  "tax": "14849",
+  "service_charge": "7424",
+  "discount": null,
+  "total": "170759",
+  "payment_method": "card"
+}

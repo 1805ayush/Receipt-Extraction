@@ -1,0 +1,28 @@
+{
+  "store_name": "Corner Market",
+  "store_address": "88 Harbor St",
+  "store_phone": "(684) 934-1981",
+  "date": "2024-04-01",
+  "time": "07:25",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Whole Milk 1gal",
+      "quantity": "1",
+      "unit_price": "4.49",
+      "total_price": "4.49"
+    },
+    {
+      "name": "Bananas /lb",
+      "quantity": "1",
+      "unit_price": "0.68",
+      "total_price": "0.68"
+    }
+  ],
+  "subtotal": "5.17",
+  "tax": "0.43",
+  "service_charge": null,
+  "discount": null,
+  "total": "5.60",
+  "payment_method": "cash"
+}

@@ -1,0 +1,69 @@
+{
+  "doc_id": "cord_test_0056",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "UNKNOWN",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "USD",
+    "items": [
+      {
+        "name": "AIR MINERAL",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "8181"
+      }
+    ],
+    "subtotal": "8181",
+    "tax": "818",
+    "service_charge": null,
+    "discount": null,
+    "total": "8999",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "total": "8999",
+      "items": [
+        {
+          "name": "AIR MINERAL",
+          "total_price": "8181"
+        }
+      ],
+      "subtotal": "8181",
+      "tax": "818",
+      "payment_method": "cash"
+    },
+    {
+      "store_name": null,
+      "total": "8999",
+      "items": [
+        {
+          "name": "AIR MINERAL",
+          "total_price": "8181"
+        }
+      ],
+      "subtotal": "8181",
+      "tax": "818",
+      "payment_method": "cash"
+    },
+    {
+      "store_name": "UNKNOWN",
+      "total": "8999",
+      "items": [
+        {
+          "name": "AIR MINERAL",
+          "total_price": "8181"
+        }
+      ],
+      "subtotal": "8181",
+      "tax": "818",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 2,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"UNKNOWN\",\n  \"total\": \"8999\",\n  \"items\": [\n    {\n      \"name\": \"AIR MINERAL\",\n      \"total_price\": \"8181\"\n    }\n  ],\n  \"subtotal\": \"8181\",\n  \"tax\": \"818\",\n  \"payment_method\": \"cash\"\n}"
+}

@@ -1,0 +1,76 @@
+{
+  "doc_id": "synth_id_d1_1384049914",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "WARUNG BALI SARI",
+    "store_address": "Jl. Sudirman Kav.5",
+    "store_phone": "00168302921",
+    "date": "2025-06-08",
+    "time": "15:30:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Sate Ayam 10",
+        "quantity": "2",
+        "unit_price": "44148",
+        "total_price": "88296"
+      },
+      {
+        "name": "Sate Ayam 10",
+        "quantity": "1",
+        "unit_price": "41027",
+        "total_price": "41027"
+      },
+      {
+        "name": "Mie Goreng",
+        "quantity": "3",
+        "unit_price": "28015",
+        "total_price": "84045"
+      }
+    ],
+    "subtotal": "213368",
+    "tax": "21337",
+    "service_charge": "10668",
+    "discount": null,
+    "total": "245373",
+    "payment_method": "mobile"
+  },
+  "raw_samples": [
+    {
+      "store_name": "WARUNG BALI SARI",
+      "total": "245373",
+      "store_address": "Jl. Sudirman Kav.5",
+      "store_phone": "00168302921",
+      "date": "2025-06-08",
+      "time": "15:30",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Sate Ayam 10",
+          "quantity": 2,
+          "unit_price": "44148",
+          "total_price": "88296"
+        },
+        {
+          "name": "Sate Ayam 10",
+          "quantity": 1,
+          "unit_price": "41027",
+          "total_price": "41027"
+        },
+        {
+          "name": "Mie Goreng",
+          "quantity": 3,
+          "unit_price": "28015",
+          "total_price": "84045"
+        }
+      ],
+      "subtotal": "213368",
+      "tax": "21337",
+      "service_charge": "10668",
+      "payment_method": "mobile"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"WARUNG BALI SARI\",\n  \"total\": \"245373\",\n  \"store_address\": \"Jl. Sudirman Kav.5\",\n  \"store_phone\": \"00168302921\",\n  \"date\": \"2025-06-08\",\n  \"time\": \"15:30\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Sate Ayam 10\",\n      \"quantity\": 2,\n      \"unit_price\": \"44148\",\n      \"total_price\": \"88296\"\n    },\n    {\n      \"name\": \"Sate Ayam 10\",\n      \"quantity\": 1,\n      \"unit_price\": \"41027\",\n      \"total_price\": \"41027\"\n    },\n    {\n      \"name\": \"Mie Goreng\",\n      \"quantity\": 3,\n      \"unit_price\": \"28015\",\n      \"total_price\": \"84045\"\n    }\n  ],\n  \"subtotal\": \"213368\",\n  \"tax\": \"21337\",\n  \"service_charge\": \"10668\",\n  \"payment_method\": \"mobile\"\n}"
+}

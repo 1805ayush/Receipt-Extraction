@@ -1,0 +1,135 @@
+{
+  "doc_id": "synth_us_d2_685731524",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "BLUE OAK GROCERY",
+    "store_address": "701 Lakeview Blvd",
+    "store_phone": "(394) 503-4516",
+    "date": "2024-12-10",
+    "time": "19:16:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Whole Milk 1gal",
+        "quantity": "2",
+        "unit_price": "4.89",
+        "total_price": "9.78"
+      },
+      {
+        "name": "Bananas /lb",
+        "quantity": "1",
+        "unit_price": "0.78",
+        "total_price": "0.78"
+      },
+      {
+        "name": "Cold Brew 16oz",
+        "quantity": "3",
+        "unit_price": "5.09",
+        "total_price": "15.27"
+      },
+      {
+        "name": "Bananas /lb",
+        "quantity": "1",
+        "unit_price": "0.78",
+        "total_price": "0.78"
+      },
+      {
+        "name": "AA Batteries 4pk",
+        "quantity": "1",
+        "unit_price": "8.04",
+        "total_price": "8.04"
+      },
+      {
+        "name": "Sparkling Water 6pk",
+        "quantity": "1",
+        "unit_price": "4.68",
+        "total_price": "4.68"
+      },
+      {
+        "name": "Ground Coffee 12oz",
+        "quantity": "2",
+        "unit_price": "9.18",
+        "total_price": "18.36"
+      },
+      {
+        "name": "Cheddar 8oz",
+        "quantity": "1",
+        "unit_price": "3.56",
+        "total_price": "3.56"
+      }
+    ],
+    "subtotal": "61.25",
+    "tax": "5.05",
+    "service_charge": null,
+    "discount": null,
+    "total": "66.30",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "BLUE OAK GROCERY",
+      "total": "66.30",
+      "store_address": "701 Lakeview Blvd",
+      "store_phone": "(394) 503-4516",
+      "date": "2024-12-10",
+      "time": "19:16",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Whole Milk 1gal",
+          "quantity": 2,
+          "unit_price": "4.89",
+          "total_price": "9.78"
+        },
+        {
+          "name": "Bananas /lb",
+          "quantity": 1,
+          "unit_price": "0.78",
+          "total_price": "0.78"
+        },
+        {
+          "name": "Cold Brew 16oz",
+          "quantity": 3,
+          "unit_price": "5.09",
+          "total_price": "15.27"
+        },
+        {
+          "name": "Bananas /lb",
+          "quantity": 1,
+          "unit_price": "0.78",
+          "total_price": "0.78"
+        },
+        {
+          "name": "AA Batteries 4pk",
+          "quantity": 1,
+          "unit_price": "8.04",
+          "total_price": "8.04"
+        },
+        {
+          "name": "Sparkling Water 6pk",
+          "quantity": 1,
+          "unit_price": "4.68",
+          "total_price": "4.68"
+        },
+        {
+          "name": "Ground Coffee 12oz",
+          "quantity": 2,
+          "unit_price": "9.18",
+          "total_price": "18.36"
+        },
+        {
+          "name": "Cheddar 8oz",
+          "quantity": 1,
+          "unit_price": "3.56",
+          "total_price": "3.56"
+        }
+      ],
+      "subtotal": "61.25",
+      "tax": "5.05",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"BLUE OAK GROCERY\",\n  \"total\": \"66.30\",\n  \"store_address\": \"701 Lakeview Blvd\",\n  \"store_phone\": \"(394) 503-4516\",\n  \"date\": \"2024-12-10\",\n  \"time\": \"19:16\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Whole Milk 1gal\",\n      \"quantity\": 2,\n      \"unit_price\": \"4.89\",\n      \"total_price\": \"9.78\"\n    },\n    {\n      \"name\": \"Bananas /lb\",\n      \"quantity\": 1,\n      \"unit_price\": \"0.78\",\n      \"total_price\": \"0.78\"\n    },\n    {\n      \"name\": \"Cold Brew 16oz\",\n      \"quantity\": 3,\n      \"unit_price\": \"5.09\",\n      \"total_price\": \"15.27\"\n    },\n    {\n      \"name\": \"Bananas /lb\",\n      \"quantity\": 1,\n      \"unit_price\": \"0.78\",\n      \"total_price\": \"0.78\"\n    },\n    {\n      \"name\": \"AA Batteries 4pk\",\n      \"quantity\": 1,\n      \"unit_price\": \"8.04\",\n      \"total_price\": \"8.04\"\n    },\n    {\n      \"name\": \"Sparkling Water 6pk\",\n      \"quantity\": 1,\n      \"unit_price\": \"4.68\",\n      \"total_price\": \"4.68\"\n    },\n    {\n      \"name\": \"Ground Coffee 12oz\",\n      \"quantity\": 2,\n      \"unit_price\": \"9.18\",\n      \"total_price\": \"18.36\"\n    },\n    {\n      \"name\": \"Cheddar 8oz\",\n      \"quantity\": 1,\n      \"unit_price\": \"3.56\",\n      \"total_price\": \"3.56\"\n    }\n  ],\n  \"subtotal\": \"61.25\",\n  \"tax\": \"5.05\",\n  \"payment_method\": \"cash\"\n}"
+}

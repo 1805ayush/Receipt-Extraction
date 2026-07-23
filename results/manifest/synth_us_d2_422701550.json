@@ -1,0 +1,75 @@
+{
+  "doc_id": "synth_us_d2_422701550",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Corner Market",
+    "store_address": "3305 Twin Oaks Rd",
+    "store_phone": "(985) 236-1125",
+    "date": "2024-01-06",
+    "time": "12:40:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Cold Brew 16oz",
+        "quantity": "1",
+        "unit_price": "5.14",
+        "total_price": "5.14"
+      },
+      {
+        "name": "AA Batteries 4pk",
+        "quantity": "1",
+        "unit_price": "8.21",
+        "total_price": "8.21"
+      },
+      {
+        "name": "Trail Mix",
+        "quantity": "1",
+        "unit_price": "6.50",
+        "total_price": "6.50"
+      }
+    ],
+    "subtotal": "19.85",
+    "tax": "1.64",
+    "service_charge": null,
+    "discount": null,
+    "total": "21.49",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Corner Market",
+      "total": "21.49",
+      "store_address": "3305 Twin Oaks Rd",
+      "store_phone": "(985) 236-1125",
+      "date": "2024-01-06",
+      "time": "12:40",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Cold Brew 16oz",
+          "quantity": 1,
+          "unit_price": "5.14",
+          "total_price": "5.14"
+        },
+        {
+          "name": "AA Batteries 4pk",
+          "quantity": 1,
+          "unit_price": "8.21",
+          "total_price": "8.21"
+        },
+        {
+          "name": "Trail Mix",
+          "quantity": 1,
+          "unit_price": "6.50",
+          "total_price": "6.50"
+        }
+      ],
+      "subtotal": "19.85",
+      "tax": "1.64",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Corner Market\",\n  \"total\": \"21.49\",\n  \"store_address\": \"3305 Twin Oaks Rd\",\n  \"store_phone\": \"(985) 236-1125\",\n  \"date\": \"2024-01-06\",\n  \"time\": \"12:40\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Cold Brew 16oz\",\n      \"quantity\": 1,\n      \"unit_price\": \"5.14\",\n      \"total_price\": \"5.14\"\n    },\n    {\n      \"name\": \"AA Batteries 4pk\",\n      \"quantity\": 1,\n      \"unit_price\": \"8.21\",\n      \"total_price\": \"8.21\"\n    },\n    {\n      \"name\": \"Trail Mix\",\n      \"quantity\": 1,\n      \"unit_price\": \"6.50\",\n      \"total_price\": \"6.50\"\n    }\n  ],\n  \"subtotal\": \"19.85\",\n  \"tax\": \"1.64\",\n  \"payment_method\": \"cash\"\n}"
+}

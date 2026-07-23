@@ -1,0 +1,76 @@
+{
+  "doc_id": "synth_id_d1_1034535593",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Toko Sembako Makmur",
+    "store_address": "Jl. Legian No.112",
+    "store_phone": "09462669479",
+    "date": "2024-11-04",
+    "time": "21:00:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Kerupuk",
+        "quantity": "2",
+        "unit_price": "5762",
+        "total_price": "11524"
+      },
+      {
+        "name": "Nasi Campur",
+        "quantity": "1",
+        "unit_price": "64252",
+        "total_price": "64252"
+      },
+      {
+        "name": "Ayam Bakar",
+        "quantity": "1",
+        "unit_price": "39400",
+        "total_price": "39400"
+      }
+    ],
+    "subtotal": "115176",
+    "tax": "11518",
+    "service_charge": "5759",
+    "discount": null,
+    "total": "132453",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Toko Sembako Makmur",
+      "total": "132453",
+      "store_address": "Jl. Legian No.112",
+      "store_phone": "09462669479",
+      "date": "2024-11-04",
+      "time": "21:00",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Kerupuk",
+          "quantity": "2",
+          "unit_price": "5762",
+          "total_price": "11524"
+        },
+        {
+          "name": "Nasi Campur",
+          "quantity": "1",
+          "unit_price": "64252",
+          "total_price": "64252"
+        },
+        {
+          "name": "Ayam Bakar",
+          "quantity": "1",
+          "unit_price": "39400",
+          "total_price": "39400"
+        }
+      ],
+      "subtotal": "115176",
+      "tax": "11518",
+      "service_charge": "5759",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Toko Sembako Makmur\",\n  \"total\": \"132453\",\n  \"store_address\": \"Jl. Legian No.112\",\n  \"store_phone\": \"09462669479\",\n  \"date\": \"2024-11-04\",\n  \"time\": \"21:00\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Kerupuk\",\n      \"quantity\": \"2\",\n      \"unit_price\": \"5762\",\n      \"total_price\": \"11524\"\n    },\n    {\n      \"name\": \"Nasi Campur\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"64252\",\n      \"total_price\": \"64252\"\n    },\n    {\n      \"name\": \"Ayam Bakar\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"39400\",\n      \"total_price\": \"39400\"\n    }\n  ],\n  \"subtotal\": \"115176\",\n  \"tax\": \"11518\",\n  \"service_charge\": \"5759\",\n  \"payment_method\": \"card\"\n}"
+}

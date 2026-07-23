@@ -1,0 +1,88 @@
+{
+  "doc_id": "synth_us_d0_90341465",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Corner Market",
+    "store_address": "12 Market Square",
+    "store_phone": "(523) 890-1851",
+    "date": "2024-03-14",
+    "time": "09:10:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Sourdough Loaf",
+        "quantity": "2",
+        "unit_price": "6.00",
+        "total_price": "12.00"
+      },
+      {
+        "name": "Ground Coffee 12oz",
+        "quantity": "1",
+        "unit_price": "9.25",
+        "total_price": "9.25"
+      },
+      {
+        "name": "Cheddar 8oz",
+        "quantity": "3",
+        "unit_price": "4.85",
+        "total_price": "14.55"
+      },
+      {
+        "name": "Paper Towels",
+        "quantity": "1",
+        "unit_price": "6.45",
+        "total_price": "6.45"
+      }
+    ],
+    "subtotal": "42.25",
+    "tax": "3.49",
+    "service_charge": null,
+    "discount": "2.11",
+    "total": "43.63",
+    "payment_method": "mobile"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Corner Market",
+      "total": "43.63",
+      "store_address": "12 Market Square",
+      "store_phone": "(523) 890-1851",
+      "date": "2024-03-14",
+      "time": "09:10",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Sourdough Loaf",
+          "quantity": 2,
+          "unit_price": "6.00",
+          "total_price": "12.00"
+        },
+        {
+          "name": "Ground Coffee 12oz",
+          "quantity": 1,
+          "unit_price": "9.25",
+          "total_price": "9.25"
+        },
+        {
+          "name": "Cheddar 8oz",
+          "quantity": 3,
+          "unit_price": "4.85",
+          "total_price": "14.55"
+        },
+        {
+          "name": "Paper Towels",
+          "quantity": 1,
+          "unit_price": "6.45",
+          "total_price": "6.45"
+        }
+      ],
+      "subtotal": "42.25",
+      "tax": "3.49",
+      "discount": "2.11",
+      "payment_method": "mobile"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Corner Market\",\n  \"total\": \"43.63\",\n  \"store_address\": \"12 Market Square\",\n  \"store_phone\": \"(523) 890-1851\",\n  \"date\": \"2024-03-14\",\n  \"time\": \"09:10\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Sourdough Loaf\",\n      \"quantity\": 2,\n      \"unit_price\": \"6.00\",\n      \"total_price\": \"12.00\"\n    },\n    {\n      \"name\": \"Ground Coffee 12oz\",\n      \"quantity\": 1,\n      \"unit_price\": \"9.25\",\n      \"total_price\": \"9.25\"\n    },\n    {\n      \"name\": \"Cheddar 8oz\",\n      \"quantity\": 3,\n      \"unit_price\": \"4.85\",\n      \"total_price\": \"14.55\"\n    },\n    {\n      \"name\": \"Paper Towels\",\n      \"quantity\": 1,\n      \"unit_price\": \"6.45\",\n      \"total_price\": \"6.45\"\n    }\n  ],\n  \"subtotal\": \"42.25\",\n  \"tax\": \"3.49\",\n  \"discount\": \"2.11\",\n  \"payment_method\": \"mobile\"\n}"
+}

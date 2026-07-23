@@ -1,0 +1,58 @@
+{
+  "store_name": "BAKMI GADJAH MADA",
+  "store_address": "Jl. Malioboro No.7",
+  "store_phone": "06985418312",
+  "date": "2024-01-27",
+  "time": "14:22",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Es Teh Manis",
+      "quantity": "1",
+      "unit_price": "9529",
+      "total_price": "9529"
+    },
+    {
+      "name": "Es Teh Manis",
+      "quantity": "2",
+      "unit_price": "8713",
+      "total_price": "17426"
+    },
+    {
+      "name": "Kerupuk",
+      "quantity": "2",
+      "unit_price": "6792",
+      "total_price": "13584"
+    },
+    {
+      "name": "Kerupuk",
+      "quantity": "1",
+      "unit_price": "6131",
+      "total_price": "6131"
+    },
+    {
+      "name": "Gado-Gado",
+      "quantity": "1",
+      "unit_price": "34853",
+      "total_price": "34853"
+    },
+    {
+      "name": "Sate Ayam 10",
+      "quantity": "3",
+      "unit_price": "56234",
+      "total_price": "168702"
+    },
+    {
+      "name": "Jus Alpukat",
+      "quantity": "3",
+      "unit_price": "17904",
+      "total_price": "53712"
+    }
+  ],
+  "subtotal": "303937",
+  "tax": "30394",
+  "service_charge": "15197",
+  "discount": null,
+  "total": "349528",
+  "payment_method": "card"
+}

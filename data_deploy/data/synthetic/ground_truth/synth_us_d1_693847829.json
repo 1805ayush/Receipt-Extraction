@@ -1,0 +1,46 @@
+{
+  "store_name": "Greenleaf Pharmacy",
+  "store_address": "88 Harbor St",
+  "store_phone": "(932) 578-9185",
+  "date": "2025-06-06",
+  "time": "21:54",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Whole Milk 1gal",
+      "quantity": "1",
+      "unit_price": "4.55",
+      "total_price": "4.55"
+    },
+    {
+      "name": "Paper Towels",
+      "quantity": "2",
+      "unit_price": "9.16",
+      "total_price": "18.32"
+    },
+    {
+      "name": "Ground Coffee 12oz",
+      "quantity": "2",
+      "unit_price": "9.53",
+      "total_price": "19.06"
+    },
+    {
+      "name": "Ground Coffee 12oz",
+      "quantity": "2",
+      "unit_price": "12.03",
+      "total_price": "24.06"
+    },
+    {
+      "name": "Turkey Sandwich",
+      "quantity": "2",
+      "unit_price": "9.74",
+      "total_price": "19.48"
+    }
+  ],
+  "subtotal": "85.47",
+  "tax": "7.05",
+  "service_charge": null,
+  "discount": null,
+  "total": "92.52",
+  "payment_method": "cash"
+}

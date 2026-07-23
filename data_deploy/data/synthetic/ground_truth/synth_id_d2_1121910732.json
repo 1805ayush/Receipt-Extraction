@@ -1,0 +1,22 @@
+{
+  "store_name": "Kopi Kenangan",
+  "store_address": "Jl. Sudirman Kav.5",
+  "store_phone": "00840822387",
+  "date": "2024-10-05",
+  "time": "11:11",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Gado-Gado",
+      "quantity": "1",
+      "unit_price": "29304",
+      "total_price": "29304"
+    }
+  ],
+  "subtotal": "29304",
+  "tax": "2930",
+  "service_charge": "1465",
+  "discount": null,
+  "total": "33699",
+  "payment_method": "mobile"
+}

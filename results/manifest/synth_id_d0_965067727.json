@@ -1,0 +1,125 @@
+{
+  "doc_id": "synth_id_d0_965067727",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "AYAM GEPREK JOSS",
+    "store_address": "Jl. Legian No.112",
+    "store_phone": "08534924927",
+    "date": "2025-02-07",
+    "time": "14:55:00",
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "Ayam Bakar",
+        "quantity": "1",
+        "unit_price": "46906",
+        "total_price": "46906"
+      },
+      {
+        "name": "Kerupuk",
+        "quantity": "1",
+        "unit_price": "4418",
+        "total_price": "4418"
+      },
+      {
+        "name": "Sate Ayam 10",
+        "quantity": "3",
+        "unit_price": "30964",
+        "total_price": "92892"
+      },
+      {
+        "name": "Sate Ayam 10",
+        "quantity": "2",
+        "unit_price": "30595",
+        "total_price": "61190"
+      },
+      {
+        "name": "Kerupuk",
+        "quantity": "2",
+        "unit_price": "5295",
+        "total_price": "10590"
+      },
+      {
+        "name": "Jus Alpukat",
+        "quantity": "1",
+        "unit_price": "15938",
+        "total_price": "15938"
+      },
+      {
+        "name": "Jus Alpukat",
+        "quantity": "1",
+        "unit_price": "22026",
+        "total_price": "22026"
+      }
+    ],
+    "subtotal": "253960",
+    "tax": "25396",
+    "service_charge": "12698",
+    "discount": "25396",
+    "total": "266658",
+    "payment_method": "cash"
+  },
+  "raw_samples": [
+    {
+      "store_name": "AYAM GEPREK JOSS",
+      "total": "266658",
+      "store_address": "Jl. Legian No.112",
+      "store_phone": "08534924927",
+      "date": "2025-02-07",
+      "time": "14:55",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "Ayam Bakar",
+          "quantity": 1,
+          "unit_price": "46906",
+          "total_price": "46906"
+        },
+        {
+          "name": "Kerupuk",
+          "quantity": 1,
+          "unit_price": "4418",
+          "total_price": "4418"
+        },
+        {
+          "name": "Sate Ayam 10",
+          "quantity": 3,
+          "unit_price": "30964",
+          "total_price": "92892"
+        },
+        {
+          "name": "Sate Ayam 10",
+          "quantity": 2,
+          "unit_price": "30595",
+          "total_price": "61190"
+        },
+        {
+          "name": "Kerupuk",
+          "quantity": 2,
+          "unit_price": "5295",
+          "total_price": "10590"
+        },
+        {
+          "name": "Jus Alpukat",
+          "quantity": 1,
+          "unit_price": "15938",
+          "total_price": "15938"
+        },
+        {
+          "name": "Jus Alpukat",
+          "quantity": 1,
+          "unit_price": "22026",
+          "total_price": "22026"
+        }
+      ],
+      "subtotal": "253960",
+      "tax": "25396",
+      "service_charge": "12698",
+      "discount": "25396",
+      "payment_method": "cash"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"AYAM GEPREK JOSS\",\n  \"total\": \"266658\",\n  \"store_address\": \"Jl. Legian No.112\",\n  \"store_phone\": \"08534924927\",\n  \"date\": \"2025-02-07\",\n  \"time\": \"14:55\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"Ayam Bakar\",\n      \"quantity\": 1,\n      \"unit_price\": \"46906\",\n      \"total_price\": \"46906\"\n    },\n    {\n      \"name\": \"Kerupuk\",\n      \"quantity\": 1,\n      \"unit_price\": \"4418\",\n      \"total_price\": \"4418\"\n    },\n    {\n      \"name\": \"Sate Ayam 10\",\n      \"quantity\": 3,\n      \"unit_price\": \"30964\",\n      \"total_price\": \"92892\"\n    },\n    {\n      \"name\": \"Sate Ayam 10\",\n      \"quantity\": 2,\n      \"unit_price\": \"30595\",\n      \"total_price\": \"61190\"\n    },\n    {\n      \"name\": \"Kerupuk\",\n      \"quantity\": 2,\n      \"unit_price\": \"5295\",\n      \"total_price\": \"10590\"\n    },\n    {\n      \"name\": \"Jus Alpukat\",\n      \"quantity\": 1,\n      \"unit_price\": \"15938\",\n      \"total_price\": \"15938\"\n    },\n    {\n      \"name\": \"Jus Alpukat\",\n      \"quantity\": 1,\n      \"unit_price\": \"22026\",\n      \"total_price\": \"22026\"\n    }\n  ],\n  \"subtotal\": \"253960\",\n  \"tax\": \"25396\",\n  \"service_charge\": \"12698\",\n  \"discount\": \"25396\",\n  \"payment_method\": \"cash\"\n}"
+}

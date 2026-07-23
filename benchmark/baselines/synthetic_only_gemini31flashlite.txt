@@ -1,0 +1,35 @@
+
+=== Overall (n=200) ===
+field                    accuracy      n
+store_name                 100.0%    200
+store_address               97.5%    200
+store_phone                 98.5%    200
+date                        99.0%    200
+time                        99.5%    200
+currency                   100.0%    200
+payment_method             100.0%    200
+subtotal                    99.0%    200
+tax                         99.0%    200
+service_charge              97.9%     96
+discount                   100.0%     22
+total                      100.0%    200
+items.count                100.0%    200
+items.line_name             99.9%    200
+items.line_total            99.1%    200
+
+=== By difficulty (line_total accuracy) ===
+  d0 (n= 26): total=100.0%  line_total=100.0%  store_name=100.0%
+  d1 (n= 93): total=100.0%  line_total=100.0%  store_name=100.0%
+  d2 (n= 62): total=100.0%  line_total= 98.9%  store_name=100.0%
+  d3 (n= 19): total=100.0%  line_total= 93.9%  store_name=100.0%
+
+=== By locale ===
+  US (n=104): total=100.0%  line_total= 99.7%  store_name=100.0%
+  ID (n= 96): total=100.0%  line_total= 98.4%  store_name=100.0%
+
+=== 5 worst-scoring docs ===
+  synth_id_d3_767303988            d3 ID score=0.60  wrong=['store_address', 'date', 'subtotal', 'tax', 'service_charge']
+  synth_id_d3_709214891            d3 ID score=0.61  wrong=['store_phone', 'date', 'subtotal', 'tax', 'service_charge']
+  synth_id_d3_1351531223           d3 ID score=0.86  wrong=['store_phone', 'time']
+  synth_us_d2_186618211            d2 US score=0.92  wrong=['store_address']
+  synth_us_d2_1813163240           d2 US score=0.92  wrong=['store_address']

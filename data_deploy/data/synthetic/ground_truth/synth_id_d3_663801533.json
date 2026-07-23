@@ -1,0 +1,40 @@
+{
+  "store_name": "Sate Khas Senayan",
+  "store_address": "Jl. Malioboro No.7",
+  "store_phone": "09963103018",
+  "date": "2024-02-07",
+  "time": "21:42",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Ayam Bakar",
+      "quantity": "2",
+      "unit_price": "30972",
+      "total_price": "61944"
+    },
+    {
+      "name": "Gado-Gado",
+      "quantity": "1",
+      "unit_price": "24766",
+      "total_price": "24766"
+    },
+    {
+      "name": "Nasi Putih",
+      "quantity": "1",
+      "unit_price": "9702",
+      "total_price": "9702"
+    },
+    {
+      "name": "Ayam Bakar",
+      "quantity": "2",
+      "unit_price": "33590",
+      "total_price": "67180"
+    }
+  ],
+  "subtotal": "163592",
+  "tax": "16359",
+  "service_charge": "8180",
+  "discount": null,
+  "total": "188131",
+  "payment_method": "card"
+}

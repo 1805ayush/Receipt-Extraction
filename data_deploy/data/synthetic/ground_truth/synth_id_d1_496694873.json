@@ -1,0 +1,40 @@
+{
+  "store_name": "AYAM GEPREK JOSS",
+  "store_address": "Jl. Legian No.112",
+  "store_phone": "02190063515",
+  "date": "2024-11-05",
+  "time": "17:46",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Es Teh Manis",
+      "quantity": "2",
+      "unit_price": "16289",
+      "total_price": "32578"
+    },
+    {
+      "name": "Gado-Gado",
+      "quantity": "2",
+      "unit_price": "27269",
+      "total_price": "54538"
+    },
+    {
+      "name": "Nasi Campur",
+      "quantity": "1",
+      "unit_price": "69005",
+      "total_price": "69005"
+    },
+    {
+      "name": "Nasi Campur",
+      "quantity": "1",
+      "unit_price": "67427",
+      "total_price": "67427"
+    }
+  ],
+  "subtotal": "223548",
+  "tax": "22355",
+  "service_charge": "11177",
+  "discount": null,
+  "total": "257080",
+  "payment_method": "card"
+}

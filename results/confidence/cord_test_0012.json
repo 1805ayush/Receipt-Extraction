@@ -1,0 +1,185 @@
+{
+  "doc_id": "cord_test_0012",
+  "doc_coverage": 0.0,
+  "doc_arith_ok": false,
+  "fields": [
+    {
+      "field": "store_name",
+      "value": "UNIQLO",
+      "confidence": 0.5,
+      "signals": {
+        "arithmetic": null,
+        "omission": null,
+        "currency": null,
+        "doc_penalty": 0.15,
+        "combined_raw": null
+      },
+      "needs_review": false
+    },
+    {
+      "field": "store_address",
+      "value": null,
+      "confidence": 0.85,
+      "signals": {
+        "arithmetic": null,
+        "omission": 1.0,
+        "currency": null,
+        "doc_penalty": 0.15,
+        "combined_raw": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "field": "store_phone",
+      "value": null,
+      "confidence": 0.85,
+      "signals": {
+        "arithmetic": null,
+        "omission": 1.0,
+        "currency": null,
+        "doc_penalty": 0.15,
+        "combined_raw": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "field": "date",
+      "value": null,
+      "confidence": 0.85,
+      "signals": {
+        "arithmetic": null,
+        "omission": 1.0,
+        "currency": null,
+        "doc_penalty": 0.15,
+        "combined_raw": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "field": "time",
+      "value": null,
+      "confidence": 0.85,
+      "signals": {
+        "arithmetic": null,
+        "omission": 1.0,
+        "currency": null,
+        "doc_penalty": 0.15,
+        "combined_raw": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "field": "currency",
+      "value": "IDR",
+      "confidence": 0.85,
+      "signals": {
+        "arithmetic": null,
+        "omission": null,
+        "currency": 1.0,
+        "doc_penalty": 0.15,
+        "combined_raw": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "field": "payment_method",
+      "value": "card",
+      "confidence": 0.5,
+      "signals": {
+        "arithmetic": null,
+        "omission": null,
+        "currency": null,
+        "doc_penalty": 0.15,
+        "combined_raw": null
+      },
+      "needs_review": false
+    },
+    {
+      "field": "subtotal",
+      "value": null,
+      "confidence": 0.19999999999999998,
+      "signals": {
+        "arithmetic": null,
+        "omission": 0.35,
+        "currency": null,
+        "doc_penalty": 0.15,
+        "combined_raw": 0.35
+      },
+      "needs_review": true
+    },
+    {
+      "field": "tax",
+      "value": null,
+      "confidence": 0.42000000000000004,
+      "signals": {
+        "arithmetic": null,
+        "omission": 0.5700000000000001,
+        "currency": null,
+        "doc_penalty": 0.15,
+        "combined_raw": 0.5700000000000001
+      },
+      "needs_review": true
+    },
+    {
+      "field": "service_charge",
+      "value": null,
+      "confidence": 0.75,
+      "signals": {
+        "arithmetic": null,
+        "omission": 0.9,
+        "currency": null,
+        "doc_penalty": 0.15,
+        "combined_raw": 0.9
+      },
+      "needs_review": false
+    },
+    {
+      "field": "discount",
+      "value": null,
+      "confidence": 0.7899999999999999,
+      "signals": {
+        "arithmetic": null,
+        "omission": 0.94,
+        "currency": null,
+        "doc_penalty": 0.15,
+        "combined_raw": 0.94
+      },
+      "needs_review": false
+    },
+    {
+      "field": "total",
+      "value": "120000",
+      "confidence": 0.5,
+      "signals": {
+        "arithmetic": null,
+        "omission": null,
+        "currency": null,
+        "doc_penalty": 0.15,
+        "combined_raw": null
+      },
+      "needs_review": false
+    },
+    {
+      "field": "items[0].total_price",
+      "value": "120000",
+      "confidence": 0.85,
+      "signals": {
+        "arithmetic": 1.0,
+        "doc_penalty": 0.15,
+        "combined_raw": 1.0
+      },
+      "needs_review": false
+    },
+    {
+      "field": "items[1].total_price",
+      "value": "0",
+      "confidence": 0.0,
+      "signals": {
+        "arithmetic": 0.0,
+        "doc_penalty": 0.15,
+        "combined_raw": 0.0
+      },
+      "needs_review": true
+    }
+  ]
+}

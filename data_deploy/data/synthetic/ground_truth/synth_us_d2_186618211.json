@@ -1,0 +1,46 @@
+{
+  "store_name": "PORT CITY HARDWARE",
+  "store_address": "701 Lakeview Blvd",
+  "store_phone": "(741) 309-8524",
+  "date": "2024-01-05",
+  "time": "19:17",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Bananas /lb",
+      "quantity": "3",
+      "unit_price": "0.73",
+      "total_price": "2.19"
+    },
+    {
+      "name": "Dish Soap",
+      "quantity": "3",
+      "unit_price": "4.05",
+      "total_price": "12.15"
+    },
+    {
+      "name": "AA Batteries 4pk",
+      "quantity": "3",
+      "unit_price": "7.22",
+      "total_price": "21.66"
+    },
+    {
+      "name": "AA Batteries 4pk",
+      "quantity": "3",
+      "unit_price": "7.26",
+      "total_price": "21.78"
+    },
+    {
+      "name": "Whole Milk 1gal",
+      "quantity": "3",
+      "unit_price": "4.60",
+      "total_price": "13.80"
+    }
+  ],
+  "subtotal": "71.58",
+  "tax": "5.91",
+  "service_charge": null,
+  "discount": null,
+  "total": "77.49",
+  "payment_method": "mobile"
+}

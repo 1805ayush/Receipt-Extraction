@@ -1,0 +1,51 @@
+{
+  "doc_id": "synth_us_d3_1445662585",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "PORT CITY HARDWARE",
+    "store_address": "12 Market Square",
+    "store_phone": "(974) 359-1829",
+    "date": "2025-05-15",
+    "time": "07:02:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Ground Coffee 12oz",
+        "quantity": "1",
+        "unit_price": "12.34",
+        "total_price": "12.34"
+      }
+    ],
+    "subtotal": "12.34",
+    "tax": "1.02",
+    "service_charge": null,
+    "discount": null,
+    "total": "13.36",
+    "payment_method": "mobile"
+  },
+  "raw_samples": [
+    {
+      "store_name": "PORT CITY HARDWARE",
+      "total": "13.36",
+      "store_address": "12 Market Square",
+      "store_phone": "(974) 359-1829",
+      "date": "2025-05-15",
+      "time": "07:02",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Ground Coffee 12oz",
+          "quantity": 1,
+          "unit_price": "12.34",
+          "total_price": "12.34"
+        }
+      ],
+      "subtotal": "12.34",
+      "tax": "1.02",
+      "payment_method": "mobile"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"PORT CITY HARDWARE\",\n  \"total\": \"13.36\",\n  \"store_address\": \"12 Market Square\",\n  \"store_phone\": \"(974) 359-1829\",\n  \"date\": \"2025-05-15\",\n  \"time\": \"07:02\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Ground Coffee 12oz\",\n      \"quantity\": 1,\n      \"unit_price\": \"12.34\",\n      \"total_price\": \"12.34\"\n    }\n  ],\n  \"subtotal\": \"12.34\",\n  \"tax\": \"1.02\",\n  \"payment_method\": \"mobile\"\n}"
+}

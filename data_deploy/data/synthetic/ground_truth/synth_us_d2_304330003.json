@@ -1,0 +1,58 @@
+{
+  "store_name": "BLUE OAK GROCERY",
+  "store_address": "12 Market Square",
+  "store_phone": "(258) 810-6878",
+  "date": "2024-01-25",
+  "time": "14:55",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Cheddar 8oz",
+      "quantity": "3",
+      "unit_price": "4.54",
+      "total_price": "13.62"
+    },
+    {
+      "name": "Trail Mix",
+      "quantity": "3",
+      "unit_price": "6.62",
+      "total_price": "19.86"
+    },
+    {
+      "name": "AA Batteries 4pk",
+      "quantity": "2",
+      "unit_price": "6.08",
+      "total_price": "12.16"
+    },
+    {
+      "name": "AA Batteries 4pk",
+      "quantity": "1",
+      "unit_price": "8.17",
+      "total_price": "8.17"
+    },
+    {
+      "name": "Dish Soap",
+      "quantity": "3",
+      "unit_price": "3.89",
+      "total_price": "11.67"
+    },
+    {
+      "name": "Trail Mix",
+      "quantity": "1",
+      "unit_price": "5.94",
+      "total_price": "5.94"
+    },
+    {
+      "name": "Cheddar 8oz",
+      "quantity": "1",
+      "unit_price": "5.08",
+      "total_price": "5.08"
+    }
+  ],
+  "subtotal": "76.50",
+  "tax": "6.31",
+  "service_charge": null,
+  "discount": null,
+  "total": "82.81",
+  "payment_method": "mobile"
+}

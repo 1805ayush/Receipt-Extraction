@@ -1,0 +1,40 @@
+{
+  "store_name": "WARUNG BALI SARI",
+  "store_address": "Jl. Sudirman Kav.5",
+  "store_phone": "01318062111",
+  "date": "2025-09-20",
+  "time": "16:31",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Jus Alpukat",
+      "quantity": "1",
+      "unit_price": "22720",
+      "total_price": "22720"
+    },
+    {
+      "name": "Sate Ayam 10",
+      "quantity": "1",
+      "unit_price": "59496",
+      "total_price": "59496"
+    },
+    {
+      "name": "Mie Goreng",
+      "quantity": "2",
+      "unit_price": "24994",
+      "total_price": "49988"
+    },
+    {
+      "name": "Sate Ayam 10",
+      "quantity": "2",
+      "unit_price": "35989",
+      "total_price": "71978"
+    }
+  ],
+  "subtotal": "204182",
+  "tax": "20418",
+  "service_charge": "10209",
+  "discount": null,
+  "total": "234809",
+  "payment_method": "card"
+}

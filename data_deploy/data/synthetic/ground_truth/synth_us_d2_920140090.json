@@ -1,0 +1,46 @@
+{
+  "store_name": "SUNRISE CAFE",
+  "store_address": "12 Market Square",
+  "store_phone": "(904) 488-5900",
+  "date": "2024-10-09",
+  "time": "20:25",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Cheddar 8oz",
+      "quantity": "2",
+      "unit_price": "3.46",
+      "total_price": "6.92"
+    },
+    {
+      "name": "Sparkling Water 6pk",
+      "quantity": "1",
+      "unit_price": "6.97",
+      "total_price": "6.97"
+    },
+    {
+      "name": "Bananas /lb",
+      "quantity": "1",
+      "unit_price": "0.55",
+      "total_price": "0.55"
+    },
+    {
+      "name": "Trail Mix",
+      "quantity": "3",
+      "unit_price": "7.16",
+      "total_price": "21.48"
+    },
+    {
+      "name": "Trail Mix",
+      "quantity": "1",
+      "unit_price": "7.32",
+      "total_price": "7.32"
+    }
+  ],
+  "subtotal": "43.24",
+  "tax": "3.57",
+  "service_charge": null,
+  "discount": "4.32",
+  "total": "42.49",
+  "payment_method": "card"
+}

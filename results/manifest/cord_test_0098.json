@@ -1,0 +1,68 @@
+{
+  "doc_id": "cord_test_0098",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "Pancious",
+    "store_address": null,
+    "store_phone": null,
+    "date": null,
+    "time": null,
+    "currency": "IDR",
+    "items": [
+      {
+        "name": "BLACK PEPPER MEATBALL PAS",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "79000"
+      },
+      {
+        "name": "TRUFFLE CREAM",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "77000"
+      },
+      {
+        "name": "EARL GREY MILK TEA",
+        "quantity": "1",
+        "unit_price": null,
+        "total_price": "59000"
+      }
+    ],
+    "subtotal": "215000",
+    "tax": "22790",
+    "service_charge": "12900",
+    "discount": null,
+    "total": "250690",
+    "payment_method": "unknown"
+  },
+  "raw_samples": [
+    {
+      "store_name": "Pancious",
+      "total": "250690",
+      "currency": "IDR",
+      "items": [
+        {
+          "name": "BLACK PEPPER MEATBALL PAS",
+          "quantity": 1,
+          "total_price": "79000"
+        },
+        {
+          "name": "TRUFFLE CREAM",
+          "quantity": 1,
+          "total_price": "77000"
+        },
+        {
+          "name": "EARL GREY MILK TEA",
+          "quantity": 1,
+          "total_price": "59000"
+        }
+      ],
+      "subtotal": "215000",
+      "service_charge": "12900",
+      "tax": "22790"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"Pancious\",\n  \"total\": \"250690\",\n  \"currency\": \"IDR\",\n  \"items\": [\n    {\n      \"name\": \"BLACK PEPPER MEATBALL PAS\",\n      \"quantity\": 1,\n      \"total_price\": \"79000\"\n    },\n    {\n      \"name\": \"TRUFFLE CREAM\",\n      \"quantity\": 1,\n      \"total_price\": \"77000\"\n    },\n    {\n      \"name\": \"EARL GREY MILK TEA\",\n      \"quantity\": 1,\n      \"total_price\": \"59000\"\n    }\n  ],\n  \"subtotal\": \"215000\",\n  \"service_charge\": \"12900\",\n  \"tax\": \"22790\"\n}"
+}

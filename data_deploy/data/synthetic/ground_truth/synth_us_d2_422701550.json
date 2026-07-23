@@ -1,0 +1,34 @@
+{
+  "store_name": "Corner Market",
+  "store_address": "3305 Twin Oaks Rd",
+  "store_phone": "(985) 236-1125",
+  "date": "2024-01-06",
+  "time": "12:40",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Cold Brew 16oz",
+      "quantity": "1",
+      "unit_price": "5.14",
+      "total_price": "5.14"
+    },
+    {
+      "name": "AA Batteries 4pk",
+      "quantity": "1",
+      "unit_price": "8.21",
+      "total_price": "8.21"
+    },
+    {
+      "name": "Trail Mix",
+      "quantity": "1",
+      "unit_price": "6.50",
+      "total_price": "6.50"
+    }
+  ],
+  "subtotal": "19.85",
+  "tax": "1.64",
+  "service_charge": null,
+  "discount": null,
+  "total": "21.49",
+  "payment_method": "cash"
+}

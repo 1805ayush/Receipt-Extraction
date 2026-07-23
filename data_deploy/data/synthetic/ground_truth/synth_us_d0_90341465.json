@@ -1,0 +1,40 @@
+{
+  "store_name": "Corner Market",
+  "store_address": "12 Market Square",
+  "store_phone": "(523) 890-1851",
+  "date": "2024-03-14",
+  "time": "09:10",
+  "currency": "USD",
+  "items": [
+    {
+      "name": "Sourdough Loaf",
+      "quantity": "2",
+      "unit_price": "6.00",
+      "total_price": "12.00"
+    },
+    {
+      "name": "Ground Coffee 12oz",
+      "quantity": "1",
+      "unit_price": "9.25",
+      "total_price": "9.25"
+    },
+    {
+      "name": "Cheddar 8oz",
+      "quantity": "3",
+      "unit_price": "4.85",
+      "total_price": "14.55"
+    },
+    {
+      "name": "Paper Towels",
+      "quantity": "1",
+      "unit_price": "6.45",
+      "total_price": "6.45"
+    }
+  ],
+  "subtotal": "42.25",
+  "tax": "3.49",
+  "service_charge": null,
+  "discount": "2.11",
+  "total": "43.63",
+  "payment_method": "mobile"
+}

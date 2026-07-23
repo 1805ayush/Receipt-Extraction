@@ -1,0 +1,63 @@
+{
+  "doc_id": "synth_us_d2_306671447",
+  "backend": "gemini-3.1-flash-lite",
+  "receipt": {
+    "store_name": "RIVERSIDE DELI",
+    "store_address": "701 Lakeview Blvd",
+    "store_phone": "(640) 929-3688",
+    "date": "2024-10-11",
+    "time": "16:10:00",
+    "currency": "USD",
+    "items": [
+      {
+        "name": "Turkey Sandwich",
+        "quantity": "1",
+        "unit_price": "8.02",
+        "total_price": "8.02"
+      },
+      {
+        "name": "Cold Brew 16oz",
+        "quantity": "3",
+        "unit_price": "4.01",
+        "total_price": "12.03"
+      }
+    ],
+    "subtotal": "20.05",
+    "tax": "1.65",
+    "service_charge": null,
+    "discount": null,
+    "total": "21.70",
+    "payment_method": "card"
+  },
+  "raw_samples": [
+    {
+      "store_name": "RIVERSIDE DELI",
+      "total": "21.70",
+      "store_address": "701 Lakeview Blvd",
+      "store_phone": "(640) 929-3688",
+      "date": "2024-10-11",
+      "time": "16:10",
+      "currency": "USD",
+      "items": [
+        {
+          "name": "Turkey Sandwich",
+          "quantity": 1,
+          "unit_price": "8.02",
+          "total_price": "8.02"
+        },
+        {
+          "name": "Cold Brew 16oz",
+          "quantity": 3,
+          "unit_price": "4.01",
+          "total_price": "12.03"
+        }
+      ],
+      "subtotal": "20.05",
+      "tax": "1.65",
+      "payment_method": "card"
+    }
+  ],
+  "attempts": 0,
+  "error": null,
+  "last_raw_text": "{\n  \"store_name\": \"RIVERSIDE DELI\",\n  \"total\": \"21.70\",\n  \"store_address\": \"701 Lakeview Blvd\",\n  \"store_phone\": \"(640) 929-3688\",\n  \"date\": \"2024-10-11\",\n  \"time\": \"16:10\",\n  \"currency\": \"USD\",\n  \"items\": [\n    {\n      \"name\": \"Turkey Sandwich\",\n      \"quantity\": 1,\n      \"unit_price\": \"8.02\",\n      \"total_price\": \"8.02\"\n    },\n    {\n      \"name\": \"Cold Brew 16oz\",\n      \"quantity\": 3,\n      \"unit_price\": \"4.01\",\n      \"total_price\": \"12.03\"\n    }\n  ],\n  \"subtotal\": \"20.05\",\n  \"tax\": \"1.65\",\n  \"payment_method\": \"card\"\n}"
+}

@@ -1,0 +1,40 @@
+{
+  "store_name": "Sate Khas Senayan",
+  "store_address": "Jl. Sudirman Kav.5",
+  "store_phone": "03842752084",
+  "date": "2025-02-07",
+  "time": "20:31",
+  "currency": "IDR",
+  "items": [
+    {
+      "name": "Kerupuk",
+      "quantity": "2",
+      "unit_price": "5635",
+      "total_price": "11270"
+    },
+    {
+      "name": "Kopi Susu",
+      "quantity": "1",
+      "unit_price": "24856",
+      "total_price": "24856"
+    },
+    {
+      "name": "Gado-Gado",
+      "quantity": "1",
+      "unit_price": "32059",
+      "total_price": "32059"
+    },
+    {
+      "name": "Es Teh Manis",
+      "quantity": "1",
+      "unit_price": "13120",
+      "total_price": "13120"
+    }
+  ],
+  "subtotal": "81305",
+  "tax": "8131",
+  "service_charge": "4065",
+  "discount": null,
+  "total": "93501",
+  "payment_method": "mobile"
+}
